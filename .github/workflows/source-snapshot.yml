@@ -1,0 +1,31 @@
+name: Retrieve WHO and UN data sources
+on:
+  push:
+    branches: [codex/prepare-who-data]
+    paths: [.github/workflows/source-snapshot.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Download public source files
+        shell: bash
+        run: |
+          mkdir -p source
+          prefix='https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,CME,1.0'
+          for indicator in CME_MRY0T4 CME_MRY0 CME_MRM0; do
+            curl -fLsS --max-time 45 -H 'Accept: application/vnd.sdmx.data+csv;version=1.0.0' "$prefix/$indicator._T._T?format=csv&startPeriod=1990&endPeriod=2024" -o "source/$indicator.csv" || true
+          done
+          curl -fLsS --max-time 80 'https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz' -o source/wpp.csv.gz || true
+          curl -fLsS --max-time 45 https://childmortality.org/ -o source/igme.html || true
+          curl -fLsS --max-time 45 https://data.unicef.org/wp-content/uploads/2026/03/Under-five_Mortality_Rates_2025-1.xlsx -o source/unicef-underfive.xlsx || true
+          ls -lh source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-mortality-source-snapshot
+          path: source
+          if-no-files-found: error
+          retention-days: 3
