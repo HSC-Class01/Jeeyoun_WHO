@@ -83,7 +83,7 @@ function makeCards() {
 
 function lineChart(target, series, label) {
   const w = Math.max(270, Math.min(1120, target.clientWidth || 720));
-  const h = w < 520 ? 202 : 240;
+  const h = w < 520 ? 190 : 210;
   const p = {left: 35, right: 27, top: 14, bottom: 28};
   const years = state.summary.years;
   const valid = series.filter(Number.isFinite);
@@ -93,7 +93,10 @@ function lineChart(target, series, label) {
   }
   const lowYear = years[0], highYear = years.at(-1);
   const range = highYear - lowYear || 1;
-  const yMax = Math.ceil(Math.max(...valid) / 4) * 4 || 4;
+  const roughStep = Math.max(.25, Math.max(...valid) / 4);
+  const magnitude = 10 ** Math.floor(Math.log10(roughStep));
+  const multiplier = [1, 2, 2.5, 5, 10].find(option => option * magnitude >= roughStep);
+  const yMax = multiplier * magnitude * 4;
   const x = year => p.left + ((year - lowYear) / range) * (w - p.left - p.right);
   const y = value => h - p.bottom - (value / yMax) * (h - p.top - p.bottom);
   const node = svgNode("svg", {viewBox: `0 0 ${w} ${h}`, role: "img",
@@ -101,7 +104,7 @@ function lineChart(target, series, label) {
   for (let i = 0; i <= 4; i++) {
     const value = yMax * i / 4;
     node.append(svgNode("line", {x1: p.left, y1: y(value), x2: w - p.right, y2: y(value), class: "chart-grid"}),
-      svgNode("text", {x: p.left - 6, y: y(value) + 4, "text-anchor": "end", class: "chart-label"}, value));
+      svgNode("text", {x: p.left - 6, y: y(value) + 4, "text-anchor": "end", class: "chart-label"}, Number(value.toFixed(2))));
   }
   const tickYears = years.filter(year => year === lowYear || year === highYear ||
     (year % 10 === 0 && year - lowYear >= 4 && highYear - year >= 4));

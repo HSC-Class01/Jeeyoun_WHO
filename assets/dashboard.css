@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "Dashboard Hangul";
+  src: url("fonts/korean-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7A3;
+}
+@font-face {
+  font-family: "Dashboard Hangul";
+  src: url("fonts/korean-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7A3;
+}
 :root {
   color-scheme: light;
   --ink: #132e33;
@@ -10,7 +24,7 @@
   --surface: #fff;
   --quiet: #e7f3ed;
   --frame: 1160px;
-  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Dashboard Hangul", system-ui, sans-serif;
   color: var(--ink);
   background: var(--background);
   font-synthesis: none;
@@ -37,14 +51,14 @@ nav { display: flex; gap: 20px; align-self: stretch; }
 nav a { display: grid; place-items: center; color: var(--muted); font-weight: 700; white-space: nowrap; font-size: .9rem; border-bottom: 3px solid transparent; padding: 3px 5px 0; }
 nav a[aria-current] { color: var(--accent-dark); border-color: var(--accent); }
 .repository { margin-left: auto; font-size: .83rem; font-weight: 720; white-space: nowrap; }
-.mast { background: linear-gradient(112deg, #123f38, #185952); color: #f5fbf7; padding: 35px 0 30px; }
+.mast { background: linear-gradient(112deg, #123f38, #185952); color: #f5fbf7; padding: 29px 0 23px; }
 .vaccine-mast { padding-bottom: 40px; }
 .eyebrow { color: #a5dec5; font-size: .75rem; font-weight: 750; letter-spacing: .12em; }
 h1 { font-size: clamp(2rem, 4.9vw, 3.32rem); letter-spacing: -.062em; line-height: 1.15; margin: 6px 0 10px; font-weight: 820; }
 .lede { color: #ddf0e7; font-size: clamp(.93rem, 2vw, 1.05rem); }
-.cards { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 25px; }
+.cards { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 19px; }
 .cards:empty { display: none; }
-.kpi { border: 1px solid #66a091; border-radius: 14px; padding: 13px 18px; background: #ffffff0d; color: #fff; text-align: left; }
+.kpi { border: 1px solid #66a091; border-radius: 14px; padding: 10px 16px; background: #ffffff0d; color: #fff; text-align: left; }
 .kpi[aria-pressed="true"] { border-color: #a8f8ce; background: #d8ffeb19; }
 .kpi span { display: block; }
 .kpi-label { font-weight: 750; font-size: .91rem; }
