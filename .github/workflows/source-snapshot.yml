@@ -15,17 +15,25 @@ jobs:
         shell: bash
         run: |
           mkdir -p source
-          prefix='https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,CME,1.0'
-          for indicator in CME_MRY0T4 CME_MRY0 CME_MRM0; do
-            curl -fLsS --max-time 45 -H 'Accept: application/vnd.sdmx.data+csv;version=1.0.0' "$prefix/$indicator._T._T?format=csv&startPeriod=1990&endPeriod=2024" -o "source/$indicator.csv" || true
+          base='https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data'
+          query='format=sdmx-csv&dimensionAtObservation=AllDimensions&startPeriod=1990&endPeriod=2024'
+          flow='UNICEF,CME_DF_2021_WQ,1.0'
+          curl -fLsS --max-time 30 "https://childmortality.org/assets/index-ae0bad31.js" -o source/igme.js &
+          curl -fLsS --max-time 30 "https://ghoapi.azureedge.net/api/MDG_0000000007?%24top=2" -o source/who-test.json &
+          curl -fLsS --max-time 30 "$base/$flow/MNG.MRY0T4._T._T.../?$query" -o source/igme-example.csv &
+          for indicator in MRY0T4 MRY0 MRM0; do
+            curl -fLsS --max-time 60 "$base/$flow/.$indicator._T._T.../?$query" -o "source/igme-$indicator.csv" &
           done
-          curl -fLsS --max-time 80 'https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz' -o source/wpp.csv.gz || true
-          curl -fLsS --max-time 45 https://childmortality.org/ -o source/igme.html || true
-          curl -fLsS --max-time 45 https://data.unicef.org/wp-content/uploads/2026/03/Under-five_Mortality_Rates_2025-1.xlsx -o source/unicef-underfive.xlsx || true
+          curl -fLsS --max-time 45 'https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/WPP2024_CSV_files_update.zip' -o source/wpp-update.zip &
+          wait
           ls -lh source
+          for file in source/*.csv; do
+            head -c 650 "$file"
+            printf '\n'
+          done
       - uses: actions/upload-artifact@v4
         with:
-          name: public-mortality-source-snapshot
+          name: public-mortality-annual-estimates
           path: source
           if-no-files-found: error
           retention-days: 3
