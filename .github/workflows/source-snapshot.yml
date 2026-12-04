@@ -1,39 +1,69 @@
-name: Retrieve WHO and UN data sources
+name: Inspect WHO dashboard behavior
 on:
   push:
     branches: [codex/prepare-who-data]
     paths: [.github/workflows/source-snapshot.yml]
-  workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  snapshot:
+  browser:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
-      - name: Download public source files
+      - uses: actions/checkout@v5
+        with:
+          ref: be68de6238cfec9c4a91dda38e56a9527106ee40
+      - name: Launch Chromium and inspect dashboard interactions
         shell: bash
         run: |
-          mkdir -p source
-          base='https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data'
-          query='format=sdmx-csv&dimensionAtObservation=AllDimensions&startPeriod=1990&endPeriod=2024'
-          flow='UNICEF,CME_DF_2021_WQ,1.0'
-          curl -fLsS --max-time 30 "https://childmortality.org/assets/index-ae0bad31.js" -o source/igme.js &
-          curl -fLsS --max-time 30 "https://ghoapi.azureedge.net/api/MDG_0000000007?%24top=2" -o source/who-test.json &
-          curl -fLsS --max-time 30 "$base/$flow/MNG.MRY0T4._T._T.../?$query" -o source/igme-example.csv &
-          for indicator in MRY0T4 MRY0 MRM0; do
-            curl -fLsS --max-time 60 "$base/$flow/.$indicator._T._T.../?$query" -o "source/igme-$indicator.csv" &
-          done
-          curl -fLsS --max-time 45 'https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/WPP2024_CSV_files_update.zip' -o source/wpp-update.zip &
-          wait
-          ls -lh source
-          for file in source/*.csv; do
-            head -c 650 "$file"
-            printf '\n'
-          done
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/who-browser" playwright
+          "$RUNNER_TEMP/who-browser/node_modules/.bin/playwright" install chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 > "$RUNNER_TEMP/who-server.log" 2>&1 &
+          node <<'JS'
+          const {chromium} = require(process.env.RUNNER_TEMP + '/who-browser/node_modules/playwright');
+          const {strict: assert} = require('node:assert');
+          (async () => {
+            const browser = await chromium.launch();
+            const page = await browser.newPage({viewport: {width: 1360, height: 905}});
+            const errors = [];
+            page.on('pageerror', error => errors.push(String(error)));
+            await page.goto('http://127.0.0.1:8765/', {waitUntil: 'networkidle'});
+            assert.deepEqual(await page.locator('.kpi-value').allTextContents(), ['37.4','27.7','17.2']);
+            assert.equal(await page.locator('#year option').count(), 35);
+            assert.equal(await page.locator('details.region').count(), 6);
+            await page.screenshot({path: process.env.RUNNER_TEMP + '/mortality.png'});
+            const asia = page.locator('details.region').filter({hasText: '아시아'});
+            await asia.locator('summary').click();
+            await asia.locator('tbody tr').first().waitFor();
+            assert.equal(await asia.locator('tbody tr').count(), 48);
+            await asia.getByRole('searchbox').fill('한국');
+            await asia.getByRole('button', {name: '한국 · KOR'}).click();
+            assert.match(await asia.locator('.country-trend h3').innerText(), /한국/);
+            const csv = page.waitForEvent('download');
+            await asia.getByRole('link', {name: '연간 데이터 CSV'}).click();
+            assert.equal((await csv).suggestedFilename(), 'asia-mortality.csv');
+            await page.selectOption('#year','2000');
+            await page.selectOption('#metric','nmr');
+            assert.match(await page.locator('#trend-caption').innerText(), /신생아 사망률.*2000년/);
+            await page.locator('#nav-vaccines').click();
+            await page.getByRole('heading', {name: 'WHO 권고의 연령 흐름'}).waitFor();
+            assert.equal(await page.locator('.who-table tbody tr').count(), 11);
+            await page.locator('#show-countries').click();
+            assert.equal(await page.locator('#schedule-country option').count(), 7);
+            await page.selectOption('#schedule-country','CHN');
+            assert.match(await page.locator('#country-timeline').innerText(), /여아 HPV 2회/);
+            await page.setViewportSize({width:390,height:850});
+            assert.equal(await page.evaluate(() => document.body.scrollWidth), 390);
+            await page.screenshot({path: process.env.RUNNER_TEMP + '/vaccination-mobile.png'});
+            assert.deepEqual(errors, []);
+            console.log('Verified 35 years, 6 continent panels, country drilling, CSV downloads, WHO guidance, 7 national schedules, and mobile overflow.');
+            await browser.close();
+          })().catch(error => {console.error(error); process.exit(1);});
+          JS
       - uses: actions/upload-artifact@v4
         with:
-          name: public-mortality-annual-estimates
-          path: source
-          if-no-files-found: error
-          retention-days: 3
+          name: dashboard-inspection
+          path: |
+            ${{ runner.temp }}/mortality.png
+            ${{ runner.temp }}/vaccination-mobile.png
+          retention-days: 2
