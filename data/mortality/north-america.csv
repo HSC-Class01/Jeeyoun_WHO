@@ -1,0 +1,946 @@
+geo_type,geo_code,geo_name,continent,year,u5_per_1000,infant_per_1000,neonatal_per_1000
+country,AIA,Anguilla,north-america,1990,19.162,16.319,10.275
+country,AIA,Anguilla,north-america,1991,18.178,15.602,9.723
+country,AIA,Anguilla,north-america,1992,17.245,14.905,9.25
+country,AIA,Anguilla,north-america,1993,16.407,14.286,8.795
+country,AIA,Anguilla,north-america,1994,15.646,13.69,8.34
+country,AIA,Anguilla,north-america,1995,14.865,13.082,7.955
+country,AIA,Anguilla,north-america,1996,14.174,12.528,7.581
+country,AIA,Anguilla,north-america,1997,13.539,12.023,7.248
+country,AIA,Anguilla,north-america,1998,12.955,11.558,6.947
+country,AIA,Anguilla,north-america,1999,12.427,11.135,6.667
+country,AIA,Anguilla,north-america,2000,11.953,10.732,6.411
+country,AIA,Anguilla,north-america,2001,11.517,10.371,6.17
+country,AIA,Anguilla,north-america,2002,11.133,10.052,5.935
+country,AIA,Anguilla,north-america,2003,10.749,9.721,5.728
+country,AIA,Anguilla,north-america,2004,10.395,9.413,5.55
+country,AIA,Anguilla,north-america,2005,10.046,9.117,5.379
+country,AIA,Anguilla,north-america,2006,9.728,8.84,5.199
+country,AIA,Anguilla,north-america,2007,9.429,8.571,5.027
+country,AIA,Anguilla,north-america,2008,9.143,8.32,4.867
+country,AIA,Anguilla,north-america,2009,8.887,8.094,4.718
+country,AIA,Anguilla,north-america,2010,8.62,7.855,4.563
+country,AIA,Anguilla,north-america,2011,8.364,7.629,4.432
+country,AIA,Anguilla,north-america,2012,8.136,7.431,4.309
+country,AIA,Anguilla,north-america,2013,7.888,7.215,4.196
+country,AIA,Anguilla,north-america,2014,7.661,7.018,4.067
+country,AIA,Anguilla,north-america,2015,7.448,6.832,3.947
+country,AIA,Anguilla,north-america,2016,7.228,6.64,3.82
+country,AIA,Anguilla,north-america,2017,7.008,6.448,3.711
+country,AIA,Anguilla,north-america,2018,6.787,6.252,3.6
+country,AIA,Anguilla,north-america,2019,6.589,6.075,3.477
+country,AIA,Anguilla,north-america,2020,6.387,5.893,3.36
+country,AIA,Anguilla,north-america,2021,6.184,5.711,3.251
+country,AIA,Anguilla,north-america,2022,5.979,5.528,3.149
+country,AIA,Anguilla,north-america,2023,5.782,5.352,3.047
+country,AIA,Anguilla,north-america,2024,5.608,5.197,2.949
+country,ATG,Antigua and Barbuda,north-america,1990,13.565,11.094,8.482
+country,ATG,Antigua and Barbuda,north-america,1991,13.918,11.384,8.954
+country,ATG,Antigua and Barbuda,north-america,1992,14.321,11.715,9.449
+country,ATG,Antigua and Barbuda,north-america,1993,14.725,12.047,9.918
+country,ATG,Antigua and Barbuda,north-america,1994,15.08,12.34,10.347
+country,ATG,Antigua and Barbuda,north-america,1995,15.353,12.561,10.681
+country,ATG,Antigua and Barbuda,north-america,1996,15.509,12.683,10.92
+country,ATG,Antigua and Barbuda,north-america,1997,15.517,12.683,11.033
+country,ATG,Antigua and Barbuda,north-america,1998,15.403,12.583,11.07
+country,ATG,Antigua and Barbuda,north-america,1999,15.178,12.383,11.038
+country,ATG,Antigua and Barbuda,north-america,2000,14.902,12.138,10.987
+country,ATG,Antigua and Barbuda,north-america,2001,14.576,11.856,10.887
+country,ATG,Antigua and Barbuda,north-america,2002,14.259,11.577,10.683
+country,ATG,Antigua and Barbuda,north-america,2003,13.928,11.284,10.385
+country,ATG,Antigua and Barbuda,north-america,2004,13.606,10.998,10.013
+country,ATG,Antigua and Barbuda,north-america,2005,13.297,10.721,9.603
+country,ATG,Antigua and Barbuda,north-america,2006,13.006,10.46,9.156
+country,ATG,Antigua and Barbuda,north-america,2007,12.725,10.202,8.715
+country,ATG,Antigua and Barbuda,north-america,2008,12.46,9.955,8.279
+country,ATG,Antigua and Barbuda,north-america,2009,12.223,9.733,7.887
+country,ATG,Antigua and Barbuda,north-america,2010,11.988,9.508,7.548
+country,ATG,Antigua and Barbuda,north-america,2011,11.773,9.302,7.255
+country,ATG,Antigua and Barbuda,north-america,2012,11.561,9.104,7.023
+country,ATG,Antigua and Barbuda,north-america,2013,11.367,8.916,6.813
+country,ATG,Antigua and Barbuda,north-america,2014,11.189,8.741,6.647
+country,ATG,Antigua and Barbuda,north-america,2015,11.015,8.57,6.493
+country,ATG,Antigua and Barbuda,north-america,2016,10.843,8.409,6.347
+country,ATG,Antigua and Barbuda,north-america,2017,10.684,8.269,6.22
+country,ATG,Antigua and Barbuda,north-america,2018,10.506,8.121,6.083
+country,ATG,Antigua and Barbuda,north-america,2019,10.302,7.967,5.955
+country,ATG,Antigua and Barbuda,north-america,2020,10.08,7.799,5.816
+country,ATG,Antigua and Barbuda,north-america,2021,9.835,7.619,5.67
+country,ATG,Antigua and Barbuda,north-america,2022,9.568,7.425,5.515
+country,ATG,Antigua and Barbuda,north-america,2023,9.321,7.243,5.351
+country,ATG,Antigua and Barbuda,north-america,2024,9.051,7.049,5.195
+country,BHS,Bahamas,north-america,1990,23.347,19.615,13.499
+country,BHS,Bahamas,north-america,1991,22.269,18.711,12.583
+country,BHS,Bahamas,north-america,1992,21.234,17.844,11.701
+country,BHS,Bahamas,north-america,1993,20.249,17.021,10.869
+country,BHS,Bahamas,north-america,1994,19.286,16.221,10.077
+country,BHS,Bahamas,north-america,1995,18.39,15.481,9.355
+country,BHS,Bahamas,north-america,1996,17.591,14.822,8.729
+country,BHS,Bahamas,north-america,1997,16.925,14.277,8.242
+country,BHS,Bahamas,north-america,1998,16.446,13.89,7.92
+country,BHS,Bahamas,north-america,1999,16.207,13.711,7.803
+country,BHS,Bahamas,north-america,2000,16.182,13.718,7.871
+country,BHS,Bahamas,north-america,2001,16.307,13.856,8.04
+country,BHS,Bahamas,north-america,2002,16.504,14.058,8.243
+country,BHS,Bahamas,north-america,2003,16.709,14.264,8.425
+country,BHS,Bahamas,north-america,2004,16.835,14.41,8.583
+country,BHS,Bahamas,north-america,2005,16.859,14.465,8.696
+country,BHS,Bahamas,north-america,2006,16.751,14.408,8.736
+country,BHS,Bahamas,north-america,2007,16.509,14.238,8.689
+country,BHS,Bahamas,north-america,2008,16.182,13.99,8.57
+country,BHS,Bahamas,north-america,2009,15.813,13.707,8.41
+country,BHS,Bahamas,north-america,2010,15.429,13.409,8.241
+country,BHS,Bahamas,north-america,2011,15.056,13.117,8.126
+country,BHS,Bahamas,north-america,2012,14.728,12.866,8.104
+country,BHS,Bahamas,north-america,2013,14.432,12.639,8.189
+country,BHS,Bahamas,north-america,2014,14.176,12.446,8.38
+country,BHS,Bahamas,north-america,2015,13.957,12.284,8.65
+country,BHS,Bahamas,north-america,2016,13.788,12.167,8.963
+country,BHS,Bahamas,north-america,2017,13.655,12.079,9.237
+country,BHS,Bahamas,north-america,2018,13.533,12.001,9.443
+country,BHS,Bahamas,north-america,2019,24.268,15.999,9.753
+country,BHS,Bahamas,north-america,2020,13.304,11.852,9.604
+country,BHS,Bahamas,north-america,2021,13.141,11.73,9.547
+country,BHS,Bahamas,north-america,2022,12.926,11.561,9.407
+country,BHS,Bahamas,north-america,2023,12.658,11.34,9.223
+country,BHS,Bahamas,north-america,2024,12.361,11.09,8.992
+country,BLZ,Belize,north-america,1990,39.423,31.048,18.753
+country,BLZ,Belize,north-america,1991,37.078,29.243,18.022
+country,BLZ,Belize,north-america,1992,34.917,27.583,17.05
+country,BLZ,Belize,north-america,1993,33.044,26.148,16.132
+country,BLZ,Belize,north-america,1994,31.369,24.863,15.314
+country,BLZ,Belize,north-america,1995,29.928,23.76,14.613
+country,BLZ,Belize,north-america,1996,28.645,22.785,14.0
+country,BLZ,Belize,north-america,1997,27.476,21.898,13.447
+country,BLZ,Belize,north-america,1998,26.405,21.085,12.957
+country,BLZ,Belize,north-america,1999,25.401,20.325,12.512
+country,BLZ,Belize,north-america,2000,24.457,19.61,12.112
+country,BLZ,Belize,north-america,2001,23.577,18.943,11.725
+country,BLZ,Belize,north-america,2002,22.811,18.37,11.334
+country,BLZ,Belize,north-america,2003,22.137,17.873,10.911
+country,BLZ,Belize,north-america,2004,21.548,17.44,10.472
+country,BLZ,Belize,north-america,2005,21.04,17.077,10.037
+country,BLZ,Belize,north-america,2006,20.586,16.752,9.695
+country,BLZ,Belize,north-america,2007,20.158,16.452,9.563
+country,BLZ,Belize,north-america,2008,19.744,16.165,9.69
+country,BLZ,Belize,north-america,2009,19.326,15.874,9.997
+country,BLZ,Belize,north-america,2010,18.845,15.527,10.41
+country,BLZ,Belize,north-america,2011,18.311,15.132,10.788
+country,BLZ,Belize,north-america,2012,17.707,14.676,10.995
+country,BLZ,Belize,north-america,2013,17.039,14.163,10.967
+country,BLZ,Belize,north-america,2014,16.338,13.617,10.779
+country,BLZ,Belize,north-america,2015,15.644,13.07,10.497
+country,BLZ,Belize,north-america,2016,14.991,12.553,10.207
+country,BLZ,Belize,north-america,2017,14.4,12.089,9.949
+country,BLZ,Belize,north-america,2018,13.896,11.694,9.758
+country,BLZ,Belize,north-america,2019,13.486,11.373,9.623
+country,BLZ,Belize,north-america,2020,13.177,11.138,9.532
+country,BLZ,Belize,north-america,2021,12.962,10.979,9.469
+country,BLZ,Belize,north-america,2022,12.834,10.895,9.407
+country,BLZ,Belize,north-america,2023,12.754,10.854,9.327
+country,BLZ,Belize,north-america,2024,12.657,10.794,9.212
+country,BRB,Barbados,north-america,1990,18.13,16.191,11.813
+country,BRB,Barbados,north-america,1991,17.333,15.497,11.118
+country,BRB,Barbados,north-america,1992,16.58,14.84,10.538
+country,BRB,Barbados,north-america,1993,15.905,14.252,10.089
+country,BRB,Barbados,north-america,1994,15.334,13.756,9.735
+country,BRB,Barbados,north-america,1995,14.879,13.363,9.455
+country,BRB,Barbados,north-america,1996,14.541,13.072,9.23
+country,BRB,Barbados,north-america,1997,14.331,12.897,9.068
+country,BRB,Barbados,north-america,1998,14.236,12.824,8.965
+country,BRB,Barbados,north-america,1999,14.257,12.859,8.936
+country,BRB,Barbados,north-america,2000,14.358,12.963,8.964
+country,BRB,Barbados,north-america,2001,14.522,13.13,9.061
+country,BRB,Barbados,north-america,2002,14.689,13.298,9.22
+country,BRB,Barbados,north-america,2003,14.828,13.441,9.406
+country,BRB,Barbados,north-america,2004,14.886,13.511,9.594
+country,BRB,Barbados,north-america,2005,14.843,13.49,9.765
+country,BRB,Barbados,north-america,2006,14.718,13.393,9.87
+country,BRB,Barbados,north-america,2007,14.525,13.235,9.886
+country,BRB,Barbados,north-america,2008,14.301,13.047,9.828
+country,BRB,Barbados,north-america,2009,14.08,12.863,9.715
+country,BRB,Barbados,north-america,2010,13.868,12.685,9.583
+country,BRB,Barbados,north-america,2011,13.666,12.517,9.431
+country,BRB,Barbados,north-america,2012,13.491,12.368,9.298
+country,BRB,Barbados,north-america,2013,13.279,12.19,9.141
+country,BRB,Barbados,north-america,2014,13.051,11.994,8.955
+country,BRB,Barbados,north-america,2015,12.759,11.738,8.75
+country,BRB,Barbados,north-america,2016,12.449,11.465,8.512
+country,BRB,Barbados,north-america,2017,12.126,11.178,8.26
+country,BRB,Barbados,north-america,2018,11.779,10.868,8.03
+country,BRB,Barbados,north-america,2019,11.441,10.562,7.797
+country,BRB,Barbados,north-america,2020,11.082,10.243,7.542
+country,BRB,Barbados,north-america,2021,10.742,9.937,7.311
+country,BRB,Barbados,north-america,2022,10.412,9.641,7.073
+country,BRB,Barbados,north-america,2023,10.097,9.356,6.834
+country,BRB,Barbados,north-america,2024,9.764,9.055,6.629
+country,CAN,Canada,north-america,1990,8.261,6.816,4.355
+country,CAN,Canada,north-america,1991,7.963,6.583,4.253
+country,CAN,Canada,north-america,1992,7.678,6.36,4.179
+country,CAN,Canada,north-america,1993,7.414,6.155,4.135
+country,CAN,Canada,north-america,1994,7.167,5.964,4.096
+country,CAN,Canada,north-america,1995,6.929,5.782,4.042
+country,CAN,Canada,north-america,1996,6.712,5.615,3.971
+country,CAN,Canada,north-america,1997,6.526,5.476,3.883
+country,CAN,Canada,north-america,1998,6.38,5.369,3.795
+country,CAN,Canada,north-america,1999,6.278,5.3,3.739
+country,CAN,Canada,north-america,2000,6.221,5.269,3.745
+country,CAN,Canada,north-america,2001,6.196,5.265,3.801
+country,CAN,Canada,north-america,2002,6.184,5.272,3.875
+country,CAN,Canada,north-america,2003,6.171,5.277,3.939
+country,CAN,Canada,north-america,2004,6.147,5.271,3.963
+country,CAN,Canada,north-america,2005,6.103,5.247,3.927
+country,CAN,Canada,north-america,2006,6.041,5.205,3.854
+country,CAN,Canada,north-america,2007,5.967,5.151,3.797
+country,CAN,Canada,north-america,2008,5.885,5.09,3.777
+country,CAN,Canada,north-america,2009,5.804,5.027,3.772
+country,CAN,Canada,north-america,2010,5.726,4.966,3.754
+country,CAN,Canada,north-america,2011,5.65,4.904,3.719
+country,CAN,Canada,north-america,2012,5.572,4.841,3.68
+country,CAN,Canada,north-america,2013,5.494,4.775,3.639
+country,CAN,Canada,north-america,2014,5.416,4.709,3.594
+country,CAN,Canada,north-america,2015,5.343,4.647,3.54
+country,CAN,Canada,north-america,2016,5.277,4.591,3.49
+country,CAN,Canada,north-america,2017,5.225,4.546,3.46
+country,CAN,Canada,north-america,2018,5.191,4.516,3.459
+country,CAN,Canada,north-america,2019,5.18,4.505,3.47
+country,CAN,Canada,north-america,2020,5.194,4.517,3.473
+country,CAN,Canada,north-america,2021,5.234,4.55,3.467
+country,CAN,Canada,north-america,2022,5.298,4.605,3.45
+country,CAN,Canada,north-america,2023,5.371,4.668,3.423
+country,CAN,Canada,north-america,2024,5.427,4.717,3.389
+country,CRI,Costa Rica,north-america,1990,16.932,14.408,8.957
+country,CRI,Costa Rica,north-america,1991,16.228,13.815,8.827
+country,CRI,Costa Rica,north-america,1992,15.71,13.382,8.799
+country,CRI,Costa Rica,north-america,1993,15.34,13.076,8.784
+country,CRI,Costa Rica,north-america,1994,15.089,12.87,8.723
+country,CRI,Costa Rica,north-america,1995,14.9,12.717,8.598
+country,CRI,Costa Rica,north-america,1996,14.714,12.568,8.383
+country,CRI,Costa Rica,north-america,1997,14.469,12.366,8.127
+country,CRI,Costa Rica,north-america,1998,14.106,12.064,7.91
+country,CRI,Costa Rica,north-america,1999,13.619,11.655,7.756
+country,CRI,Costa Rica,north-america,2000,13.088,11.208,7.622
+country,CRI,Costa Rica,north-america,2001,12.589,10.787,7.461
+country,CRI,Costa Rica,north-america,2002,12.158,10.425,7.302
+country,CRI,Costa Rica,north-america,2003,11.805,10.129,7.191
+country,CRI,Costa Rica,north-america,2004,11.538,9.907,7.134
+country,CRI,Costa Rica,north-america,2005,11.345,9.748,7.085
+country,CRI,Costa Rica,north-america,2006,11.201,9.632,7.0
+country,CRI,Costa Rica,north-america,2007,11.074,9.53,6.885
+country,CRI,Costa Rica,north-america,2008,10.928,9.412,6.77
+country,CRI,Costa Rica,north-america,2009,10.732,9.25,6.675
+country,CRI,Costa Rica,north-america,2010,10.483,9.041,6.597
+country,CRI,Costa Rica,north-america,2011,10.175,8.781,6.519
+country,CRI,Costa Rica,north-america,2012,9.842,8.498,6.442
+country,CRI,Costa Rica,north-america,2013,9.515,8.221,6.356
+country,CRI,Costa Rica,north-america,2014,9.227,7.977,6.267
+country,CRI,Costa Rica,north-america,2015,9.015,7.798,6.196
+country,CRI,Costa Rica,north-america,2016,8.899,7.703,6.154
+country,CRI,Costa Rica,north-america,2017,8.885,7.698,6.145
+country,CRI,Costa Rica,north-america,2018,8.96,7.771,6.172
+country,CRI,Costa Rica,north-america,2019,9.115,7.915,6.243
+country,CRI,Costa Rica,north-america,2020,9.33,8.108,6.365
+country,CRI,Costa Rica,north-america,2021,9.584,8.337,6.548
+country,CRI,Costa Rica,north-america,2022,9.864,8.59,6.787
+country,CRI,Costa Rica,north-america,2023,10.147,8.845,7.051
+country,CRI,Costa Rica,north-america,2024,10.407,9.081,7.303
+country,CUB,Cuba,north-america,1990,13.453,10.842,6.794
+country,CUB,Cuba,north-america,1991,12.813,10.312,6.57
+country,CUB,Cuba,north-america,1992,12.206,9.806,6.49
+country,CUB,Cuba,north-america,1993,11.641,9.336,6.334
+country,CUB,Cuba,north-america,1994,11.113,8.897,6.004
+country,CUB,Cuba,north-america,1995,10.618,8.485,5.56
+country,CUB,Cuba,north-america,1996,10.158,8.106,5.077
+country,CUB,Cuba,north-america,1997,9.731,7.754,4.649
+country,CUB,Cuba,north-america,1998,9.319,7.413,4.353
+country,CUB,Cuba,north-america,1999,8.935,7.097,4.214
+country,CUB,Cuba,north-america,2000,8.574,6.801,4.138
+country,CUB,Cuba,north-america,2001,8.235,6.523,4.041
+country,CUB,Cuba,north-america,2002,7.923,6.269,3.895
+country,CUB,Cuba,north-america,2003,7.623,6.027,3.701
+country,CUB,Cuba,north-america,2004,7.349,5.805,3.475
+country,CUB,Cuba,north-america,2005,7.09,5.596,3.273
+country,CUB,Cuba,north-america,2006,6.848,5.402,3.14
+country,CUB,Cuba,north-america,2007,6.642,5.238,3.062
+country,CUB,Cuba,north-america,2008,6.461,5.093,2.991
+country,CUB,Cuba,north-america,2009,6.315,4.978,2.912
+country,CUB,Cuba,north-america,2010,6.195,4.882,2.825
+country,CUB,Cuba,north-america,2011,6.103,4.811,2.741
+country,CUB,Cuba,north-america,2012,6.052,4.771,2.664
+country,CUB,Cuba,north-america,2013,6.041,4.761,2.605
+country,CUB,Cuba,north-america,2014,6.072,4.788,2.574
+country,CUB,Cuba,north-america,2015,6.143,4.846,2.574
+country,CUB,Cuba,north-america,2016,6.263,4.943,2.612
+country,CUB,Cuba,north-america,2017,6.426,5.074,2.712
+country,CUB,Cuba,north-america,2018,6.627,5.238,2.894
+country,CUB,Cuba,north-america,2019,6.879,5.441,3.169
+country,CUB,Cuba,north-america,2020,7.164,5.673,3.494
+country,CUB,Cuba,north-america,2021,7.487,5.936,3.8
+country,CUB,Cuba,north-america,2022,7.847,6.228,4.051
+country,CUB,Cuba,north-america,2023,8.213,6.527,4.204
+country,CUB,Cuba,north-america,2024,8.559,6.811,4.255
+country,DMA,Dominica,north-america,1990,18.524,14.935,10.758
+country,DMA,Dominica,north-america,1991,18.352,14.902,10.57
+country,DMA,Dominica,north-america,1992,18.248,14.922,10.451
+country,DMA,Dominica,north-america,1993,18.206,14.991,10.422
+country,DMA,Dominica,north-america,1994,18.221,15.102,10.511
+country,DMA,Dominica,north-america,1995,18.285,15.251,10.713
+country,DMA,Dominica,north-america,1996,18.403,15.446,11.001
+country,DMA,Dominica,north-america,1997,18.569,15.68,11.332
+country,DMA,Dominica,north-america,1998,18.789,15.961,11.706
+country,DMA,Dominica,north-america,1999,19.056,16.279,12.106
+country,DMA,Dominica,north-america,2000,19.371,16.64,12.528
+country,DMA,Dominica,north-america,2001,19.733,17.044,12.99
+country,DMA,Dominica,north-america,2002,20.14,17.485,13.502
+country,DMA,Dominica,north-america,2003,20.59,17.965,14.06
+country,DMA,Dominica,north-america,2004,21.075,18.481,14.643
+country,DMA,Dominica,north-america,2005,21.616,19.046,15.269
+country,DMA,Dominica,north-america,2006,22.187,19.638,15.965
+country,DMA,Dominica,north-america,2007,22.809,20.277,16.741
+country,DMA,Dominica,north-america,2008,23.471,20.954,17.617
+country,DMA,Dominica,north-america,2009,24.172,21.67,18.599
+country,DMA,Dominica,north-america,2010,24.931,22.44,19.66
+country,DMA,Dominica,north-america,2011,25.721,23.242,20.777
+country,DMA,Dominica,north-america,2012,26.548,24.08,21.924
+country,DMA,Dominica,north-america,2013,27.399,24.94,23.09
+country,DMA,Dominica,north-america,2014,28.288,25.841,24.263
+country,DMA,Dominica,north-america,2015,29.218,26.783,25.44
+country,DMA,Dominica,north-america,2016,30.175,27.751,26.532
+country,DMA,Dominica,north-america,2017,31.135,28.72,27.472
+country,DMA,Dominica,north-america,2018,32.064,29.659,28.268
+country,DMA,Dominica,north-america,2019,32.961,30.569,28.97
+country,DMA,Dominica,north-america,2020,33.751,31.374,29.573
+country,DMA,Dominica,north-america,2021,34.448,32.085,30.106
+country,DMA,Dominica,north-america,2022,35.011,32.662,30.542
+country,DMA,Dominica,north-america,2023,35.411,33.079,30.866
+country,DMA,Dominica,north-america,2024,35.658,33.349,31.065
+country,DOM,Dominican Republic,north-america,1990,59.285,47.976,24.322
+country,DOM,Dominican Republic,north-america,1991,56.841,46.218,23.747
+country,DOM,Dominican Republic,north-america,1992,54.418,44.458,23.279
+country,DOM,Dominican Republic,north-america,1993,52.06,42.722,22.946
+country,DOM,Dominican Republic,north-america,1994,49.775,41.024,22.76
+country,DOM,Dominican Republic,north-america,1995,47.641,39.437,22.677
+country,DOM,Dominican Republic,north-america,1996,45.64,37.943,22.716
+country,DOM,Dominican Republic,north-america,1997,43.828,36.579,22.794
+country,DOM,Dominican Republic,north-america,1998,42.2,35.365,22.903
+country,DOM,Dominican Republic,north-america,1999,40.809,34.34,22.938
+country,DOM,Dominican Republic,north-america,2000,39.596,33.451,22.927
+country,DOM,Dominican Republic,north-america,2001,38.585,32.723,22.87
+country,DOM,Dominican Republic,north-america,2002,37.713,32.104,22.833
+country,DOM,Dominican Republic,north-america,2003,37.04,31.651,22.857
+country,DOM,Dominican Republic,north-america,2004,36.447,31.258,22.928
+country,DOM,Dominican Republic,north-america,2005,35.991,30.976,23.054
+country,DOM,Dominican Republic,north-america,2006,35.604,30.751,23.248
+country,DOM,Dominican Republic,north-america,2007,35.324,30.617,23.457
+country,DOM,Dominican Republic,north-america,2008,35.105,30.536,23.653
+country,DOM,Dominican Republic,north-america,2009,34.948,30.511,23.811
+country,DOM,Dominican Republic,north-america,2010,34.853,30.531,23.952
+country,DOM,Dominican Republic,north-america,2011,34.768,30.553,24.082
+country,DOM,Dominican Republic,north-america,2012,34.772,30.648,24.19
+country,DOM,Dominican Republic,north-america,2013,34.812,30.77,24.258
+country,DOM,Dominican Republic,north-america,2014,34.85,30.896,24.315
+country,DOM,Dominican Republic,north-america,2015,34.883,31.017,24.364
+country,DOM,Dominican Republic,north-america,2016,34.945,31.16,24.405
+country,DOM,Dominican Republic,north-america,2017,34.917,31.221,24.388
+country,DOM,Dominican Republic,north-america,2018,34.743,31.135,24.231
+country,DOM,Dominican Republic,north-america,2019,34.353,30.853,23.913
+country,DOM,Dominican Republic,north-america,2020,33.78,30.389,23.473
+country,DOM,Dominican Republic,north-america,2021,33.039,29.774,22.991
+country,DOM,Dominican Republic,north-america,2022,32.301,29.147,22.474
+country,DOM,Dominican Republic,north-america,2023,31.476,28.441,21.821
+country,DOM,Dominican Republic,north-america,2024,30.634,27.71,21.242
+country,GRD,Grenada,north-america,1990,22.379,18.459,12.305
+country,GRD,Grenada,north-america,1991,21.349,17.695,11.527
+country,GRD,Grenada,north-america,1992,20.379,16.97,10.713
+country,GRD,Grenada,north-america,1993,19.478,16.293,9.902
+country,GRD,Grenada,north-america,1994,18.663,15.677,9.164
+country,GRD,Grenada,north-america,1995,17.934,15.126,8.567
+country,GRD,Grenada,north-america,1996,17.286,14.635,8.137
+country,GRD,Grenada,north-america,1997,16.725,14.213,7.891
+country,GRD,Grenada,north-america,1998,16.243,13.856,7.783
+country,GRD,Grenada,north-america,1999,15.84,13.563,7.77
+country,GRD,Grenada,north-america,2000,15.513,13.327,7.795
+country,GRD,Grenada,north-america,2001,15.258,13.155,7.836
+country,GRD,Grenada,north-america,2002,15.059,13.025,7.865
+country,GRD,Grenada,north-america,2003,14.925,12.949,7.881
+country,GRD,Grenada,north-america,2004,14.837,12.913,7.884
+country,GRD,Grenada,north-america,2005,14.808,12.93,7.912
+country,GRD,Grenada,north-america,2006,14.853,13.008,7.962
+country,GRD,Grenada,north-america,2007,14.95,13.133,8.086
+country,GRD,Grenada,north-america,2008,15.121,13.321,8.319
+country,GRD,Grenada,north-america,2009,15.368,13.574,8.657
+country,GRD,Grenada,north-america,2010,15.674,13.883,9.1
+country,GRD,Grenada,north-america,2011,16.03,14.242,9.619
+country,GRD,Grenada,north-america,2012,16.42,14.626,10.166
+country,GRD,Grenada,north-america,2013,16.811,15.018,10.69
+country,GRD,Grenada,north-america,2014,17.174,15.383,11.143
+country,GRD,Grenada,north-america,2015,17.533,15.745,11.525
+country,GRD,Grenada,north-america,2016,17.844,16.068,11.827
+country,GRD,Grenada,north-america,2017,18.101,16.345,12.069
+country,GRD,Grenada,north-america,2018,18.324,16.589,12.287
+country,GRD,Grenada,north-america,2019,18.515,16.802,12.483
+country,GRD,Grenada,north-america,2020,18.646,16.962,12.649
+country,GRD,Grenada,north-america,2021,18.66,17.01,12.722
+country,GRD,Grenada,north-america,2022,18.549,16.937,12.678
+country,GRD,Grenada,north-america,2023,18.299,16.735,12.522
+country,GRD,Grenada,north-america,2024,17.96,16.444,12.297
+country,GTM,Guatemala,north-america,1990,79.993,60.592,28.55
+country,GTM,Guatemala,north-america,1991,76.43,58.088,27.695
+country,GTM,Guatemala,north-america,1992,73.066,55.745,26.875
+country,GTM,Guatemala,north-america,1993,69.872,53.504,26.041
+country,GTM,Guatemala,north-america,1994,66.789,51.335,25.255
+country,GTM,Guatemala,north-america,1995,63.907,49.308,24.485
+country,GTM,Guatemala,north-america,1996,61.212,47.406,23.751
+country,GTM,Guatemala,north-america,1997,58.667,45.612,23.031
+country,GTM,Guatemala,north-america,1998,56.254,43.886,22.352
+country,GTM,Guatemala,north-america,1999,53.979,42.268,21.69
+country,GTM,Guatemala,north-america,2000,51.794,40.695,21.073
+country,GTM,Guatemala,north-america,2001,49.733,39.219,20.472
+country,GTM,Guatemala,north-america,2002,47.747,37.785,19.902
+country,GTM,Guatemala,north-america,2003,45.891,36.449,19.369
+country,GTM,Guatemala,north-america,2004,44.092,35.139,18.853
+country,GTM,Guatemala,north-america,2005,42.362,33.869,18.39
+country,GTM,Guatemala,north-america,2006,40.691,32.653,17.947
+country,GTM,Guatemala,north-america,2007,39.077,31.453,17.521
+country,GTM,Guatemala,north-america,2008,37.523,30.288,17.102
+country,GTM,Guatemala,north-america,2009,36.007,29.15,16.559
+country,GTM,Guatemala,north-america,2010,34.531,28.037,15.944
+country,GTM,Guatemala,north-america,2011,33.132,26.97,15.298
+country,GTM,Guatemala,north-america,2012,31.775,25.951,14.679
+country,GTM,Guatemala,north-america,2013,30.444,24.942,14.081
+country,GTM,Guatemala,north-america,2014,29.204,23.997,13.503
+country,GTM,Guatemala,north-america,2015,28.067,23.118,12.991
+country,GTM,Guatemala,north-america,2016,27.029,22.315,12.517
+country,GTM,Guatemala,north-america,2017,26.08,21.58,12.068
+country,GTM,Guatemala,north-america,2018,25.127,20.836,11.641
+country,GTM,Guatemala,north-america,2019,24.288,20.175,11.241
+country,GTM,Guatemala,north-america,2020,23.468,19.528,10.862
+country,GTM,Guatemala,north-america,2021,22.672,18.911,10.48
+country,GTM,Guatemala,north-america,2022,21.899,18.294,10.104
+country,GTM,Guatemala,north-america,2023,21.171,17.716,9.765
+country,GTM,Guatemala,north-america,2024,20.509,17.194,9.453
+country,HND,Honduras,north-america,1990,58.315,44.654,22.076
+country,HND,Honduras,north-america,1991,55.589,42.706,21.243
+country,HND,Honduras,north-america,1992,53.054,40.892,20.559
+country,HND,Honduras,north-america,1993,50.699,39.231,20.057
+country,HND,Honduras,north-america,1994,48.523,37.672,19.7
+country,HND,Honduras,north-america,1995,46.445,36.186,19.413
+country,HND,Honduras,north-america,1996,44.473,34.795,19.149
+country,HND,Honduras,north-america,1997,42.591,33.46,18.886
+country,HND,Honduras,north-america,1998,65.547,41.477,19.01
+country,HND,Honduras,north-america,1999,38.998,30.876,18.277
+country,HND,Honduras,north-america,2000,37.28,29.622,17.934
+country,HND,Honduras,north-america,2001,35.627,28.414,17.406
+country,HND,Honduras,north-america,2002,34.042,27.248,16.846
+country,HND,Honduras,north-america,2003,32.536,26.13,16.352
+country,HND,Honduras,north-america,2004,31.123,25.083,15.903
+country,HND,Honduras,north-america,2005,29.802,24.1,15.515
+country,HND,Honduras,north-america,2006,28.574,23.186,15.156
+country,HND,Honduras,north-america,2007,27.418,22.324,14.796
+country,HND,Honduras,north-america,2008,26.358,21.532,14.434
+country,HND,Honduras,north-america,2009,25.371,20.794,14.04
+country,HND,Honduras,north-america,2010,24.427,20.092,13.633
+country,HND,Honduras,north-america,2011,23.53,19.42,13.192
+country,HND,Honduras,north-america,2012,22.696,18.794,12.755
+country,HND,Honduras,north-america,2013,21.889,18.19,12.32
+country,HND,Honduras,north-america,2014,21.109,17.596,11.887
+country,HND,Honduras,north-america,2015,20.349,17.013,11.469
+country,HND,Honduras,north-america,2016,19.62,16.456,11.056
+country,HND,Honduras,north-america,2017,18.911,15.913,10.675
+country,HND,Honduras,north-america,2018,18.249,15.398,10.307
+country,HND,Honduras,north-america,2019,17.656,14.932,9.95
+country,HND,Honduras,north-america,2020,17.069,14.456,9.609
+country,HND,Honduras,north-america,2021,16.513,14.012,9.276
+country,HND,Honduras,north-america,2022,15.981,13.584,8.96
+country,HND,Honduras,north-america,2023,15.468,13.168,8.669
+country,HND,Honduras,north-america,2024,14.955,12.753,8.399
+country,HTI,Haiti,north-america,1990,144.515,98.589,38.691
+country,HTI,Haiti,north-america,1991,140.327,95.745,37.08
+country,HTI,Haiti,north-america,1992,136.196,92.961,35.737
+country,HTI,Haiti,north-america,1993,131.921,90.131,34.692
+country,HTI,Haiti,north-america,1994,127.663,87.306,33.793
+country,HTI,Haiti,north-america,1995,123.312,84.444,32.983
+country,HTI,Haiti,north-america,1996,118.966,81.584,32.232
+country,HTI,Haiti,north-america,1997,114.716,78.782,31.494
+country,HTI,Haiti,north-america,1998,110.587,76.088,30.725
+country,HTI,Haiti,north-america,1999,106.624,73.47,30.059
+country,HTI,Haiti,north-america,2000,102.884,71.064,29.536
+country,HTI,Haiti,north-america,2001,99.36,68.766,29.145
+country,HTI,Haiti,north-america,2002,96.185,66.713,28.994
+country,HTI,Haiti,north-america,2003,93.3,64.872,29.014
+country,HTI,Haiti,north-america,2004,90.71,63.238,29.054
+country,HTI,Haiti,north-america,2005,88.352,61.757,29.052
+country,HTI,Haiti,north-america,2006,86.189,60.423,28.966
+country,HTI,Haiti,north-america,2007,84.112,59.143,28.822
+country,HTI,Haiti,north-america,2008,82.168,57.955,28.576
+country,HTI,Haiti,north-america,2009,80.245,56.759,28.344
+country,HTI,Haiti,north-america,2010,137.697,79.287,29.121
+country,HTI,Haiti,north-america,2011,76.5,54.382,27.938
+country,HTI,Haiti,north-america,2012,74.643,53.226,27.702
+country,HTI,Haiti,north-america,2013,72.805,52.044,27.418
+country,HTI,Haiti,north-america,2014,70.946,50.869,27.09
+country,HTI,Haiti,north-america,2015,69.125,49.709,26.703
+country,HTI,Haiti,north-america,2016,67.241,48.484,26.25
+country,HTI,Haiti,north-america,2017,65.318,47.239,25.826
+country,HTI,Haiti,north-america,2018,63.427,46.03,25.444
+country,HTI,Haiti,north-america,2019,61.473,44.732,25.018
+country,HTI,Haiti,north-america,2020,59.764,43.627,24.525
+country,HTI,Haiti,north-america,2021,58.054,42.5,24.001
+country,HTI,Haiti,north-america,2022,56.221,41.293,23.605
+country,HTI,Haiti,north-america,2023,54.426,40.09,23.122
+country,HTI,Haiti,north-america,2024,52.753,38.986,22.632
+country,JAM,Jamaica,north-america,1990,27.967,24.708,18.417
+country,JAM,Jamaica,north-america,1991,27.269,24.144,18.169
+country,JAM,Jamaica,north-america,1992,26.529,23.543,17.939
+country,JAM,Jamaica,north-america,1993,25.77,22.923,17.689
+country,JAM,Jamaica,north-america,1994,25.025,22.309,17.438
+country,JAM,Jamaica,north-america,1995,24.253,21.664,17.195
+country,JAM,Jamaica,north-america,1996,23.449,20.983,16.947
+country,JAM,Jamaica,north-america,1997,22.628,20.284,16.711
+country,JAM,Jamaica,north-america,1998,21.868,19.635,16.505
+country,JAM,Jamaica,north-america,1999,21.148,19.021,16.257
+country,JAM,Jamaica,north-america,2000,20.498,18.468,15.974
+country,JAM,Jamaica,north-america,2001,19.97,18.02,15.728
+country,JAM,Jamaica,north-america,2002,19.57,17.685,15.528
+country,JAM,Jamaica,north-america,2003,19.301,17.467,15.405
+country,JAM,Jamaica,north-america,2004,19.148,17.352,15.319
+country,JAM,Jamaica,north-america,2005,19.085,17.32,15.29
+country,JAM,Jamaica,north-america,2006,19.084,17.34,15.274
+country,JAM,Jamaica,north-america,2007,19.102,17.376,15.255
+country,JAM,Jamaica,north-america,2008,19.1,17.393,15.203
+country,JAM,Jamaica,north-america,2009,19.077,17.391,15.125
+country,JAM,Jamaica,north-america,2010,19.044,17.379,15.043
+country,JAM,Jamaica,north-america,2011,18.981,17.34,14.944
+country,JAM,Jamaica,north-america,2012,18.927,17.307,14.827
+country,JAM,Jamaica,north-america,2013,18.863,17.264,14.692
+country,JAM,Jamaica,north-america,2014,18.796,17.215,14.516
+country,JAM,Jamaica,north-america,2015,18.726,17.163,14.3
+country,JAM,Jamaica,north-america,2016,18.692,17.144,14.102
+country,JAM,Jamaica,north-america,2017,18.703,17.163,13.993
+country,JAM,Jamaica,north-america,2018,18.741,17.205,14.035
+country,JAM,Jamaica,north-america,2019,18.773,17.244,14.119
+country,JAM,Jamaica,north-america,2020,18.729,17.212,14.165
+country,JAM,Jamaica,north-america,2021,18.603,17.107,14.13
+country,JAM,Jamaica,north-america,2022,18.4,16.93,14.031
+country,JAM,Jamaica,north-america,2023,18.127,16.689,13.872
+country,JAM,Jamaica,north-america,2024,17.794,16.394,13.653
+country,KNA,Saint Kitts and Nevis,north-america,1990,30.287,25.236,18.743
+country,KNA,Saint Kitts and Nevis,north-america,1991,29.557,24.664,18.461
+country,KNA,Saint Kitts and Nevis,north-america,1992,28.967,24.203,18.252
+country,KNA,Saint Kitts and Nevis,north-america,1993,28.486,23.831,18.048
+country,KNA,Saint Kitts and Nevis,north-america,1994,28.038,23.479,17.837
+country,KNA,Saint Kitts and Nevis,north-america,1995,27.549,23.098,17.582
+country,KNA,Saint Kitts and Nevis,north-america,1996,27.026,22.694,17.246
+country,KNA,Saint Kitts and Nevis,north-america,1997,26.382,22.185,16.837
+country,KNA,Saint Kitts and Nevis,north-america,1998,25.631,21.583,16.358
+country,KNA,Saint Kitts and Nevis,north-america,1999,24.806,20.917,15.825
+country,KNA,Saint Kitts and Nevis,north-america,2000,23.892,20.175,15.247
+country,KNA,Saint Kitts and Nevis,north-america,2001,22.941,19.394,14.615
+country,KNA,Saint Kitts and Nevis,north-america,2002,22.002,18.628,13.995
+country,KNA,Saint Kitts and Nevis,north-america,2003,21.103,17.893,13.415
+country,KNA,Saint Kitts and Nevis,north-america,2004,20.339,17.273,12.879
+country,KNA,Saint Kitts and Nevis,north-america,2005,19.72,16.78,12.423
+country,KNA,Saint Kitts and Nevis,north-america,2006,19.244,16.405,12.077
+country,KNA,Saint Kitts and Nevis,north-america,2007,18.918,16.161,11.823
+country,KNA,Saint Kitts and Nevis,north-america,2008,18.752,16.043,11.685
+country,KNA,Saint Kitts and Nevis,north-america,2009,18.722,16.045,11.633
+country,KNA,Saint Kitts and Nevis,north-america,2010,18.772,16.118,11.659
+country,KNA,Saint Kitts and Nevis,north-america,2011,18.9,16.262,11.745
+country,KNA,Saint Kitts and Nevis,north-america,2012,19.087,16.455,11.903
+country,KNA,Saint Kitts and Nevis,north-america,2013,19.301,16.676,12.105
+country,KNA,Saint Kitts and Nevis,north-america,2014,19.442,16.842,12.231
+country,KNA,Saint Kitts and Nevis,north-america,2015,19.44,16.87,12.267
+country,KNA,Saint Kitts and Nevis,north-america,2016,19.262,16.744,12.212
+country,KNA,Saint Kitts and Nevis,north-america,2017,18.968,16.514,12.055
+country,KNA,Saint Kitts and Nevis,north-america,2018,18.611,16.23,11.827
+country,KNA,Saint Kitts and Nevis,north-america,2019,18.223,15.914,11.537
+country,KNA,Saint Kitts and Nevis,north-america,2020,17.772,15.542,11.228
+country,KNA,Saint Kitts and Nevis,north-america,2021,17.32,15.171,10.928
+country,KNA,Saint Kitts and Nevis,north-america,2022,16.827,14.76,10.639
+country,KNA,Saint Kitts and Nevis,north-america,2023,16.367,14.378,10.304
+country,KNA,Saint Kitts and Nevis,north-america,2024,15.854,13.945,9.996
+country,LCA,Saint Lucia,north-america,1990,20.834,17.286,12.005
+country,LCA,Saint Lucia,north-america,1991,20.395,16.996,11.563
+country,LCA,Saint Lucia,north-america,1992,20.022,16.756,11.129
+country,LCA,Saint Lucia,north-america,1993,19.7,16.556,10.756
+country,LCA,Saint Lucia,north-america,1994,19.424,16.393,10.471
+country,LCA,Saint Lucia,north-america,1995,19.178,16.25,10.317
+country,LCA,Saint Lucia,north-america,1996,18.972,16.136,10.314
+country,LCA,Saint Lucia,north-america,1997,18.793,16.042,10.446
+country,LCA,Saint Lucia,north-america,1998,18.658,15.986,10.693
+country,LCA,Saint Lucia,north-america,1999,18.55,15.949,11.026
+country,LCA,Saint Lucia,north-america,2000,18.487,15.953,11.419
+country,LCA,Saint Lucia,north-america,2001,18.44,15.966,11.819
+country,LCA,Saint Lucia,north-america,2002,18.425,16.008,12.201
+country,LCA,Saint Lucia,north-america,2003,18.441,16.075,12.537
+country,LCA,Saint Lucia,north-america,2004,18.469,16.153,12.806
+country,LCA,Saint Lucia,north-america,2005,18.516,16.244,12.987
+country,LCA,Saint Lucia,north-america,2006,18.578,16.348,13.098
+country,LCA,Saint Lucia,north-america,2007,18.633,16.446,13.16
+country,LCA,Saint Lucia,north-america,2008,18.7,16.554,13.206
+country,LCA,Saint Lucia,north-america,2009,18.759,16.654,13.278
+country,LCA,Saint Lucia,north-america,2010,18.801,16.738,13.407
+country,LCA,Saint Lucia,north-america,2011,18.827,16.805,13.537
+country,LCA,Saint Lucia,north-america,2012,18.839,16.86,13.632
+country,LCA,Saint Lucia,north-america,2013,18.823,16.89,13.661
+country,LCA,Saint Lucia,north-america,2014,18.789,16.9,13.61
+country,LCA,Saint Lucia,north-america,2015,18.729,16.887,13.479
+country,LCA,Saint Lucia,north-america,2016,18.637,16.845,13.253
+country,LCA,Saint Lucia,north-america,2017,18.519,16.78,12.962
+country,LCA,Saint Lucia,north-america,2018,18.391,16.705,12.619
+country,LCA,Saint Lucia,north-america,2019,18.23,16.595,12.289
+country,LCA,Saint Lucia,north-america,2020,18.058,16.475,12.014
+country,LCA,Saint Lucia,north-america,2021,17.859,16.328,11.784
+country,LCA,Saint Lucia,north-america,2022,17.664,16.181,11.589
+country,LCA,Saint Lucia,north-america,2023,17.451,16.014,11.403
+country,LCA,Saint Lucia,north-america,2024,17.235,15.839,11.251
+country,MEX,Mexico,north-america,1990,44.85,38.172,22.035
+country,MEX,Mexico,north-america,1991,42.74,36.493,21.396
+country,MEX,Mexico,north-america,1992,40.693,34.834,20.769
+country,MEX,Mexico,north-america,1993,38.733,33.251,20.108
+country,MEX,Mexico,north-america,1994,36.864,31.732,19.425
+country,MEX,Mexico,north-america,1995,35.075,30.27,18.539
+country,MEX,Mexico,north-america,1996,33.385,28.887,17.617
+country,MEX,Mexico,north-america,1997,31.755,27.548,16.718
+country,MEX,Mexico,north-america,1998,30.23,26.284,15.8
+country,MEX,Mexico,north-america,1999,28.783,25.088,14.873
+country,MEX,Mexico,north-america,2000,27.419,23.962,13.942
+country,MEX,Mexico,north-america,2001,26.16,22.916,12.96
+country,MEX,Mexico,north-america,2002,24.987,21.936,11.955
+country,MEX,Mexico,north-america,2003,23.919,21.045,10.988
+country,MEX,Mexico,north-america,2004,22.959,20.247,10.15
+country,MEX,Mexico,north-america,2005,22.105,19.546,9.514
+country,MEX,Mexico,north-america,2006,21.337,18.911,9.115
+country,MEX,Mexico,north-america,2007,20.657,18.351,8.981
+country,MEX,Mexico,north-america,2008,20.041,17.85,9.001
+country,MEX,Mexico,north-america,2009,19.481,17.395,9.004
+country,MEX,Mexico,north-america,2010,18.947,16.966,8.91
+country,MEX,Mexico,north-america,2011,18.442,16.562,8.776
+country,MEX,Mexico,north-america,2012,17.948,16.165,8.654
+country,MEX,Mexico,north-america,2013,17.482,15.786,8.56
+country,MEX,Mexico,north-america,2014,17.027,15.412,8.49
+country,MEX,Mexico,north-america,2015,16.584,15.049,8.473
+country,MEX,Mexico,north-america,2016,16.166,14.706,8.607
+country,MEX,Mexico,north-america,2017,15.76,14.375,8.951
+country,MEX,Mexico,north-america,2018,15.357,14.045,9.325
+country,MEX,Mexico,north-america,2019,14.968,13.726,9.489
+country,MEX,Mexico,north-america,2020,14.595,13.417,9.36
+country,MEX,Mexico,north-america,2021,14.214,13.097,9.076
+country,MEX,Mexico,north-america,2022,13.819,12.756,8.779
+country,MEX,Mexico,north-america,2023,13.433,12.419,8.494
+country,MEX,Mexico,north-america,2024,13.052,12.084,8.233
+country,MSR,Montserrat,north-america,1990,20.468,18.583,10.986
+country,MSR,Montserrat,north-america,1991,19.634,17.893,10.517
+country,MSR,Montserrat,north-america,1992,18.853,17.243,10.105
+country,MSR,Montserrat,north-america,1993,18.121,16.625,9.706
+country,MSR,Montserrat,north-america,1994,17.448,16.057,9.338
+country,MSR,Montserrat,north-america,1995,16.801,15.508,8.972
+country,MSR,Montserrat,north-america,1996,16.18,14.983,8.6
+country,MSR,Montserrat,north-america,1997,15.608,14.496,8.28
+country,MSR,Montserrat,north-america,1998,15.047,14.013,7.984
+country,MSR,Montserrat,north-america,1999,14.498,13.539,7.672
+country,MSR,Montserrat,north-america,2000,13.971,13.081,7.373
+country,MSR,Montserrat,north-america,2001,13.498,12.66,7.134
+country,MSR,Montserrat,north-america,2002,13.048,12.261,6.872
+country,MSR,Montserrat,north-america,2003,12.585,11.841,6.649
+country,MSR,Montserrat,north-america,2004,12.154,11.449,6.438
+country,MSR,Montserrat,north-america,2005,11.722,11.055,6.224
+country,MSR,Montserrat,north-america,2006,11.35,10.716,6.0
+country,MSR,Montserrat,north-america,2007,10.953,10.349,5.81
+country,MSR,Montserrat,north-america,2008,10.618,10.04,5.624
+country,MSR,Montserrat,north-america,2009,10.264,9.712,5.43
+country,MSR,Montserrat,north-america,2010,9.94,9.413,5.252
+country,MSR,Montserrat,north-america,2011,9.675,9.166,5.095
+country,MSR,Montserrat,north-america,2012,9.348,8.862,4.902
+country,MSR,Montserrat,north-america,2013,9.045,8.581,4.763
+country,MSR,Montserrat,north-america,2014,8.752,8.309,4.601
+country,MSR,Montserrat,north-america,2015,8.459,8.035,4.457
+country,MSR,Montserrat,north-america,2016,8.197,7.791,4.314
+country,MSR,Montserrat,north-america,2017,7.934,7.544,4.171
+country,MSR,Montserrat,north-america,2018,7.703,7.327,4.051
+country,MSR,Montserrat,north-america,2019,7.464,7.103,3.907
+country,MSR,Montserrat,north-america,2020,7.225,6.879,3.78
+country,MSR,Montserrat,north-america,2021,6.995,6.664,3.659
+country,MSR,Montserrat,north-america,2022,6.765,6.448,3.532
+country,MSR,Montserrat,north-america,2023,6.558,6.253,3.41
+country,MSR,Montserrat,north-america,2024,6.354,6.063,3.299
+country,NIC,Nicaragua,north-america,1990,68.62,56.787,23.516
+country,NIC,Nicaragua,north-america,1991,64.94,53.957,22.646
+country,NIC,Nicaragua,north-america,1992,61.102,50.965,21.781
+country,NIC,Nicaragua,north-america,1993,57.487,48.133,21.004
+country,NIC,Nicaragua,north-america,1994,54.179,45.543,20.319
+country,NIC,Nicaragua,north-america,1995,51.129,43.12,19.641
+country,NIC,Nicaragua,north-america,1996,48.031,40.626,18.937
+country,NIC,Nicaragua,north-america,1997,44.999,38.152,18.197
+country,NIC,Nicaragua,north-america,1998,49.381,38.47,17.628
+country,NIC,Nicaragua,north-america,1999,39.443,33.524,16.91
+country,NIC,Nicaragua,north-america,2000,37.128,31.598,16.401
+country,NIC,Nicaragua,north-america,2001,35.267,30.06,15.812
+country,NIC,Nicaragua,north-america,2002,33.772,28.84,15.303
+country,NIC,Nicaragua,north-america,2003,32.404,27.723,14.938
+country,NIC,Nicaragua,north-america,2004,31.054,26.612,14.62
+country,NIC,Nicaragua,north-america,2005,29.692,25.493,14.386
+country,NIC,Nicaragua,north-america,2006,28.379,24.419,14.163
+country,NIC,Nicaragua,north-america,2007,27.076,23.339,13.91
+country,NIC,Nicaragua,north-america,2008,25.768,22.258,13.658
+country,NIC,Nicaragua,north-america,2009,24.488,21.197,13.374
+country,NIC,Nicaragua,north-america,2010,23.169,20.099,13.065
+country,NIC,Nicaragua,north-america,2011,21.891,19.026,12.704
+country,NIC,Nicaragua,north-america,2012,20.641,17.978,12.27
+country,NIC,Nicaragua,north-america,2013,19.432,16.954,11.748
+country,NIC,Nicaragua,north-america,2014,18.271,15.971,11.165
+country,NIC,Nicaragua,north-america,2015,17.174,15.039,10.513
+country,NIC,Nicaragua,north-america,2016,16.144,14.157,9.814
+country,NIC,Nicaragua,north-america,2017,15.271,13.413,9.21
+country,NIC,Nicaragua,north-america,2018,14.632,12.868,8.834
+country,NIC,Nicaragua,north-america,2019,14.271,12.568,8.714
+country,NIC,Nicaragua,north-america,2020,14.152,12.476,8.644
+country,NIC,Nicaragua,north-america,2021,14.181,12.513,8.396
+country,NIC,Nicaragua,north-america,2022,14.284,12.602,7.937
+country,NIC,Nicaragua,north-america,2023,13.836,12.048,7.096
+country,NIC,Nicaragua,north-america,2024,11.239,9.437,5.31
+country,PAN,Panama,north-america,1990,30.391,23.995,15.908
+country,PAN,Panama,north-america,1991,29.687,23.477,15.415
+country,PAN,Panama,north-america,1992,29.094,23.044,15.054
+country,PAN,Panama,north-america,1993,28.671,22.734,14.705
+country,PAN,Panama,north-america,1994,28.319,22.48,14.435
+country,PAN,Panama,north-america,1995,28.036,22.273,14.188
+country,PAN,Panama,north-america,1996,27.727,22.048,13.937
+country,PAN,Panama,north-america,1997,27.358,21.778,13.695
+country,PAN,Panama,north-america,1998,26.914,21.438,13.369
+country,PAN,Panama,north-america,1999,26.36,21.003,12.965
+country,PAN,Panama,north-america,2000,25.714,20.495,12.521
+country,PAN,Panama,north-america,2001,24.982,19.914,12.039
+country,PAN,Panama,north-america,2002,24.201,19.297,11.576
+country,PAN,Panama,north-america,2003,23.424,18.68,11.113
+country,PAN,Panama,north-america,2004,22.628,18.048,10.651
+country,PAN,Panama,north-america,2005,21.872,17.44,10.173
+country,PAN,Panama,north-america,2006,21.153,16.865,9.757
+country,PAN,Panama,north-america,2007,20.47,16.316,9.365
+country,PAN,Panama,north-america,2008,19.842,15.814,8.99
+country,PAN,Panama,north-america,2009,19.24,15.331,8.64
+country,PAN,Panama,north-america,2010,18.713,14.907,8.295
+country,PAN,Panama,north-america,2011,18.251,14.535,7.973
+country,PAN,Panama,north-america,2012,17.865,14.226,7.703
+country,PAN,Panama,north-america,2013,17.543,13.964,7.472
+country,PAN,Panama,north-america,2014,17.307,13.771,7.319
+country,PAN,Panama,north-america,2015,17.135,13.628,7.279
+country,PAN,Panama,north-america,2016,16.962,13.483,7.327
+country,PAN,Panama,north-america,2017,16.696,13.262,7.414
+country,PAN,Panama,north-america,2018,16.305,12.937,7.494
+country,PAN,Panama,north-america,2019,15.866,12.568,7.572
+country,PAN,Panama,north-america,2020,15.466,12.228,7.59
+country,PAN,Panama,north-america,2021,15.18,11.975,7.446
+country,PAN,Panama,north-america,2022,15.074,11.864,6.954
+country,PAN,Panama,north-america,2023,15.147,11.892,6.133
+country,PAN,Panama,north-america,2024,15.277,11.974,5.295
+country,SLV,El Salvador,north-america,1990,59.539,47.242,22.444
+country,SLV,El Salvador,north-america,1991,56.214,44.769,21.751
+country,SLV,El Salvador,north-america,1992,53.04,42.396,21.03
+country,SLV,El Salvador,north-america,1993,49.975,40.099,20.251
+country,SLV,El Salvador,north-america,1994,47.018,37.854,19.494
+country,SLV,El Salvador,north-america,1995,44.18,35.696,18.749
+country,SLV,El Salvador,north-america,1996,41.445,33.599,18.022
+country,SLV,El Salvador,north-america,1997,38.864,31.614,17.268
+country,SLV,El Salvador,north-america,1998,36.448,29.754,16.503
+country,SLV,El Salvador,north-america,1999,34.236,28.036,15.469
+country,SLV,El Salvador,north-america,2000,32.186,26.444,14.502
+country,SLV,El Salvador,north-america,2001,30.287,24.966,13.641
+country,SLV,El Salvador,north-america,2002,28.566,23.617,12.842
+country,SLV,El Salvador,north-america,2003,26.934,22.343,12.105
+country,SLV,El Salvador,north-america,2004,25.415,21.149,11.426
+country,SLV,El Salvador,north-america,2005,24.004,20.034,10.793
+country,SLV,El Salvador,north-america,2006,22.697,19.005,10.204
+country,SLV,El Salvador,north-america,2007,21.495,18.054,9.668
+country,SLV,El Salvador,north-america,2008,20.378,17.17,9.177
+country,SLV,El Salvador,north-america,2009,19.363,16.366,8.717
+country,SLV,El Salvador,north-america,2010,18.434,15.63,8.284
+country,SLV,El Salvador,north-america,2011,17.553,14.927,7.881
+country,SLV,El Salvador,north-america,2012,16.739,14.284,7.49
+country,SLV,El Salvador,north-america,2013,15.973,13.676,7.104
+country,SLV,El Salvador,north-america,2014,15.27,13.116,6.743
+country,SLV,El Salvador,north-america,2015,14.581,12.561,6.403
+country,SLV,El Salvador,north-america,2016,13.932,12.037,6.094
+country,SLV,El Salvador,north-america,2017,13.312,11.534,5.807
+country,SLV,El Salvador,north-america,2018,12.735,11.065,5.531
+country,SLV,El Salvador,north-america,2019,12.209,10.637,5.284
+country,SLV,El Salvador,north-america,2020,11.699,10.215,5.052
+country,SLV,El Salvador,north-america,2021,11.245,9.839,4.854
+country,SLV,El Salvador,north-america,2022,10.826,9.488,4.655
+country,SLV,El Salvador,north-america,2023,10.43,9.157,4.496
+country,SLV,El Salvador,north-america,2024,10.047,8.836,4.335
+country,TCA,Turks and Caicos Islands,north-america,1990,20.798,15.374,11.121
+country,TCA,Turks and Caicos Islands,north-america,1991,19.674,14.458,10.505
+country,TCA,Turks and Caicos Islands,north-america,1992,18.586,13.58,9.915
+country,TCA,Turks and Caicos Islands,north-america,1993,17.578,12.765,9.337
+country,TCA,Turks and Caicos Islands,north-america,1994,16.621,11.996,8.824
+country,TCA,Turks and Caicos Islands,north-america,1995,15.69,11.253,8.343
+country,TCA,Turks and Caicos Islands,north-america,1996,14.801,10.549,7.894
+country,TCA,Turks and Caicos Islands,north-america,1997,13.978,9.895,7.45
+country,TCA,Turks and Caicos Islands,north-america,1998,13.201,9.29,7.036
+country,TCA,Turks and Caicos Islands,north-america,1999,12.464,8.722,6.651
+country,TCA,Turks and Caicos Islands,north-america,2000,11.742,8.175,6.283
+country,TCA,Turks and Caicos Islands,north-america,2001,11.083,7.678,5.932
+country,TCA,Turks and Caicos Islands,north-america,2002,10.459,7.21,5.62
+country,TCA,Turks and Caicos Islands,north-america,2003,9.884,6.779,5.326
+country,TCA,Turks and Caicos Islands,north-america,2004,9.362,6.392,5.048
+country,TCA,Turks and Caicos Islands,north-america,2005,8.904,6.049,4.806
+country,TCA,Turks and Caicos Islands,north-america,2006,8.504,5.753,4.579
+country,TCA,Turks and Caicos Islands,north-america,2007,8.134,5.481,4.379
+country,TCA,Turks and Caicos Islands,north-america,2008,7.803,5.238,4.187
+country,TCA,Turks and Caicos Islands,north-america,2009,7.514,5.02,4.01
+country,TCA,Turks and Caicos Islands,north-america,2010,7.257,4.835,3.862
+country,TCA,Turks and Caicos Islands,north-america,2011,7.006,4.649,3.721
+country,TCA,Turks and Caicos Islands,north-america,2012,6.793,4.49,3.586
+country,TCA,Turks and Caicos Islands,north-america,2013,6.581,4.337,3.454
+country,TCA,Turks and Caicos Islands,north-america,2014,6.387,4.193,3.346
+country,TCA,Turks and Caicos Islands,north-america,2015,6.21,4.063,3.246
+country,TCA,Turks and Caicos Islands,north-america,2016,6.013,3.921,3.138
+country,TCA,Turks and Caicos Islands,north-america,2017,5.826,3.791,3.044
+country,TCA,Turks and Caicos Islands,north-america,2018,5.641,3.661,2.952
+country,TCA,Turks and Caicos Islands,north-america,2019,5.475,3.552,2.85
+country,TCA,Turks and Caicos Islands,north-america,2020,5.299,3.44,2.751
+country,TCA,Turks and Caicos Islands,north-america,2021,5.13,3.335,2.662
+country,TCA,Turks and Caicos Islands,north-america,2022,4.959,3.228,2.576
+country,TCA,Turks and Caicos Islands,north-america,2023,4.805,3.139,2.5
+country,TCA,Turks and Caicos Islands,north-america,2024,4.653,3.048,2.419
+country,TTO,Trinidad and Tobago,north-america,1990,32.275,29.433,21.725
+country,TTO,Trinidad and Tobago,north-america,1991,31.849,29.04,21.447
+country,TTO,Trinidad and Tobago,north-america,1992,31.427,28.648,21.199
+country,TTO,Trinidad and Tobago,north-america,1993,31.076,28.32,21.003
+country,TTO,Trinidad and Tobago,north-america,1994,30.746,28.013,20.843
+country,TTO,Trinidad and Tobago,north-america,1995,30.445,27.731,20.679
+country,TTO,Trinidad and Tobago,north-america,1996,30.141,27.437,20.522
+country,TTO,Trinidad and Tobago,north-america,1997,29.835,27.155,20.367
+country,TTO,Trinidad and Tobago,north-america,1998,29.532,26.881,20.192
+country,TTO,Trinidad and Tobago,north-america,1999,29.201,26.578,19.991
+country,TTO,Trinidad and Tobago,north-america,2000,28.845,26.25,19.766
+country,TTO,Trinidad and Tobago,north-america,2001,28.493,25.922,19.535
+country,TTO,Trinidad and Tobago,north-america,2002,28.124,25.59,19.269
+country,TTO,Trinidad and Tobago,north-america,2003,27.716,25.212,19.017
+country,TTO,Trinidad and Tobago,north-america,2004,27.323,24.837,18.737
+country,TTO,Trinidad and Tobago,north-america,2005,26.924,24.453,18.444
+country,TTO,Trinidad and Tobago,north-america,2006,26.502,24.057,18.151
+country,TTO,Trinidad and Tobago,north-america,2007,26.069,23.662,17.829
+country,TTO,Trinidad and Tobago,north-america,2008,25.654,23.28,17.521
+country,TTO,Trinidad and Tobago,north-america,2009,25.256,22.915,17.196
+country,TTO,Trinidad and Tobago,north-america,2010,24.815,22.495,16.889
+country,TTO,Trinidad and Tobago,north-america,2011,24.376,22.088,16.606
+country,TTO,Trinidad and Tobago,north-america,2012,23.944,21.693,16.339
+country,TTO,Trinidad and Tobago,north-america,2013,23.537,21.32,16.057
+country,TTO,Trinidad and Tobago,north-america,2014,23.128,20.94,15.769
+country,TTO,Trinidad and Tobago,north-america,2015,22.724,20.572,15.459
+country,TTO,Trinidad and Tobago,north-america,2016,22.345,20.227,15.166
+country,TTO,Trinidad and Tobago,north-america,2017,21.964,19.875,14.872
+country,TTO,Trinidad and Tobago,north-america,2018,21.574,19.52,14.575
+country,TTO,Trinidad and Tobago,north-america,2019,21.176,19.162,14.301
+country,TTO,Trinidad and Tobago,north-america,2020,20.805,18.83,14.011
+country,TTO,Trinidad and Tobago,north-america,2021,20.359,18.428,13.697
+country,TTO,Trinidad and Tobago,north-america,2022,19.872,17.987,13.362
+country,TTO,Trinidad and Tobago,north-america,2023,19.341,17.519,12.977
+country,TTO,Trinidad and Tobago,north-america,2024,18.779,17.024,12.636
+country,USA,United States of America,north-america,1990,11.234,9.377,5.766
+country,USA,United States of America,north-america,1991,10.875,9.079,5.582
+country,USA,United States of America,north-america,1992,10.502,8.77,5.408
+country,USA,United States of America,north-america,1993,10.132,8.465,5.239
+country,USA,United States of America,north-america,1994,9.781,8.176,5.097
+country,USA,United States of America,north-america,1995,9.463,7.917,4.999
+country,USA,United States of America,north-america,1996,9.182,7.691,4.925
+country,USA,United States of America,north-america,1997,8.944,7.501,4.839
+country,USA,United States of America,north-america,1998,8.748,7.348,4.731
+country,USA,United States of America,north-america,1999,8.585,7.222,4.65
+country,USA,United States of America,north-america,2000,8.447,7.118,4.632
+country,USA,United States of America,north-america,2001,8.33,7.032,4.652
+country,USA,United States of America,north-america,2002,8.231,6.96,4.654
+country,USA,United States of America,north-america,2003,8.142,6.897,4.608
+country,USA,United States of America,north-america,2004,8.056,6.834,4.541
+country,USA,United States of America,north-america,2005,7.963,6.765,4.48
+country,USA,United States of America,north-america,2006,7.856,6.683,4.418
+country,USA,United States of America,north-america,2007,7.735,6.587,4.336
+country,USA,United States of America,north-america,2008,7.598,6.475,4.233
+country,USA,United States of America,north-america,2009,7.451,6.354,4.143
+country,USA,United States of America,north-america,2010,7.306,6.232,4.093
+country,USA,United States of America,north-america,2011,7.167,6.114,4.072
+country,USA,United States of America,north-america,2012,7.042,6.009,4.052
+country,USA,United States of America,north-america,2013,6.935,5.917,4.015
+country,USA,United States of America,north-america,2014,6.839,5.834,3.96
+country,USA,United States of America,north-america,2015,6.753,5.759,3.886
+country,USA,United States of America,north-america,2016,6.674,5.689,3.816
+country,USA,United States of America,north-america,2017,6.602,5.625,3.777
+country,USA,United States of America,north-america,2018,6.54,5.567,3.771
+country,USA,United States of America,north-america,2019,6.494,5.524,3.742
+country,USA,United States of America,north-america,2020,6.47,5.498,3.642
+country,USA,United States of America,north-america,2021,6.465,5.489,3.521
+country,USA,United States of America,north-america,2022,6.473,5.491,3.477
+country,USA,United States of America,north-america,2023,6.483,5.494,3.55
+country,USA,United States of America,north-america,2024,6.472,5.482,3.652
+country,VCT,Saint Vincent and the Grenadines,north-america,1990,23.772,19.528,12.574
+country,VCT,Saint Vincent and the Grenadines,north-america,1991,23.085,19.044,12.419
+country,VCT,Saint Vincent and the Grenadines,north-america,1992,22.612,18.736,12.394
+country,VCT,Saint Vincent and the Grenadines,north-america,1993,22.353,18.602,12.481
+country,VCT,Saint Vincent and the Grenadines,north-america,1994,22.256,18.601,12.624
+country,VCT,Saint Vincent and the Grenadines,north-america,1995,22.263,18.689,12.788
+country,VCT,Saint Vincent and the Grenadines,north-america,1996,22.335,18.826,12.935
+country,VCT,Saint Vincent and the Grenadines,north-america,1997,22.432,18.985,13.047
+country,VCT,Saint Vincent and the Grenadines,north-america,1998,22.511,19.123,13.135
+country,VCT,Saint Vincent and the Grenadines,north-america,1999,22.547,19.226,13.236
+country,VCT,Saint Vincent and the Grenadines,north-america,2000,22.56,19.304,13.346
+country,VCT,Saint Vincent and the Grenadines,north-america,2001,22.57,19.382,13.456
+country,VCT,Saint Vincent and the Grenadines,north-america,2002,22.578,19.453,13.579
+country,VCT,Saint Vincent and the Grenadines,north-america,2003,22.619,19.551,13.667
+country,VCT,Saint Vincent and the Grenadines,north-america,2004,22.687,19.675,13.705
+country,VCT,Saint Vincent and the Grenadines,north-america,2005,22.754,19.788,13.741
+country,VCT,Saint Vincent and the Grenadines,north-america,2006,22.776,19.864,13.783
+country,VCT,Saint Vincent and the Grenadines,north-america,2007,22.699,19.863,13.806
+country,VCT,Saint Vincent and the Grenadines,north-america,2008,22.445,19.693,13.788
+country,VCT,Saint Vincent and the Grenadines,north-america,2009,22.006,19.359,13.683
+country,VCT,Saint Vincent and the Grenadines,north-america,2010,21.405,18.876,13.474
+country,VCT,Saint Vincent and the Grenadines,north-america,2011,20.701,18.296,13.1
+country,VCT,Saint Vincent and the Grenadines,north-america,2012,19.903,17.632,12.618
+country,VCT,Saint Vincent and the Grenadines,north-america,2013,19.061,16.92,12.114
+country,VCT,Saint Vincent and the Grenadines,north-america,2014,18.21,16.201,11.605
+country,VCT,Saint Vincent and the Grenadines,north-america,2015,17.374,15.492,11.165
+country,VCT,Saint Vincent and the Grenadines,north-america,2016,16.563,14.8,10.788
+country,VCT,Saint Vincent and the Grenadines,north-america,2017,15.767,14.12,10.486
+country,VCT,Saint Vincent and the Grenadines,north-america,2018,15.001,13.465,10.254
+country,VCT,Saint Vincent and the Grenadines,north-america,2019,14.271,12.834,10.079
+country,VCT,Saint Vincent and the Grenadines,north-america,2020,13.585,12.241,9.932
+country,VCT,Saint Vincent and the Grenadines,north-america,2021,12.922,11.665,9.746
+country,VCT,Saint Vincent and the Grenadines,north-america,2022,12.296,11.119,9.508
+country,VCT,Saint Vincent and the Grenadines,north-america,2023,11.76,10.651,9.253
+country,VCT,Saint Vincent and the Grenadines,north-america,2024,11.277,10.227,8.952
+country,VGB,British Virgin Islands,north-america,1990,22.949,19.194,12.337
+country,VGB,British Virgin Islands,north-america,1991,21.898,18.382,11.776
+country,VGB,British Virgin Islands,north-america,1992,20.972,17.668,11.299
+country,VGB,British Virgin Islands,north-america,1993,20.162,17.048,10.868
+country,VGB,British Virgin Islands,north-america,1994,19.429,16.48,10.478
+country,VGB,British Virgin Islands,north-america,1995,18.851,16.046,10.126
+country,VGB,British Virgin Islands,north-america,1996,18.325,15.65,9.812
+country,VGB,British Virgin Islands,north-america,1997,17.865,15.316,9.573
+country,VGB,British Virgin Islands,north-america,1998,17.486,15.051,9.354
+country,VGB,British Virgin Islands,north-america,1999,17.148,14.817,9.183
+country,VGB,British Virgin Islands,north-america,2000,16.839,14.599,9.014
+country,VGB,British Virgin Islands,north-america,2001,16.579,14.422,8.872
+country,VGB,British Virgin Islands,north-america,2002,16.351,14.277,8.721
+country,VGB,British Virgin Islands,north-america,2003,16.145,14.15,8.612
+country,VGB,British Virgin Islands,north-america,2004,15.992,14.061,8.532
+country,VGB,British Virgin Islands,north-america,2005,15.855,13.982,8.469
+country,VGB,British Virgin Islands,north-america,2006,15.759,13.949,8.423
+country,VGB,British Virgin Islands,north-america,2007,15.703,13.945,8.393
+country,VGB,British Virgin Islands,north-america,2008,15.664,13.958,8.372
+country,VGB,British Virgin Islands,north-america,2009,15.644,13.983,8.368
+country,VGB,British Virgin Islands,north-america,2010,15.635,14.02,8.352
+country,VGB,British Virgin Islands,north-america,2011,15.631,14.058,8.346
+country,VGB,British Virgin Islands,north-america,2012,15.635,14.104,8.314
+country,VGB,British Virgin Islands,north-america,2013,15.624,14.137,8.309
+country,VGB,British Virgin Islands,north-america,2014,15.604,14.159,8.273
+country,VGB,British Virgin Islands,north-america,2015,15.473,14.077,8.168
+country,VGB,British Virgin Islands,north-america,2016,15.231,13.883,8.031
+country,VGB,British Virgin Islands,north-america,2017,14.925,13.63,7.884
+country,VGB,British Virgin Islands,north-america,2018,14.595,13.35,7.666
+country,VGB,British Virgin Islands,north-america,2019,14.213,13.017,7.476
+country,VGB,British Virgin Islands,north-america,2020,13.844,12.694,7.269
+country,VGB,British Virgin Islands,north-america,2021,13.52,12.413,7.067
+country,VGB,British Virgin Islands,north-america,2022,13.125,12.061,6.859
+country,VGB,British Virgin Islands,north-america,2023,12.738,11.715,6.644
+country,VGB,British Virgin Islands,north-america,2024,12.376,11.394,6.436

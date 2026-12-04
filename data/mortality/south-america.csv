@@ -1,0 +1,421 @@
+geo_type,geo_code,geo_name,continent,year,u5_per_1000,infant_per_1000,neonatal_per_1000
+country,ARG,Argentina,south-america,1990,28.779,24.826,14.924
+country,ARG,Argentina,south-america,1991,28.331,24.459,14.679
+country,ARG,Argentina,south-america,1992,27.587,23.832,14.64
+country,ARG,Argentina,south-america,1993,26.58,22.97,14.581
+country,ARG,Argentina,south-america,1994,25.414,21.968,14.229
+country,ARG,Argentina,south-america,1995,24.21,20.926,13.41
+country,ARG,Argentina,south-america,1996,23.03,19.904,12.377
+country,ARG,Argentina,south-america,1997,21.909,18.931,11.558
+country,ARG,Argentina,south-america,1998,20.889,18.045,11.141
+country,ARG,Argentina,south-america,1999,20.024,17.291,11.015
+country,ARG,Argentina,south-america,2000,19.356,16.707,11.042
+country,ARG,Argentina,south-america,2001,18.818,16.236,11.027
+country,ARG,Argentina,south-america,2002,18.318,15.799,10.762
+country,ARG,Argentina,south-america,2003,17.802,15.347,10.203
+country,ARG,Argentina,south-america,2004,17.27,14.881,9.579
+country,ARG,Argentina,south-america,2005,16.748,14.424,9.109
+country,ARG,Argentina,south-america,2006,16.247,13.986,8.781
+country,ARG,Argentina,south-america,2007,15.798,13.591,8.454
+country,ARG,Argentina,south-america,2008,15.387,13.23,8.086
+country,ARG,Argentina,south-america,2009,14.951,12.848,7.774
+country,ARG,Argentina,south-america,2010,14.44,12.4,7.598
+country,ARG,Argentina,south-america,2011,13.868,11.899,7.521
+country,ARG,Argentina,south-america,2012,13.28,11.385,7.442
+country,ARG,Argentina,south-america,2013,12.71,10.885,7.299
+country,ARG,Argentina,south-america,2014,12.192,10.43,7.082
+country,ARG,Argentina,south-america,2015,11.744,10.033,6.796
+country,ARG,Argentina,south-america,2016,11.36,9.693,6.507
+country,ARG,Argentina,south-america,2017,11.031,9.399,6.295
+country,ARG,Argentina,south-america,2018,10.745,9.143,6.188
+country,ARG,Argentina,south-america,2019,10.492,8.914,6.125
+country,ARG,Argentina,south-america,2020,10.272,8.714,6.038
+country,ARG,Argentina,south-america,2021,10.07,8.531,5.902
+country,ARG,Argentina,south-america,2022,9.884,8.359,5.675
+country,ARG,Argentina,south-america,2023,9.712,8.199,5.371
+country,ARG,Argentina,south-america,2024,9.514,8.023,5.071
+country,BOL,Bolivia (Plurinational State of),south-america,1990,117.802,88.984,40.078
+country,BOL,Bolivia (Plurinational State of),south-america,1991,112.972,85.888,38.948
+country,BOL,Bolivia (Plurinational State of),south-america,1992,108.211,82.806,37.812
+country,BOL,Bolivia (Plurinational State of),south-america,1993,103.49,79.734,36.683
+country,BOL,Bolivia (Plurinational State of),south-america,1994,98.829,76.693,35.509
+country,BOL,Bolivia (Plurinational State of),south-america,1995,94.126,73.563,34.287
+country,BOL,Bolivia (Plurinational State of),south-america,1996,89.4,70.356,33.046
+country,BOL,Bolivia (Plurinational State of),south-america,1997,84.649,67.072,31.742
+country,BOL,Bolivia (Plurinational State of),south-america,1998,79.93,63.779,30.393
+country,BOL,Bolivia (Plurinational State of),south-america,1999,75.27,60.466,29.102
+country,BOL,Bolivia (Plurinational State of),south-america,2000,70.708,57.177,27.856
+country,BOL,Bolivia (Plurinational State of),south-america,2001,66.312,53.984,26.705
+country,BOL,Bolivia (Plurinational State of),south-america,2002,62.132,50.912,25.649
+country,BOL,Bolivia (Plurinational State of),south-america,2003,58.192,48.007,24.634
+country,BOL,Bolivia (Plurinational State of),south-america,2004,54.48,45.222,23.643
+country,BOL,Bolivia (Plurinational State of),south-america,2005,51.013,42.588,22.645
+country,BOL,Bolivia (Plurinational State of),south-america,2006,47.74,40.085,21.682
+country,BOL,Bolivia (Plurinational State of),south-america,2007,44.67,37.725,20.739
+country,BOL,Bolivia (Plurinational State of),south-america,2008,41.804,35.5,19.82
+country,BOL,Bolivia (Plurinational State of),south-america,2009,39.147,33.42,18.926
+country,BOL,Bolivia (Plurinational State of),south-america,2010,36.686,31.489,17.995
+country,BOL,Bolivia (Plurinational State of),south-america,2011,34.445,29.718,16.824
+country,BOL,Bolivia (Plurinational State of),south-america,2012,32.33,28.035,15.726
+country,BOL,Bolivia (Plurinational State of),south-america,2013,30.32,26.418,14.72
+country,BOL,Bolivia (Plurinational State of),south-america,2014,28.435,24.894,13.757
+country,BOL,Bolivia (Plurinational State of),south-america,2015,26.678,23.461,12.835
+country,BOL,Bolivia (Plurinational State of),south-america,2016,25.012,22.092,11.991
+country,BOL,Bolivia (Plurinational State of),south-america,2017,23.449,20.797,11.193
+country,BOL,Bolivia (Plurinational State of),south-america,2018,21.984,19.575,10.44
+country,BOL,Bolivia (Plurinational State of),south-america,2019,20.601,18.416,9.739
+country,BOL,Bolivia (Plurinational State of),south-america,2020,19.344,17.36,9.108
+country,BOL,Bolivia (Plurinational State of),south-america,2021,18.219,16.402,8.553
+country,BOL,Bolivia (Plurinational State of),south-america,2022,17.26,15.581,8.091
+country,BOL,Bolivia (Plurinational State of),south-america,2023,16.428,14.866,7.692
+country,BOL,Bolivia (Plurinational State of),south-america,2024,15.696,14.226,7.342
+country,BRA,Brazil,south-america,1990,62.827,51.922,25.069
+country,BRA,Brazil,south-america,1991,60.052,49.755,24.103
+country,BRA,Brazil,south-america,1992,57.07,47.405,23.202
+country,BRA,Brazil,south-america,1993,53.948,44.917,22.4
+country,BRA,Brazil,south-america,1994,50.771,42.372,21.723
+country,BRA,Brazil,south-america,1995,47.668,39.873,21.126
+country,BRA,Brazil,south-america,1996,44.694,37.484,20.585
+country,BRA,Brazil,south-america,1997,41.89,35.21,20.065
+country,BRA,Brazil,south-america,1998,39.258,33.075,19.517
+country,BRA,Brazil,south-america,1999,36.783,31.061,18.944
+country,BRA,Brazil,south-america,2000,34.445,29.147,18.058
+country,BRA,Brazil,south-america,2001,32.228,27.325,17.15
+country,BRA,Brazil,south-america,2002,30.133,25.597,16.276
+country,BRA,Brazil,south-america,2003,28.184,23.979,15.449
+country,BRA,Brazil,south-america,2004,26.334,22.442,14.639
+country,BRA,Brazil,south-america,2005,24.626,21.017,13.893
+country,BRA,Brazil,south-america,2006,23.081,19.728,13.2
+country,BRA,Brazil,south-america,2007,21.721,18.588,12.583
+country,BRA,Brazil,south-america,2008,20.525,17.582,12.037
+country,BRA,Brazil,south-america,2009,19.49,16.711,11.543
+country,BRA,Brazil,south-america,2010,18.608,15.966,11.095
+country,BRA,Brazil,south-america,2011,17.859,15.333,10.679
+country,BRA,Brazil,south-america,2012,17.239,14.807,10.295
+country,BRA,Brazil,south-america,2013,16.726,14.371,9.965
+country,BRA,Brazil,south-america,2014,16.306,14.014,9.718
+country,BRA,Brazil,south-america,2015,15.963,13.725,9.527
+country,BRA,Brazil,south-america,2016,16.771,14.579,10.05
+country,BRA,Brazil,south-america,2017,15.427,13.275,9.208
+country,BRA,Brazil,south-america,2018,15.217,13.096,9.136
+country,BRA,Brazil,south-america,2019,15.03,12.938,9.167
+country,BRA,Brazil,south-america,2020,14.874,12.805,9.163
+country,BRA,Brazil,south-america,2021,14.724,12.681,8.893
+country,BRA,Brazil,south-america,2022,14.588,12.569,8.282
+country,BRA,Brazil,south-america,2023,14.425,12.431,7.596
+country,BRA,Brazil,south-america,2024,14.217,12.26,7.125
+country,CHL,Chile,south-america,1990,19.034,15.942,8.55
+country,CHL,Chile,south-america,1991,17.614,14.741,7.985
+country,CHL,Chile,south-america,1992,16.253,13.595,7.478
+country,CHL,Chile,south-america,1993,14.999,12.542,7.061
+country,CHL,Chile,south-america,1994,13.902,11.624,6.741
+country,CHL,Chile,south-america,1995,13.067,10.929,6.522
+country,CHL,Chile,south-america,1996,12.563,10.512,6.397
+country,CHL,Chile,south-america,1997,12.245,10.254,6.312
+country,CHL,Chile,south-america,1998,11.911,9.985,6.181
+country,CHL,Chile,south-america,1999,11.45,9.609,5.973
+country,CHL,Chile,south-america,2000,10.901,9.16,5.727
+country,CHL,Chile,south-america,2001,10.331,8.695,5.492
+country,CHL,Chile,south-america,2002,9.82,8.279,5.323
+country,CHL,Chile,south-america,2003,9.449,7.983,5.276
+country,CHL,Chile,south-america,2004,9.239,7.822,5.354
+country,CHL,Chile,south-america,2005,9.117,7.737,5.449
+country,CHL,Chile,south-america,2006,9.011,7.665,5.466
+country,CHL,Chile,south-america,2007,8.915,7.601,5.413
+country,CHL,Chile,south-america,2008,8.846,7.558,5.355
+country,CHL,Chile,south-america,2009,8.798,7.532,5.328
+country,CHL,Chile,south-america,2010,8.732,7.489,5.315
+country,CHL,Chile,south-america,2011,8.612,7.397,5.298
+country,CHL,Chile,south-america,2012,8.442,7.259,5.274
+country,CHL,Chile,south-america,2013,8.252,7.104,5.254
+country,CHL,Chile,south-america,2014,8.064,6.947,5.239
+country,CHL,Chile,south-america,2015,7.894,6.805,5.232
+country,CHL,Chile,south-america,2016,7.746,6.678,5.23
+country,CHL,Chile,south-america,2017,7.574,6.53,5.183
+country,CHL,Chile,south-america,2018,7.323,6.312,5.017
+country,CHL,Chile,south-america,2019,7.004,6.035,4.749
+country,CHL,Chile,south-america,2020,6.766,5.827,4.525
+country,CHL,Chile,south-america,2021,6.729,5.791,4.469
+country,CHL,Chile,south-america,2022,6.817,5.862,4.545
+country,CHL,Chile,south-america,2023,6.858,5.892,4.642
+country,CHL,Chile,south-america,2024,6.753,5.798,4.678
+country,COL,Colombia,south-america,1990,35.779,29.649,18.144
+country,COL,Colombia,south-america,1991,34.536,28.756,17.67
+country,COL,Colombia,south-america,1992,33.337,27.886,17.222
+country,COL,Colombia,south-america,1993,32.175,27.03,16.77
+country,COL,Colombia,south-america,1994,31.024,26.172,16.314
+country,COL,Colombia,south-america,1995,29.892,25.321,15.85
+country,COL,Colombia,south-america,1996,28.802,24.492,15.372
+country,COL,Colombia,south-america,1997,27.772,23.705,14.898
+country,COL,Colombia,south-america,1998,26.796,22.953,14.408
+country,COL,Colombia,south-america,1999,25.872,22.243,13.939
+country,COL,Colombia,south-america,2000,25.02,21.587,13.496
+country,COL,Colombia,south-america,2001,24.222,20.967,13.084
+country,COL,Colombia,south-america,2002,23.455,20.367,12.691
+country,COL,Colombia,south-america,2003,22.743,19.814,12.335
+country,COL,Colombia,south-america,2004,22.051,19.274,11.987
+country,COL,Colombia,south-america,2005,21.377,18.741,11.655
+country,COL,Colombia,south-america,2006,20.724,18.222,11.323
+country,COL,Colombia,south-america,2007,20.087,17.712,10.982
+country,COL,Colombia,south-america,2008,19.454,17.199,10.646
+country,COL,Colombia,south-america,2009,18.833,16.696,10.305
+country,COL,Colombia,south-america,2010,18.215,16.193,9.98
+country,COL,Colombia,south-america,2011,17.636,15.72,9.64
+country,COL,Colombia,south-america,2012,17.064,15.25,9.331
+country,COL,Colombia,south-america,2013,16.496,14.78,9.03
+country,COL,Colombia,south-america,2014,15.956,14.322,8.734
+country,COL,Colombia,south-america,2015,15.453,13.894,8.45
+country,COL,Colombia,south-america,2016,14.96,13.473,8.178
+country,COL,Colombia,south-america,2017,14.471,13.053,7.905
+country,COL,Colombia,south-america,2018,14.006,12.651,7.655
+country,COL,Colombia,south-america,2019,13.548,12.254,7.41
+country,COL,Colombia,south-america,2020,13.122,11.885,7.186
+country,COL,Colombia,south-america,2021,12.703,11.517,6.94
+country,COL,Colombia,south-america,2022,12.299,11.161,6.704
+country,COL,Colombia,south-america,2023,11.91,10.819,6.479
+country,COL,Colombia,south-america,2024,11.541,10.494,6.264
+country,ECU,Ecuador,south-america,1990,53.695,42.65,22.315
+country,ECU,Ecuador,south-america,1991,51.057,40.674,21.669
+country,ECU,Ecuador,south-america,1992,48.412,38.669,21.021
+country,ECU,Ecuador,south-america,1993,45.835,36.718,20.35
+country,ECU,Ecuador,south-america,1994,43.205,34.709,19.652
+country,ECU,Ecuador,south-america,1995,40.547,32.653,18.901
+country,ECU,Ecuador,south-america,1996,37.987,30.672,18.134
+country,ECU,Ecuador,south-america,1997,35.564,28.799,17.137
+country,ECU,Ecuador,south-america,1998,33.32,27.058,16.021
+country,ECU,Ecuador,south-america,1999,31.341,25.52,15.026
+country,ECU,Ecuador,south-america,2000,29.55,24.127,14.147
+country,ECU,Ecuador,south-america,2001,28.0,22.927,13.384
+country,ECU,Ecuador,south-america,2002,26.648,21.88,12.737
+country,ECU,Ecuador,south-america,2003,25.515,21.002,12.173
+country,ECU,Ecuador,south-america,2004,24.493,20.216,11.653
+country,ECU,Ecuador,south-america,2005,23.557,19.495,11.167
+country,ECU,Ecuador,south-america,2006,22.676,18.808,10.701
+country,ECU,Ecuador,south-america,2007,21.783,18.109,10.27
+country,ECU,Ecuador,south-america,2008,20.885,17.4,9.849
+country,ECU,Ecuador,south-america,2009,19.996,16.692,9.414
+country,ECU,Ecuador,south-america,2010,19.116,15.985,9.001
+country,ECU,Ecuador,south-america,2011,18.244,15.282,8.597
+country,ECU,Ecuador,south-america,2012,17.401,14.6,8.201
+country,ECU,Ecuador,south-america,2013,16.628,13.97,7.849
+country,ECU,Ecuador,south-america,2014,15.933,13.404,7.531
+country,ECU,Ecuador,south-america,2015,15.341,12.921,7.267
+country,ECU,Ecuador,south-america,2016,14.844,12.518,7.086
+country,ECU,Ecuador,south-america,2017,14.429,12.18,6.973
+country,ECU,Ecuador,south-america,2018,14.085,11.901,6.945
+country,ECU,Ecuador,south-america,2019,13.805,11.676,6.989
+country,ECU,Ecuador,south-america,2020,13.567,11.487,7.073
+country,ECU,Ecuador,south-america,2021,13.364,11.324,7.145
+country,ECU,Ecuador,south-america,2022,13.195,11.191,7.151
+country,ECU,Ecuador,south-america,2023,13.046,11.074,7.088
+country,ECU,Ecuador,south-america,2024,12.884,10.948,6.994
+country,GUY,Guyana,south-america,1990,61.384,53.276,31.204
+country,GUY,Guyana,south-america,1991,59.798,52.021,31.087
+country,GUY,Guyana,south-america,1992,58.126,50.678,30.865
+country,GUY,Guyana,south-america,1993,56.495,49.367,30.586
+country,GUY,Guyana,south-america,1994,54.937,48.103,30.297
+country,GUY,Guyana,south-america,1995,53.39,46.847,29.92
+country,GUY,Guyana,south-america,1996,51.944,45.678,29.503
+country,GUY,Guyana,south-america,1997,50.583,44.583,29.006
+country,GUY,Guyana,south-america,1998,49.246,43.512,28.387
+country,GUY,Guyana,south-america,1999,47.99,42.503,27.786
+country,GUY,Guyana,south-america,2000,46.739,41.482,27.194
+country,GUY,Guyana,south-america,2001,45.585,40.545,26.658
+country,GUY,Guyana,south-america,2002,44.503,39.677,26.147
+country,GUY,Guyana,south-america,2003,43.427,38.778,25.7
+country,GUY,Guyana,south-america,2004,42.485,38.028,25.266
+country,GUY,Guyana,south-america,2005,41.585,37.295,24.847
+country,GUY,Guyana,south-america,2006,40.73,36.607,24.447
+country,GUY,Guyana,south-america,2007,39.917,35.947,24.031
+country,GUY,Guyana,south-america,2008,39.141,35.307,23.633
+country,GUY,Guyana,south-america,2009,38.33,34.64,23.23
+country,GUY,Guyana,south-america,2010,37.585,34.047,22.837
+country,GUY,Guyana,south-america,2011,36.844,33.436,22.498
+country,GUY,Guyana,south-america,2012,36.042,32.771,22.041
+country,GUY,Guyana,south-america,2013,35.235,32.091,21.515
+country,GUY,Guyana,south-america,2014,34.331,31.318,20.961
+country,GUY,Guyana,south-america,2015,33.324,30.438,20.308
+country,GUY,Guyana,south-america,2016,32.371,29.609,19.706
+country,GUY,Guyana,south-america,2017,31.448,28.79,19.143
+country,GUY,Guyana,south-america,2018,30.471,27.927,18.54
+country,GUY,Guyana,south-america,2019,29.559,27.125,17.982
+country,GUY,Guyana,south-america,2020,28.641,26.299,17.448
+country,GUY,Guyana,south-america,2021,27.783,25.528,16.874
+country,GUY,Guyana,south-america,2022,26.929,24.763,16.333
+country,GUY,Guyana,south-america,2023,26.018,23.954,15.79
+country,GUY,Guyana,south-america,2024,25.21,23.235,15.279
+country,PER,Peru,south-america,1990,80.631,59.961,27.982
+country,PER,Peru,south-america,1991,76.222,57.016,26.933
+country,PER,Peru,south-america,1992,71.782,53.994,25.804
+country,PER,Peru,south-america,1993,67.262,50.875,24.593
+country,PER,Peru,south-america,1994,62.663,47.664,23.299
+country,PER,Peru,south-america,1995,58.073,44.418,21.958
+country,PER,Peru,south-america,1996,53.594,41.212,20.617
+country,PER,Peru,south-america,1997,49.334,38.136,19.321
+country,PER,Peru,south-america,1998,45.336,35.227,18.116
+country,PER,Peru,south-america,1999,41.659,32.529,17.026
+country,PER,Peru,south-america,2000,38.309,30.058,16.129
+country,PER,Peru,south-america,2001,35.325,27.845,15.227
+country,PER,Peru,south-america,2002,32.689,25.885,14.334
+country,PER,Peru,south-america,2003,30.385,24.167,13.577
+country,PER,Peru,south-america,2004,28.365,22.66,12.919
+country,PER,Peru,south-america,2005,26.601,21.334,12.304
+country,PER,Peru,south-america,2006,25.015,20.137,11.696
+country,PER,Peru,south-america,2007,23.593,19.069,11.113
+country,PER,Peru,south-america,2008,22.332,18.114,10.586
+country,PER,Peru,south-america,2009,21.205,17.258,10.125
+country,PER,Peru,south-america,2010,20.186,16.486,9.705
+country,PER,Peru,south-america,2011,19.272,15.792,9.318
+country,PER,Peru,south-america,2012,18.472,15.188,8.957
+country,PER,Peru,south-america,2013,17.774,14.661,8.65
+country,PER,Peru,south-america,2014,17.163,14.198,8.393
+country,PER,Peru,south-america,2015,16.62,13.791,8.18
+country,PER,Peru,south-america,2016,16.139,13.435,7.998
+country,PER,Peru,south-america,2017,15.71,13.121,7.836
+country,PER,Peru,south-america,2018,15.3,12.823,7.673
+country,PER,Peru,south-america,2019,14.898,12.524,7.504
+country,PER,Peru,south-america,2020,14.512,12.235,7.322
+country,PER,Peru,south-america,2021,14.116,11.936,7.129
+country,PER,Peru,south-america,2022,13.716,11.625,6.924
+country,PER,Peru,south-america,2023,13.302,11.3,6.723
+country,PER,Peru,south-america,2024,12.905,10.983,6.517
+country,PRY,Paraguay,south-america,1990,45.606,37.834,22.071
+country,PRY,Paraguay,south-america,1991,43.926,36.547,21.597
+country,PRY,Paraguay,south-america,1992,42.371,35.345,21.117
+country,PRY,Paraguay,south-america,1993,40.912,34.22,20.671
+country,PRY,Paraguay,south-america,1994,39.554,33.175,20.275
+country,PRY,Paraguay,south-america,1995,38.373,32.294,19.911
+country,PRY,Paraguay,south-america,1996,37.279,31.462,19.587
+country,PRY,Paraguay,south-america,1997,36.257,30.694,19.215
+country,PRY,Paraguay,south-america,1998,35.349,30.018,18.798
+country,PRY,Paraguay,south-america,1999,34.492,29.371,18.349
+country,PRY,Paraguay,south-america,2000,33.646,28.717,17.977
+country,PRY,Paraguay,south-america,2001,32.816,28.089,17.56
+country,PRY,Paraguay,south-america,2002,32.005,27.474,17.111
+country,PRY,Paraguay,south-america,2003,31.251,26.917,16.692
+country,PRY,Paraguay,south-america,2004,30.51,26.356,16.268
+country,PRY,Paraguay,south-america,2005,29.731,25.751,15.821
+country,PRY,Paraguay,south-america,2006,28.948,25.131,15.403
+country,PRY,Paraguay,south-america,2007,28.159,24.497,14.972
+country,PRY,Paraguay,south-america,2008,27.33,23.825,14.549
+country,PRY,Paraguay,south-america,2009,26.513,23.162,14.12
+country,PRY,Paraguay,south-america,2010,25.718,22.497,13.705
+country,PRY,Paraguay,south-america,2011,24.941,21.852,13.238
+country,PRY,Paraguay,south-america,2012,24.166,21.2,12.85
+country,PRY,Paraguay,south-america,2013,23.428,20.588,12.446
+country,PRY,Paraguay,south-america,2014,22.711,19.982,12.078
+country,PRY,Paraguay,south-america,2015,21.914,19.315,11.717
+country,PRY,Paraguay,south-america,2016,21.179,18.692,11.31
+country,PRY,Paraguay,south-america,2017,20.529,18.141,10.934
+country,PRY,Paraguay,south-america,2018,19.852,17.571,10.523
+country,PRY,Paraguay,south-america,2019,19.239,17.045,10.182
+country,PRY,Paraguay,south-america,2020,18.613,16.513,9.839
+country,PRY,Paraguay,south-america,2021,18.029,16.015,9.516
+country,PRY,Paraguay,south-america,2022,17.453,15.518,9.196
+country,PRY,Paraguay,south-america,2023,16.861,15.007,8.904
+country,PRY,Paraguay,south-america,2024,16.308,14.533,8.589
+country,SUR,Suriname,south-america,1990,44.811,37.291,20.492
+country,SUR,Suriname,south-america,1991,43.315,36.314,20.085
+country,SUR,Suriname,south-america,1992,41.814,35.31,19.668
+country,SUR,Suriname,south-america,1993,40.27,34.24,19.196
+country,SUR,Suriname,south-america,1994,38.795,33.164,18.886
+country,SUR,Suriname,south-america,1995,37.379,32.146,18.584
+country,SUR,Suriname,south-america,1996,35.984,31.125,18.239
+country,SUR,Suriname,south-america,1997,34.647,30.134,17.811
+country,SUR,Suriname,south-america,1998,33.386,29.17,17.422
+country,SUR,Suriname,south-america,1999,32.158,28.218,17.069
+country,SUR,Suriname,south-america,2000,31.048,27.346,16.922
+country,SUR,Suriname,south-america,2001,29.972,26.493,16.874
+country,SUR,Suriname,south-america,2002,28.995,25.755,16.926
+country,SUR,Suriname,south-america,2003,28.082,25.016,17.01
+country,SUR,Suriname,south-america,2004,27.238,24.356,16.987
+country,SUR,Suriname,south-america,2005,26.468,23.752,16.844
+country,SUR,Suriname,south-america,2006,25.74,23.181,16.578
+country,SUR,Suriname,south-america,2007,25.052,22.628,16.238
+country,SUR,Suriname,south-america,2008,24.415,22.112,15.8
+country,SUR,Suriname,south-america,2009,23.806,21.624,15.33
+country,SUR,Suriname,south-america,2010,23.245,21.171,14.866
+country,SUR,Suriname,south-america,2011,22.696,20.737,14.405
+country,SUR,Suriname,south-america,2012,22.168,20.311,14.012
+country,SUR,Suriname,south-america,2013,21.646,19.885,13.644
+country,SUR,Suriname,south-america,2014,21.125,19.454,13.293
+country,SUR,Suriname,south-america,2015,20.594,19.006,12.914
+country,SUR,Suriname,south-america,2016,20.073,18.567,12.494
+country,SUR,Suriname,south-america,2017,19.471,18.043,12.117
+country,SUR,Suriname,south-america,2018,18.94,17.58,11.772
+country,SUR,Suriname,south-america,2019,18.404,17.107,11.401
+country,SUR,Suriname,south-america,2020,17.883,16.645,11.039
+country,SUR,Suriname,south-america,2021,17.35,16.166,10.668
+country,SUR,Suriname,south-america,2022,16.771,15.64,10.325
+country,SUR,Suriname,south-america,2023,16.267,15.187,9.993
+country,SUR,Suriname,south-america,2024,15.793,14.758,9.667
+country,URY,Uruguay,south-america,1990,23.601,20.745,11.817
+country,URY,Uruguay,south-america,1991,23.195,20.356,11.682
+country,URY,Uruguay,south-america,1992,22.864,20.036,11.538
+country,URY,Uruguay,south-america,1993,22.49,19.681,11.347
+country,URY,Uruguay,south-america,1994,21.98,19.204,10.968
+country,URY,Uruguay,south-america,1995,21.253,18.541,10.348
+country,URY,Uruguay,south-america,1996,20.346,17.723,9.641
+country,URY,Uruguay,south-america,1997,19.358,16.839,9.073
+country,URY,Uruguay,south-america,1998,18.399,15.982,8.747
+country,URY,Uruguay,south-america,1999,17.58,15.25,8.58
+country,URY,Uruguay,south-america,2000,16.984,14.715,8.47
+country,URY,Uruguay,south-america,2001,16.56,14.329,8.371
+country,URY,Uruguay,south-america,2002,16.18,13.984,8.235
+country,URY,Uruguay,south-america,2003,15.742,13.586,8.03
+country,URY,Uruguay,south-america,2004,15.174,13.079,7.719
+country,URY,Uruguay,south-america,2005,14.432,12.422,7.289
+country,URY,Uruguay,south-america,2006,13.579,11.671,6.755
+country,URY,Uruguay,south-america,2007,12.723,10.919,6.141
+country,URY,Uruguay,south-america,2008,11.944,10.233,5.531
+country,URY,Uruguay,south-america,2009,11.29,9.657,5.081
+country,URY,Uruguay,south-america,2010,10.784,9.209,4.903
+country,URY,Uruguay,south-america,2011,10.387,8.855,4.926
+country,URY,Uruguay,south-america,2012,10.035,8.54,4.997
+country,URY,Uruguay,south-america,2013,9.68,8.224,5.032
+country,URY,Uruguay,south-america,2014,9.294,7.881,5.027
+country,URY,Uruguay,south-america,2015,8.874,7.507,4.987
+country,URY,Uruguay,south-america,2016,8.443,7.127,4.926
+country,URY,Uruguay,south-america,2017,8.044,6.773,4.879
+country,URY,Uruguay,south-america,2018,7.708,6.473,4.848
+country,URY,Uruguay,south-america,2019,7.461,6.25,4.774
+country,URY,Uruguay,south-america,2020,7.326,6.121,4.608
+country,URY,Uruguay,south-america,2021,7.287,6.074,4.392
+country,URY,Uruguay,south-america,2022,7.321,6.088,4.206
+country,URY,Uruguay,south-america,2023,7.388,6.128,4.1
+country,URY,Uruguay,south-america,2024,7.447,6.166,4.049
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1990,29.583,24.304,12.786
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1991,28.589,23.476,13.636
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1992,27.837,22.842,14.385
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1993,27.272,22.356,14.393
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1994,26.819,21.959,13.752
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1995,26.271,21.481,12.832
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1996,25.462,20.791,11.929
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1997,24.456,19.943,11.288
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1998,23.389,19.056,11.081
+country,VEN,Venezuela (Bolivarian Republic of),south-america,1999,22.381,18.225,11.061
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2000,21.52,17.528,10.818
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2001,20.871,17.016,10.277
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2002,20.342,16.617,9.853
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2003,19.792,16.211,9.876
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2004,19.155,15.744,10.15
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2005,18.498,15.266,10.305
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2006,17.907,14.845,10.212
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2007,17.446,14.533,10.098
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2008,17.17,14.377,10.172
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2009,17.104,14.399,10.421
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2010,17.185,14.547,10.695
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2011,17.354,14.773,10.902
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2012,17.597,15.062,11.078
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2013,17.912,15.414,11.288
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2014,18.285,15.818,11.492
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2015,19.12,16.55,14.648
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2016,24.2,21.17,15.011
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2017,24.2,21.17,15.006
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2018,24.2,21.17,15.023
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2019,24.2,21.17,15.03
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2020,24.2,21.17,15.036
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2021,24.2,21.17,15.027
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2022,24.2,21.17,15.013
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2023,24.2,21.17,15.028
+country,VEN,Venezuela (Bolivarian Republic of),south-america,2024,24.2,21.17,15.021

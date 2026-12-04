@@ -1,0 +1,35 @@
+name: Rebuild the mortality data
+
+on:
+  workflow_dispatch:
+    inputs:
+      through_year:
+        description: Last year in the official UN IGME estimate series
+        required: true
+        default: "2024"
+        type: string
+      release:
+        description: UN IGME report edition
+        required: true
+        default: "2025"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - name: Collect and aggregate the annual mortality data
+        env:
+          LAST_YEAR: ${{ inputs.through_year }}
+          REPORT_EDITION: ${{ inputs.release }}
+        run: python3 scripts/build_mortality.py --through-year "$LAST_YEAR" --release "$REPORT_EDITION"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mortality-data
+          path: data/mortality/
+          if-no-files-found: error

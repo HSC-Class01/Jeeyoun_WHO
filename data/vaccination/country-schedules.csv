@@ -1,0 +1,99 @@
+﻿국가 코드,국가,백신 코드,백신·감염병,접종 시기,자료 판본,확인일,출처 URL
+USA,미국,bcg,BCG · 결핵,,CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,hepb,B형간염,"출생, 1~2개월, 6~18개월",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,dtp,디프테리아·파상풍·백일해,"2·4·6개월, 15~18개월, 4~6세, 11~12세 Tdap",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,polio,폴리오,"2·4개월, 6~18개월, 4~6세",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,hib,Hib,"2·4개월, 제품에 따라 6개월, 12~15개월",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,pcv,폐렴구균,"2·4·6개월, 12~15개월",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,rota,로타바이러스,"2·4개월, 3회 제품은 6개월",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,measles,홍역 포함 백신,"MMR 12~15개월, 4~6세",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,var,수두,"12~15개월, 4~6세",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,hepa,A형간염,"12~23개월 시작, 총 2회",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,men,수막구균,"ACWY 11~12세·16세, MenB 16~23세 공동 의사결정",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,je,일본뇌염,,CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,hpv,HPV,"11~12세 일반 시작, 9세부터 가능. 15세 전 시작은 보통 2회",CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+USA,미국,flu,계절 인플루엔자,6개월부터 매 시즌,CDC 2025년 7월 2일판,2026-12-05,https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html
+FRA,프랑스,bcg,BCG · 결핵,"결핵 위험군, 일반적으로 1개월부터",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,hepb,B형간염,"2·4·11개월, 고위험 신생아는 출생 시 시작",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,dtp,디프테리아·파상풍·백일해,"2·4·11개월, 6세, 11~13세",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,polio,폴리오,"2·4·11개월, 6세, 11~13세",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,hib,Hib,2·4·11개월,보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,pcv,폐렴구균,2·4·11개월,보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,rota,로타바이러스,"2·3개월, 3회 제품은 4개월",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,measles,홍역 포함 백신,"MMR 12개월, 16~18개월",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,var,수두,감수성 청소년 등 일부 대상,보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,hepa,A형간염,특정 위험군은 1세부터,보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,men,수막구균,"B 3·5·12개월, ACWY 6·12개월 및 11~14세",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,je,일본뇌염,,보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,hpv,HPV,"11~14세 남녀, 2회",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+FRA,프랑스,flu,계절 인플루엔자,"위험군 6개월부터, 건강한 2~17세에도 제안 가능",보건부 2026년판,2026-12-05,https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/calendrier-vaccinal
+DEU,독일,bcg,BCG · 결핵,,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,hepb,B형간염,2·4·11개월,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,dtp,디프테리아·파상풍·백일해,"2·4·11개월, 5~6세, 9~16세",STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,polio,폴리오,"2·4·11개월, 9~16세 추가",STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,hib,Hib,2·4·11개월,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,pcv,폐렴구균,2·4·11개월,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,rota,로타바이러스,6주부터 2~3회,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,measles,홍역 포함 백신,MMR 11·15개월,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,var,수두,11·15개월,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,hepa,A형간염,,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,men,수막구균,"B 2·4·12개월, ACWY 12~14세",STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,je,일본뇌염,,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,hpv,HPV,"9~14세 남녀, 2회",STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+DEU,독일,flu,계절 인플루엔자,소아 위험군 중심,STIKO 2026년판,2026-12-05,https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender.html
+AUS,호주,bcg,BCG · 결핵,,NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,hepb,B형간염,"출생, 2·4·6개월",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,dtp,디프테리아·파상풍·백일해,"2·4·6·18개월, 4세, 12~13세",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,polio,폴리오,"2·4·6개월, 4세",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,hib,Hib,2·4·6·18개월,NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,pcv,폐렴구균,"2·4·12개월, 위험군 등 6개월 차수 추가",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,rota,로타바이러스,2·4개월,NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,measles,홍역 포함 백신,"MMR 12개월, MMRV 18개월",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,var,수두,18개월 MMRV,NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,hepa,A형간염,일부 주·준주 원주민 18개월·4세,NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,men,수막구균,"ACWY 12개월·14~16세, B는 원주민 등 일부 대상",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,je,일본뇌염,,NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,hpv,HPV,"12~13세, 일반 1회",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+AUS,호주,flu,계절 인플루엔자,"6개월~5세 미만 매년, 이후 일부 대상 NIP 지원",NIP 2026년 10월판,2026-12-05,https://www.health.gov.au/resources/publications/national-immunisation-program-schedule
+CHN,중국,bcg,BCG · 결핵,출생,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,hepb,B형간염,"출생, 1·6개월",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,dtp,디프테리아·파상풍·백일해,"2·4·6·18개월, 6세",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,polio,폴리오,"IPV 2·3개월, 경구 4개월·4세",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,hib,Hib,,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,pcv,폐렴구균,,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,rota,로타바이러스,,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,measles,홍역 포함 백신,MMR 8·18개월,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,var,수두,,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,hepa,A형간염,"18개월 시작, 불활성화는 2세 추가",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,men,수막구균,"A 6·9개월, A+C 3·6세",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,je,일본뇌염,"8개월 시작, 생백신 2세 추가, 불활성화는 4회",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,hpv,HPV,"13세 여아, 2회",국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+CHN,중국,flu,계절 인플루엔자,,국가예방접종 프로그램 2026년판,2026-12-05,https://doi.org/10.46234/ccdcw2026.221
+JPN,일본,bcg,BCG · 결핵,생후 5~8개월 미만,JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,hepb,B형간염,2·3·7~8개월,JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,dtp,디프테리아·파상풍·백일해,"2개월부터 혼합백신 기초 3회·추가 1회, 11세 DT",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,polio,폴리오,"2개월부터 5종 혼합에 포함, 기초 3회·추가 1회",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,hib,Hib,"2개월부터 5종 혼합에 포함, 기초 3회·추가 1회",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,pcv,폐렴구균,"2개월부터 3회, 12~15개월 추가",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,rota,로타바이러스,2개월부터 2~3회,JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,measles,홍역 포함 백신,"MR 12~23개월, 취학 직전 1년",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,var,수두,"12~15개월 시작, 6~12개월 뒤 2차",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,hepa,A형간염,,JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,men,수막구균,,JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,je,일본뇌염,"3세 2회, 4세·9세 추가",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,hpv,HPV,"초6~고1 상당 여아, 중1 상당이 표준",JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+JPN,일본,flu,계절 인플루엔자,소아 임의접종,JIHS 2026년 10월판,2026-12-05,https://id-info.jihs.go.jp/immunization/schedule/currently/index.html
+KOR,한국,bcg,BCG · 결핵,생후 4주 이내,질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,hepb,B형간염,"출생·1·6개월, 6가 혼합백신 사용 시 별도 일정",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,dtp,디프테리아·파상풍·백일해,"2·4·6개월, 15~18개월, 4~6세, 11~12세 Tdap",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,polio,폴리오,"2·4개월, 6~18개월, 4~6세",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,hib,Hib,"2·4·6개월, 12~15개월",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,pcv,폐렴구균,"2·4·6개월, 12~15개월",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,rota,로타바이러스,"2·4개월, 3회 제품은 6개월",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,measles,홍역 포함 백신,"MMR 12~15개월, 4~6세",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,var,수두,12~15개월 1회,질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,hepa,A형간염,"12~23개월 시작, 제품별 간격으로 2회",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,men,수막구균,,질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,je,일본뇌염,"12~23개월 시작, 불활성화 5회 또는 생백신 2회",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,hpv,HPV,"12~17세 여성, 2026년 12세 남아도 지원",질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1
+KOR,한국,flu,계절 인플루엔자,2026~27절기 생후 6개월~14세 지원,질병관리청 2026년 지침,2026-12-05,https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuCd=115&menuLv=1

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WHO 예방접종 권고와 7개국 연령별 일정, 세계·대륙·국가별 영유아 사망률">
+  <title>WHO 영유아 보건 데이터</title>
+  <link rel="stylesheet" href="assets/dashboard.css">
+  <script src="assets/dashboard.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#mortality"><span class="brand-mark" aria-hidden="true">+</span> WHO 영유아 보건 데이터</a>
+      <nav aria-label="대시보드 탭">
+        <a id="nav-mortality" href="#mortality" aria-current="page">영유아 사망률</a>
+        <a id="nav-vaccines" href="#vaccines">예방접종</a>
+      </nav>
+      <a class="repository" href="https://github.com/HSC-Class01/Jeeyoun_WHO">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="mortality-view" aria-labelledby="mortality-title">
+      <div class="mast">
+        <div class="frame">
+          <p class="eyebrow">UN IGME · GLOBAL CHILD MORTALITY</p>
+          <h1 id="mortality-title">세계 영유아 사망률</h1>
+          <p class="lede">출생아 1,000명당 사망 확률을 세계, 대륙, 국가별로 비교합니다.</p>
+          <div id="world-cards" class="cards" aria-label="세계 사망률"></div>
+        </div>
+      </div>
+      <div class="frame body-frame">
+        <p id="mortality-status" class="status" role="status">사망률 데이터를 불러오는 중입니다.</p>
+        <div id="mortality-content" hidden>
+          <div class="toolbar">
+            <div class="field">
+              <label for="metric">비교 지표</label>
+              <select id="metric">
+                <option value="u5">5세 미만 사망률</option>
+                <option value="imr">영아 사망률</option>
+                <option value="nmr">신생아 사망률</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="year">비교 연도</label>
+              <select id="year"></select>
+            </div>
+            <div id="mortality-release" class="release"></div>
+          </div>
+          <div class="chart-panel panel">
+            <div class="section-head">
+              <div><h2>세계 추세</h2><p id="trend-caption" class="muted"></p></div>
+              <span class="unit">출생아 1,000명당</span>
+            </div>
+            <div id="world-trend" class="trend"></div>
+          </div>
+          <section class="continents" aria-labelledby="continent-title">
+            <div class="section-head">
+              <div>
+                <h2 id="continent-title">대륙별 비교</h2>
+                <p id="region-caption" class="muted"></p>
+              </div>
+              <span class="unit">출생아 1,000명당</span>
+            </div>
+            <div id="continent-list"></div>
+          </section>
+          <details class="method panel" id="mortality-method">
+            <summary>지표 정의 · 대륙 집계 · 데이터 출처</summary>
+            <div class="method-body">
+              <dl>
+                <dt>5세 미만 사망률</dt><dd>출생 후 다섯 번째 생일 전에 사망할 확률</dd>
+                <dt>영아 사망률</dt><dd>출생 후 첫 번째 생일 전에 사망할 확률</dd>
+                <dt>신생아 사망률</dt><dd>출생 후 28일이 되기 전에 사망할 확률</dd>
+              </dl>
+              <p>세계·국가값은 WHO, UNICEF, 세계은행, 유엔 인구국이 참여하는 UN IGME의 양성 합계 추정치입니다. 사망률에는 서로 겹치는 연령대가 포함됩니다.</p>
+              <p>대륙값은 UN M49 지리 분류로 묶은 국가별 추정치를 같은 해 유엔 WPP 출생아 수로 가중 평균한 값입니다. 북아메리카에는 멕시코·중앙아메리카·카리브해가 포함됩니다. 동일 연도 지표와 출생아 수가 있는 국가·지역을 집계하며, 2024년부터 출생아 수 가중치에는 WPP 중위 전망을 적용합니다.</p>
+              <ul class="source-list">
+                <li><a href="https://www.who.int/data/gho/data/themes/topics/sdg-target-3_2-newborn-and-child-mortality">WHO GHO · 영유아 사망률</a></li>
+                <li><a href="https://childmortality.org/">UN IGME · 사망률 원자료</a></li>
+                <li><a href="https://unstats.un.org/unsd/methodology/m49/overview/">UN M49 · 지리 분류</a></li>
+                <li><a href="https://population.un.org/wpp/">UN WPP 2024 · 출생아 수</a></li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="vaccines-view" aria-labelledby="vaccines-title" hidden>
+      <div class="mast vaccine-mast">
+        <div class="frame">
+          <p class="eyebrow">WHO · ROUTINE IMMUNIZATION</p>
+          <h1 id="vaccines-title">예방접종 권고와 일정</h1>
+          <p class="lede">WHO 권고와 7개국의 소아·청소년 접종 시기를 살펴봅니다.</p>
+        </div>
+      </div>
+      <div class="frame body-frame">
+        <p id="vaccine-status" class="status" role="status">예방접종 자료를 불러오는 중입니다.</p>
+        <div id="vaccine-content" hidden>
+          <div class="subnav" aria-label="예방접종 보기">
+            <button type="button" id="show-who" aria-pressed="true">WHO 권고</button>
+            <button type="button" id="show-countries" aria-pressed="false">7개국 일정</button>
+          </div>
+          <div id="who-guidance" class="vaccine-view"></div>
+          <div id="country-schedules" class="vaccine-view" hidden>
+            <div class="toolbar schedules-toolbar">
+              <div class="field">
+                <label for="schedule-country">타임라인 국가</label>
+                <select id="schedule-country"></select>
+              </div>
+              <div id="schedule-source" class="release"></div>
+            </div>
+            <section class="panel timeline-panel" aria-labelledby="timeline-title">
+              <div class="section-head"><div><h2 id="timeline-title">연령별 접종 흐름</h2><p id="schedule-context" class="muted"></p></div></div>
+              <div id="country-timeline"></div>
+              <p id="schedule-note" class="small-note"></p>
+            </section>
+            <section class="panel vaccine-matrix" aria-labelledby="matrix-title">
+              <div class="section-head"><div><h2 id="matrix-title">백신별 국가 비교</h2><p class="muted">국가의 일반 일정과 조건부 접종 시기를 비교합니다.</p></div></div>
+              <div id="matrix-wrap" class="table-scroll" tabindex="0" role="region" aria-label="7개국 백신별 접종 시기 표"></div>
+            </section>
+          </div>
+          <details class="method panel" id="vaccine-sources">
+            <summary>예방접종 일정 출처</summary>
+            <div class="method-body">
+              <ul id="vaccine-source-list" class="source-list"></ul>
+              <p class="data-links">
+                <a href="data/vaccination/who-recommendations.csv" download>WHO 권고 CSV</a>
+                <a href="data/vaccination/country-schedules.csv" download>7개국 일정 CSV</a>
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame">WHO 영유아 보건 데이터 <span>HSC-Class01 / Jeeyoun_WHO</span></div></footer>
+  <noscript><p class="frame">차트와 표를 보려면 JavaScript를 활성화해 주세요.</p></noscript>
+</body>
+</html>

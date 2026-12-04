@@ -1,0 +1,1891 @@
+geo_type,geo_code,geo_name,continent,year,u5_per_1000,infant_per_1000,neonatal_per_1000
+country,AGO,Angola,africa,1990,212.746,118.128,45.776
+country,AGO,Angola,africa,1991,212.554,118.501,45.712
+country,AGO,Angola,africa,1992,212.381,118.969,45.649
+country,AGO,Angola,africa,1993,212.088,119.339,45.541
+country,AGO,Angola,africa,1994,211.353,119.547,45.221
+country,AGO,Angola,africa,1995,209.921,119.436,44.809
+country,AGO,Angola,africa,1996,207.347,118.663,44.098
+country,AGO,Angola,africa,1997,203.523,117.162,43.015
+country,AGO,Angola,africa,1998,198.393,114.788,41.663
+country,AGO,Angola,africa,1999,192.153,111.855,40.29
+country,AGO,Angola,africa,2000,184.988,108.323,39.15
+country,AGO,Angola,africa,2001,176.333,103.776,38.064
+country,AGO,Angola,africa,2002,166.399,98.44,37.007
+country,AGO,Angola,africa,2003,155.547,92.455,35.871
+country,AGO,Angola,africa,2004,143.726,85.844,34.536
+country,AGO,Angola,africa,2005,131.533,78.923,33.028
+country,AGO,Angola,africa,2006,119.842,72.218,31.431
+country,AGO,Angola,africa,2007,109.012,65.985,29.966
+country,AGO,Angola,africa,2008,99.155,60.311,28.658
+country,AGO,Angola,africa,2009,90.747,55.44,27.321
+country,AGO,Angola,africa,2010,83.372,51.145,26.099
+country,AGO,Angola,africa,2011,77.207,47.558,24.844
+country,AGO,Angola,africa,2012,72.043,44.568,23.643
+country,AGO,Angola,africa,2013,67.905,42.2,22.541
+country,AGO,Angola,africa,2014,64.536,40.299,21.583
+country,AGO,Angola,africa,2015,61.761,38.765,20.901
+country,AGO,Angola,africa,2016,59.643,37.629,20.369
+country,AGO,Angola,africa,2017,57.899,36.717,19.973
+country,AGO,Angola,africa,2018,56.49,35.989,19.686
+country,AGO,Angola,africa,2019,55.348,35.452,19.41
+country,AGO,Angola,africa,2020,54.216,34.912,19.227
+country,AGO,Angola,africa,2021,53.178,34.418,18.987
+country,AGO,Angola,africa,2022,51.864,33.733,18.721
+country,AGO,Angola,africa,2023,50.513,32.998,18.447
+country,AGO,Angola,africa,2024,49.0,32.129,18.121
+country,BDI,Burundi,africa,1990,168.639,92.208,39.065
+country,BDI,Burundi,africa,1991,169.279,93.18,39.007
+country,BDI,Burundi,africa,1992,169.717,94.045,38.869
+country,BDI,Burundi,africa,1993,192.178,99.735,39.119
+country,BDI,Burundi,africa,1994,169.361,94.988,38.59
+country,BDI,Burundi,africa,1995,168.25,94.932,38.392
+country,BDI,Burundi,africa,1996,189.565,103.654,38.533
+country,BDI,Burundi,africa,1997,164.121,93.667,37.764
+country,BDI,Burundi,africa,1998,160.814,92.264,37.326
+country,BDI,Burundi,africa,1999,156.878,90.528,36.831
+country,BDI,Burundi,africa,2000,152.387,88.448,36.305
+country,BDI,Burundi,africa,2001,147.524,86.09,35.712
+country,BDI,Burundi,africa,2002,142.348,83.544,35.078
+country,BDI,Burundi,africa,2003,136.618,80.631,34.416
+country,BDI,Burundi,africa,2004,130.409,77.39,33.691
+country,BDI,Burundi,africa,2005,123.704,73.803,32.844
+country,BDI,Burundi,africa,2006,116.559,69.886,31.92
+country,BDI,Burundi,africa,2007,109.456,65.957,30.974
+country,BDI,Burundi,africa,2008,102.646,62.147,29.959
+country,BDI,Burundi,africa,2009,96.084,58.448,28.963
+country,BDI,Burundi,africa,2010,90.215,55.119,27.928
+country,BDI,Burundi,africa,2011,84.718,52.004,26.919
+country,BDI,Burundi,africa,2012,79.579,49.095,25.941
+country,BDI,Burundi,africa,2013,74.886,46.408,25.053
+country,BDI,Burundi,africa,2014,70.579,43.937,24.234
+country,BDI,Burundi,africa,2015,66.938,41.845,23.466
+country,BDI,Burundi,africa,2016,63.704,40.0,22.84
+country,BDI,Burundi,africa,2017,60.877,38.364,22.302
+country,BDI,Burundi,africa,2018,58.485,37.01,21.723
+country,BDI,Burundi,africa,2019,56.218,35.718,21.238
+country,BDI,Burundi,africa,2020,54.272,34.62,20.714
+country,BDI,Burundi,africa,2021,52.27,33.487,20.266
+country,BDI,Burundi,africa,2022,50.341,32.35,19.849
+country,BDI,Burundi,africa,2023,48.684,31.416,19.424
+country,BDI,Burundi,africa,2024,47.058,30.499,19.066
+country,BEN,Benin,africa,1990,171.219,98.094,44.534
+country,BEN,Benin,africa,1991,167.044,96.092,43.721
+country,BEN,Benin,africa,1992,162.958,94.077,42.954
+country,BEN,Benin,africa,1993,159.004,92.111,42.287
+country,BEN,Benin,africa,1994,155.179,90.214,41.68
+country,BEN,Benin,africa,1995,151.518,88.423,41.137
+country,BEN,Benin,africa,1996,148.09,86.678,40.589
+country,BEN,Benin,africa,1997,144.771,84.965,40.038
+country,BEN,Benin,africa,1998,141.492,83.253,39.492
+country,BEN,Benin,africa,1999,138.257,81.5,38.872
+country,BEN,Benin,africa,2000,134.971,79.694,38.186
+country,BEN,Benin,africa,2001,131.7,77.82,37.43
+country,BEN,Benin,africa,2002,128.529,76.024,36.705
+country,BEN,Benin,africa,2003,125.421,74.268,36.037
+country,BEN,Benin,africa,2004,122.478,72.583,35.494
+country,BEN,Benin,africa,2005,119.664,70.975,35.028
+country,BEN,Benin,africa,2006,116.958,69.399,34.651
+country,BEN,Benin,africa,2007,114.409,67.907,34.328
+country,BEN,Benin,africa,2008,111.999,66.525,34.035
+country,BEN,Benin,africa,2009,109.67,65.143,33.759
+country,BEN,Benin,africa,2010,107.352,63.761,33.427
+country,BEN,Benin,africa,2011,105.102,62.43,33.034
+country,BEN,Benin,africa,2012,102.874,61.125,32.623
+country,BEN,Benin,africa,2013,100.63,59.776,32.237
+country,BEN,Benin,africa,2014,98.357,58.393,31.828
+country,BEN,Benin,africa,2015,96.137,57.049,31.44
+country,BEN,Benin,africa,2016,93.97,55.776,31.066
+country,BEN,Benin,africa,2017,91.751,54.426,30.646
+country,BEN,Benin,africa,2018,89.432,53.141,30.222
+country,BEN,Benin,africa,2019,87.047,51.808,29.694
+country,BEN,Benin,africa,2020,84.584,50.42,29.206
+country,BEN,Benin,africa,2021,82.189,49.128,28.692
+country,BEN,Benin,africa,2022,79.644,47.787,28.222
+country,BEN,Benin,africa,2023,77.183,46.48,27.677
+country,BEN,Benin,africa,2024,74.75,45.185,27.183
+country,BFA,Burkina Faso,africa,1990,196.554,102.811,45.174
+country,BFA,Burkina Faso,africa,1991,195.695,102.342,44.54
+country,BFA,Burkina Faso,africa,1992,195.259,102.103,44.067
+country,BFA,Burkina Faso,africa,1993,194.648,101.793,43.642
+country,BFA,Burkina Faso,africa,1994,193.679,101.323,43.243
+country,BFA,Burkina Faso,africa,1995,192.015,100.463,42.785
+country,BFA,Burkina Faso,africa,1996,189.615,99.215,42.375
+country,BFA,Burkina Faso,africa,1997,186.665,97.689,41.934
+country,BFA,Burkina Faso,africa,1998,183.424,96.057,41.416
+country,BFA,Burkina Faso,africa,1999,179.828,94.277,40.772
+country,BFA,Burkina Faso,africa,2000,176.005,92.409,40.06
+country,BFA,Burkina Faso,africa,2001,171.862,90.387,39.291
+country,BFA,Burkina Faso,africa,2002,167.332,88.219,38.515
+country,BFA,Burkina Faso,africa,2003,162.316,85.81,37.652
+country,BFA,Burkina Faso,africa,2004,156.774,83.145,36.596
+country,BFA,Burkina Faso,africa,2005,150.753,80.221,35.475
+country,BFA,Burkina Faso,africa,2006,144.379,77.139,34.271
+country,BFA,Burkina Faso,africa,2007,138.091,74.097,33.188
+country,BFA,Burkina Faso,africa,2008,132.082,71.226,32.264
+country,BFA,Burkina Faso,africa,2009,126.485,68.533,31.459
+country,BFA,Burkina Faso,africa,2010,121.301,66.042,30.781
+country,BFA,Burkina Faso,africa,2011,116.59,63.815,30.188
+country,BFA,Burkina Faso,africa,2012,112.269,61.741,29.642
+country,BFA,Burkina Faso,africa,2013,108.196,59.807,29.117
+country,BFA,Burkina Faso,africa,2014,104.334,57.995,28.607
+country,BFA,Burkina Faso,africa,2015,100.755,56.314,28.083
+country,BFA,Burkina Faso,africa,2016,97.426,54.719,27.57
+country,BFA,Burkina Faso,africa,2017,94.116,53.133,27.037
+country,BFA,Burkina Faso,africa,2018,91.033,51.665,26.562
+country,BFA,Burkina Faso,africa,2019,88.091,50.245,26.062
+country,BFA,Burkina Faso,africa,2020,85.125,48.739,25.61
+country,BFA,Burkina Faso,africa,2021,82.415,47.403,25.128
+country,BFA,Burkina Faso,africa,2022,79.814,46.088,24.678
+country,BFA,Burkina Faso,africa,2023,77.359,44.866,24.167
+country,BFA,Burkina Faso,africa,2024,74.89,43.634,23.753
+country,BWA,Botswana,africa,1990,51.47,39.952,21.582
+country,BWA,Botswana,africa,1991,53.606,39.811,19.604
+country,BWA,Botswana,africa,1992,57.115,40.453,17.707
+country,BWA,Botswana,africa,1993,61.462,41.232,15.874
+country,BWA,Botswana,africa,1994,66.237,42.01,14.06
+country,BWA,Botswana,africa,1995,66.402,40.597,12.324
+country,BWA,Botswana,africa,1996,70.371,40.696,10.748
+country,BWA,Botswana,africa,1997,73.439,40.433,9.569
+country,BWA,Botswana,africa,1998,75.416,39.781,8.843
+country,BWA,Botswana,africa,1999,78.513,39.902,8.662
+country,BWA,Botswana,africa,2000,79.84,39.437,9.11
+country,BWA,Botswana,africa,2001,79.303,39.043,10.16
+country,BWA,Botswana,africa,2002,77.874,39.682,11.795
+country,BWA,Botswana,africa,2003,76.737,41.449,13.975
+country,BWA,Botswana,africa,2004,75.675,43.967,16.559
+country,BWA,Botswana,africa,2005,70.828,43.61,19.371
+country,BWA,Botswana,africa,2006,66.015,45.777,22.086
+country,BWA,Botswana,africa,2007,64.333,50.303,23.914
+country,BWA,Botswana,africa,2008,63.748,52.801,25.015
+country,BWA,Botswana,africa,2009,60.615,52.49,25.504
+country,BWA,Botswana,africa,2010,58.424,53.277,25.491
+country,BWA,Botswana,africa,2011,58.821,54.321,25.153
+country,BWA,Botswana,africa,2012,53.866,49.499,24.47
+country,BWA,Botswana,africa,2013,50.3,47.0,23.487
+country,BWA,Botswana,africa,2014,48.967,46.21,22.639
+country,BWA,Botswana,africa,2015,46.726,44.159,21.985
+country,BWA,Botswana,africa,2016,45.135,42.847,21.314
+country,BWA,Botswana,africa,2017,42.122,40.0,20.742
+country,BWA,Botswana,africa,2018,41.171,38.656,20.302
+country,BWA,Botswana,africa,2019,39.979,37.403,19.834
+country,BWA,Botswana,africa,2020,38.883,36.52,19.337
+country,BWA,Botswana,africa,2021,37.069,35.356,18.864
+country,BWA,Botswana,africa,2022,35.667,34.3,18.458
+country,BWA,Botswana,africa,2023,34.571,33.293,18.079
+country,BWA,Botswana,africa,2024,33.311,32.102,17.641
+country,CAF,Central African Republic,africa,1990,178.61,109.029,50.887
+country,CAF,Central African Republic,africa,1991,178.097,108.457,50.178
+country,CAF,Central African Republic,africa,1992,177.445,107.683,49.422
+country,CAF,Central African Republic,africa,1993,176.714,106.943,48.717
+country,CAF,Central African Republic,africa,1994,175.878,106.217,47.958
+country,CAF,Central African Republic,africa,1995,175.002,105.471,47.126
+country,CAF,Central African Republic,africa,1996,173.699,104.478,46.288
+country,CAF,Central African Republic,africa,1997,172.1,103.457,45.38
+country,CAF,Central African Republic,africa,1998,170.139,102.309,44.468
+country,CAF,Central African Republic,africa,1999,167.984,101.059,43.653
+country,CAF,Central African Republic,africa,2000,165.458,99.595,42.875
+country,CAF,Central African Republic,africa,2001,162.487,97.949,42.187
+country,CAF,Central African Republic,africa,2002,159.047,96.14,41.508
+country,CAF,Central African Republic,africa,2003,155.59,94.323,40.831
+country,CAF,Central African Republic,africa,2004,151.825,92.177,40.132
+country,CAF,Central African Republic,africa,2005,147.91,89.974,39.446
+country,CAF,Central African Republic,africa,2006,143.481,87.42,38.685
+country,CAF,Central African Republic,africa,2007,139.312,85.326,37.971
+country,CAF,Central African Republic,africa,2008,135.466,83.35,37.301
+country,CAF,Central African Republic,africa,2009,489.291,239.853,42.571
+country,CAF,Central African Republic,africa,2010,150.741,88.494,36.387
+country,CAF,Central African Republic,africa,2011,125.09,77.741,35.5
+country,CAF,Central African Republic,africa,2012,121.94,76.116,34.997
+country,CAF,Central African Republic,africa,2013,134.211,81.034,34.825
+country,CAF,Central African Republic,africa,2014,186.847,101.671,35.385
+country,CAF,Central African Republic,africa,2015,113.707,71.999,33.883
+country,CAF,Central African Republic,africa,2016,126.769,77.065,33.813
+country,CAF,Central African Republic,africa,2017,155.208,88.403,33.988
+country,CAF,Central African Republic,africa,2018,120.233,73.901,33.083
+country,CAF,Central African Republic,africa,2019,254.692,128.934,34.968
+country,CAF,Central African Republic,africa,2020,124.188,74.721,32.406
+country,CAF,Central African Republic,africa,2021,178.7,96.309,32.871
+country,CAF,Central African Republic,africa,2022,424.579,206.778,36.453
+country,CAF,Central African Republic,africa,2023,92.606,60.758,30.446
+country,CAF,Central African Republic,africa,2024,89.728,58.826,29.933
+country,CIV,Côte d’Ivoire,africa,1990,153.648,101.219,47.635
+country,CIV,Côte d’Ivoire,africa,1991,154.05,101.093,47.061
+country,CIV,Côte d’Ivoire,africa,1992,154.2,100.769,46.494
+country,CIV,Côte d’Ivoire,africa,1993,154.067,100.312,45.916
+country,CIV,Côte d’Ivoire,africa,1994,153.466,99.708,45.298
+country,CIV,Côte d’Ivoire,africa,1995,152.434,98.879,44.529
+country,CIV,Côte d’Ivoire,africa,1996,150.927,97.793,43.678
+country,CIV,Côte d’Ivoire,africa,1997,148.906,96.492,42.789
+country,CIV,Côte d’Ivoire,africa,1998,146.363,94.924,41.955
+country,CIV,Côte d’Ivoire,africa,1999,143.588,93.313,41.274
+country,CIV,Côte d’Ivoire,africa,2000,140.435,91.398,40.69
+country,CIV,Côte d’Ivoire,africa,2001,136.911,89.296,40.226
+country,CIV,Côte d’Ivoire,africa,2002,133.139,87.121,39.739
+country,CIV,Côte d’Ivoire,africa,2003,129.227,84.814,39.228
+country,CIV,Côte d’Ivoire,africa,2004,125.283,82.496,38.691
+country,CIV,Côte d’Ivoire,africa,2005,121.186,79.951,38.186
+country,CIV,Côte d’Ivoire,africa,2006,117.386,77.793,37.683
+country,CIV,Côte d’Ivoire,africa,2007,113.532,75.313,37.108
+country,CIV,Côte d’Ivoire,africa,2008,108.988,72.584,36.516
+country,CIV,Côte d’Ivoire,africa,2009,105.21,70.482,35.968
+country,CIV,Côte d’Ivoire,africa,2010,101.574,68.427,35.34
+country,CIV,Côte d’Ivoire,africa,2011,98.434,66.55,34.721
+country,CIV,Côte d’Ivoire,africa,2012,95.345,64.499,34.053
+country,CIV,Côte d’Ivoire,africa,2013,91.997,62.38,33.435
+country,CIV,Côte d’Ivoire,africa,2014,88.62,60.302,32.798
+country,CIV,Côte d’Ivoire,africa,2015,85.482,58.38,32.238
+country,CIV,Côte d’Ivoire,africa,2016,82.982,56.863,31.681
+country,CIV,Côte d’Ivoire,africa,2017,80.529,55.199,31.111
+country,CIV,Côte d’Ivoire,africa,2018,77.896,53.541,30.554
+country,CIV,Côte d’Ivoire,africa,2019,75.3,51.799,30.036
+country,CIV,Côte d’Ivoire,africa,2020,73.041,50.296,29.497
+country,CIV,Côte d’Ivoire,africa,2021,70.801,48.733,28.976
+country,CIV,Côte d’Ivoire,africa,2022,68.694,47.442,28.484
+country,CIV,Côte d’Ivoire,africa,2023,66.543,46.154,27.934
+country,CIV,Côte d’Ivoire,africa,2024,64.471,44.823,27.4
+country,CMR,Cameroon,africa,1990,137.433,81.524,40.391
+country,CMR,Cameroon,africa,1991,138.786,82.18,40.164
+country,CMR,Cameroon,africa,1992,140.88,83.262,39.979
+country,CMR,Cameroon,africa,1993,143.113,84.374,39.795
+country,CMR,Cameroon,africa,1994,145.371,85.506,39.558
+country,CMR,Cameroon,africa,1995,147.084,86.225,39.224
+country,CMR,Cameroon,africa,1996,148.17,86.567,38.739
+country,CMR,Cameroon,africa,1997,148.415,86.419,38.034
+country,CMR,Cameroon,africa,1998,147.796,85.812,37.207
+country,CMR,Cameroon,africa,1999,146.351,84.725,36.287
+country,CMR,Cameroon,africa,2000,143.926,83.052,35.352
+country,CMR,Cameroon,africa,2001,141.001,81.165,34.527
+country,CMR,Cameroon,africa,2002,137.604,79.098,33.965
+country,CMR,Cameroon,africa,2003,134.281,77.172,33.626
+country,CMR,Cameroon,africa,2004,130.882,75.232,33.337
+country,CMR,Cameroon,africa,2005,127.615,73.502,33.121
+country,CMR,Cameroon,africa,2006,124.197,71.563,32.896
+country,CMR,Cameroon,africa,2007,120.844,69.913,32.609
+country,CMR,Cameroon,africa,2008,117.211,67.959,32.264
+country,CMR,Cameroon,africa,2009,113.708,66.337,31.909
+country,CMR,Cameroon,africa,2010,109.453,63.857,31.555
+country,CMR,Cameroon,africa,2011,105.164,61.836,31.18
+country,CMR,Cameroon,africa,2012,100.79,59.629,30.833
+country,CMR,Cameroon,africa,2013,96.457,57.285,30.405
+country,CMR,Cameroon,africa,2014,92.359,55.315,29.96
+country,CMR,Cameroon,africa,2015,88.5,53.252,29.469
+country,CMR,Cameroon,africa,2016,85.08,51.42,28.938
+country,CMR,Cameroon,africa,2017,81.87,49.638,28.39
+country,CMR,Cameroon,africa,2018,78.925,48.023,27.826
+country,CMR,Cameroon,africa,2019,76.622,46.886,27.34
+country,CMR,Cameroon,africa,2020,74.354,45.55,26.825
+country,CMR,Cameroon,africa,2021,71.922,44.101,26.285
+country,CMR,Cameroon,africa,2022,69.426,42.742,25.744
+country,CMR,Cameroon,africa,2023,66.976,41.329,25.212
+country,CMR,Cameroon,africa,2024,64.838,40.25,24.762
+country,COD,Democratic Republic of the Congo,africa,1990,179.953,98.486,38.707
+country,COD,Democratic Republic of the Congo,africa,1991,177.657,97.472,38.163
+country,COD,Democratic Republic of the Congo,africa,1992,175.387,96.502,37.767
+country,COD,Democratic Republic of the Congo,africa,1993,173.388,95.736,37.364
+country,COD,Democratic Republic of the Congo,africa,1994,171.439,95.034,36.971
+country,COD,Democratic Republic of the Congo,africa,1995,169.435,94.312,36.549
+country,COD,Democratic Republic of the Congo,africa,1996,210.447,118.112,36.758
+country,COD,Democratic Republic of the Congo,africa,1997,206.813,116.488,36.179
+country,COD,Democratic Republic of the Congo,africa,1998,195.55,110.471,35.407
+country,COD,Democratic Republic of the Congo,africa,1999,190.358,107.911,34.797
+country,COD,Democratic Republic of the Congo,africa,2000,184.571,104.989,34.12
+country,COD,Democratic Republic of the Congo,africa,2001,178.45,101.805,33.456
+country,COD,Democratic Republic of the Congo,africa,2002,172.189,98.5,32.762
+country,COD,Democratic Republic of the Congo,africa,2003,165.872,95.172,32.048
+country,COD,Democratic Republic of the Congo,africa,2004,159.438,91.697,31.219
+country,COD,Democratic Republic of the Congo,africa,2005,124.395,71.982,29.83
+country,COD,Democratic Republic of the Congo,africa,2006,118.908,69.011,28.932
+country,COD,Democratic Republic of the Congo,africa,2007,113.792,66.223,28.12
+country,COD,Democratic Republic of the Congo,africa,2008,109.153,63.677,27.339
+country,COD,Democratic Republic of the Congo,africa,2009,104.953,61.42,26.659
+country,COD,Democratic Republic of the Congo,africa,2010,101.387,59.498,26.018
+country,COD,Democratic Republic of the Congo,africa,2011,98.343,57.94,25.472
+country,COD,Democratic Republic of the Congo,africa,2012,95.916,56.724,24.971
+country,COD,Democratic Republic of the Congo,africa,2013,94.061,55.841,24.54
+country,COD,Democratic Republic of the Congo,africa,2014,92.732,55.31,24.213
+country,COD,Democratic Republic of the Congo,africa,2015,91.923,55.114,23.996
+country,COD,Democratic Republic of the Congo,africa,2016,91.518,55.119,23.872
+country,COD,Democratic Republic of the Congo,africa,2017,91.455,55.373,23.854
+country,COD,Democratic Republic of the Congo,africa,2018,91.712,55.844,23.893
+country,COD,Democratic Republic of the Congo,africa,2019,92.232,56.495,23.982
+country,COD,Democratic Republic of the Congo,africa,2020,92.734,57.159,24.051
+country,COD,Democratic Republic of the Congo,africa,2021,92.913,57.607,24.106
+country,COD,Democratic Republic of the Congo,africa,2022,92.483,57.623,24.034
+country,COD,Democratic Republic of the Congo,africa,2023,91.314,57.171,23.863
+country,COD,Democratic Republic of the Congo,africa,2024,89.678,56.424,23.619
+country,COG,Congo,africa,1990,91.546,57.606,28.427
+country,COG,Congo,africa,1991,93.088,58.847,28.638
+country,COG,Congo,africa,1992,95.257,60.461,28.947
+country,COG,Congo,africa,1993,97.93,62.411,29.405
+country,COG,Congo,africa,1994,101.145,64.681,29.891
+country,COG,Congo,africa,1995,104.494,67.029,30.412
+country,COG,Congo,africa,1996,107.966,69.411,30.891
+country,COG,Congo,africa,1997,110.968,71.552,31.279
+country,COG,Congo,africa,1998,113.204,73.175,31.408
+country,COG,Congo,africa,1999,113.703,73.698,31.308
+country,COG,Congo,africa,2000,112.465,73.021,30.906
+country,COG,Congo,africa,2001,109.342,71.137,30.274
+country,COG,Congo,africa,2002,104.624,68.175,29.419
+country,COG,Congo,africa,2003,98.913,64.575,28.349
+country,COG,Congo,africa,2004,92.319,60.347,27.237
+country,COG,Congo,africa,2005,85.73,56.122,26.113
+country,COG,Congo,africa,2006,79.501,52.126,24.99
+country,COG,Congo,africa,2007,73.938,48.536,24.006
+country,COG,Congo,africa,2008,69.153,45.508,23.129
+country,COG,Congo,africa,2009,65.337,43.075,22.381
+country,COG,Congo,africa,2010,62.377,41.229,21.795
+country,COG,Congo,africa,2011,59.955,39.741,21.315
+country,COG,Congo,africa,2012,57.929,38.497,20.92
+country,COG,Congo,africa,2013,56.185,37.42,20.525
+country,COG,Congo,africa,2014,54.471,36.382,20.126
+country,COG,Congo,africa,2015,52.685,35.293,19.739
+country,COG,Congo,africa,2016,50.973,34.249,19.332
+country,COG,Congo,africa,2017,49.283,33.25,18.909
+country,COG,Congo,africa,2018,47.588,32.204,18.563
+country,COG,Congo,africa,2019,52.245,33.211,18.311
+country,COG,Congo,africa,2020,44.507,30.313,17.871
+country,COG,Congo,africa,2021,42.982,29.365,17.551
+country,COG,Congo,africa,2022,41.539,28.471,17.194
+country,COG,Congo,africa,2023,40.296,27.711,16.802
+country,COG,Congo,africa,2024,39.112,26.982,16.525
+country,COM,Comoros,africa,1990,120.473,93.484,48.731
+country,COM,Comoros,africa,1991,115.755,90.234,46.591
+country,COM,Comoros,africa,1992,111.111,87.061,44.53
+country,COM,Comoros,africa,1993,106.51,83.844,42.72
+country,COM,Comoros,africa,1994,102.051,80.775,41.116
+country,COM,Comoros,africa,1995,97.759,77.813,39.801
+country,COM,Comoros,africa,1996,93.735,75.013,38.537
+country,COM,Comoros,africa,1997,90.015,72.417,37.383
+country,COM,Comoros,africa,1998,86.44,69.896,36.403
+country,COM,Comoros,africa,1999,83.036,67.488,35.521
+country,COM,Comoros,africa,2000,79.866,65.228,34.791
+country,COM,Comoros,africa,2001,76.772,63.009,34.1
+country,COM,Comoros,africa,2002,73.789,60.871,33.498
+country,COM,Comoros,africa,2003,70.999,58.877,32.91
+country,COM,Comoros,africa,2004,68.33,56.917,32.355
+country,COM,Comoros,africa,2005,65.833,55.081,31.729
+country,COM,Comoros,africa,2006,63.418,53.309,31.178
+country,COM,Comoros,africa,2007,61.239,51.727,30.53
+country,COM,Comoros,africa,2008,59.207,50.234,29.991
+country,COM,Comoros,africa,2009,57.324,48.856,29.475
+country,COM,Comoros,africa,2010,55.559,47.556,28.903
+country,COM,Comoros,africa,2011,54.006,46.433,28.336
+country,COM,Comoros,africa,2012,52.547,45.383,27.765
+country,COM,Comoros,africa,2013,51.213,44.408,27.242
+country,COM,Comoros,africa,2014,50.025,43.554,26.77
+country,COM,Comoros,africa,2015,48.907,42.755,26.316
+country,COM,Comoros,africa,2016,47.851,42.0,25.864
+country,COM,Comoros,africa,2017,46.859,41.3,25.365
+country,COM,Comoros,africa,2018,45.85,40.555,24.91
+country,COM,Comoros,africa,2019,44.84,39.799,24.482
+country,COM,Comoros,africa,2020,43.722,38.936,24.091
+country,COM,Comoros,africa,2021,42.589,38.028,23.65
+country,COM,Comoros,africa,2022,41.371,37.018,23.181
+country,COM,Comoros,africa,2023,40.186,36.035,22.69
+country,COM,Comoros,africa,2024,38.973,35.018,22.141
+country,CPV,Cabo Verde,africa,1990,56.374,42.049,18.742
+country,CPV,Cabo Verde,africa,1991,54.955,41.278,18.643
+country,CPV,Cabo Verde,africa,1992,54.552,41.3,18.642
+country,CPV,Cabo Verde,africa,1993,54.583,41.68,18.732
+country,CPV,Cabo Verde,africa,1994,54.468,41.965,18.888
+country,CPV,Cabo Verde,africa,1995,53.671,41.738,19.119
+country,CPV,Cabo Verde,africa,1996,51.687,40.577,19.361
+country,CPV,Cabo Verde,africa,1997,48.408,38.367,19.48
+country,CPV,Cabo Verde,africa,1998,44.348,35.483,19.336
+country,CPV,Cabo Verde,africa,1999,40.015,32.319,18.864
+country,CPV,Cabo Verde,africa,2000,36.01,29.356,18.132
+country,CPV,Cabo Verde,africa,2001,32.769,26.964,17.093
+country,CPV,Cabo Verde,africa,2002,30.474,25.313,16.472
+country,CPV,Cabo Verde,africa,2003,28.998,24.309,16.197
+country,CPV,Cabo Verde,africa,2004,28.247,23.899,16.238
+country,CPV,Cabo Verde,africa,2005,28.008,23.915,16.495
+country,CPV,Cabo Verde,africa,2006,28.019,24.136,16.784
+country,CPV,Cabo Verde,africa,2007,28.052,24.373,16.955
+country,CPV,Cabo Verde,africa,2008,27.925,24.465,16.96
+country,CPV,Cabo Verde,africa,2009,27.501,24.285,16.762
+country,CPV,Cabo Verde,africa,2010,26.738,23.788,16.363
+country,CPV,Cabo Verde,africa,2011,25.631,22.966,15.773
+country,CPV,Cabo Verde,africa,2012,24.23,21.857,15.042
+country,CPV,Cabo Verde,africa,2013,22.608,20.524,14.194
+country,CPV,Cabo Verde,africa,2014,20.871,19.066,13.253
+country,CPV,Cabo Verde,africa,2015,19.152,17.595,12.313
+country,CPV,Cabo Verde,africa,2016,17.575,16.235,11.461
+country,CPV,Cabo Verde,africa,2017,16.214,15.055,10.73
+country,CPV,Cabo Verde,africa,2018,15.058,14.052,10.122
+country,CPV,Cabo Verde,africa,2019,14.113,13.229,9.633
+country,CPV,Cabo Verde,africa,2020,13.325,12.544,9.24
+country,CPV,Cabo Verde,africa,2021,12.665,11.971,8.908
+country,CPV,Cabo Verde,africa,2022,12.099,11.477,8.613
+country,CPV,Cabo Verde,africa,2023,11.597,11.036,8.33
+country,CPV,Cabo Verde,africa,2024,11.139,10.627,8.036
+country,DJI,Djibouti,africa,1990,115.258,87.878,47.967
+country,DJI,Djibouti,africa,1991,113.075,86.888,47.529
+country,DJI,Djibouti,africa,1992,111.297,86.149,47.038
+country,DJI,Djibouti,africa,1993,109.629,85.534,46.57
+country,DJI,Djibouti,africa,1994,108.234,85.097,46.139
+country,DJI,Djibouti,africa,1995,106.89,84.624,45.586
+country,DJI,Djibouti,africa,1996,105.508,84.029,45.002
+country,DJI,Djibouti,africa,1997,103.999,83.355,44.41
+country,DJI,Djibouti,africa,1998,102.282,82.454,43.77
+country,DJI,Djibouti,africa,1999,100.532,81.52,43.157
+country,DJI,Djibouti,africa,2000,98.455,80.332,42.596
+country,DJI,Djibouti,africa,2001,96.3,79.018,42.07
+country,DJI,Djibouti,africa,2002,94.001,77.501,41.532
+country,DJI,Djibouti,africa,2003,91.622,75.917,41.016
+country,DJI,Djibouti,africa,2004,89.289,74.366,40.473
+country,DJI,Djibouti,africa,2005,86.899,72.687,39.923
+country,DJI,Djibouti,africa,2006,84.571,71.095,39.374
+country,DJI,Djibouti,africa,2007,82.272,69.469,38.813
+country,DJI,Djibouti,africa,2008,79.912,67.787,38.168
+country,DJI,Djibouti,africa,2009,77.659,66.156,37.51
+country,DJI,Djibouti,africa,2010,75.53,64.63,36.828
+country,DJI,Djibouti,africa,2011,73.423,63.067,36.091
+country,DJI,Djibouti,africa,2012,71.327,61.464,35.373
+country,DJI,Djibouti,africa,2013,69.205,59.777,34.679
+country,DJI,Djibouti,africa,2014,67.195,58.172,33.961
+country,DJI,Djibouti,africa,2015,65.163,56.552,33.195
+country,DJI,Djibouti,africa,2016,63.201,54.985,32.497
+country,DJI,Djibouti,africa,2017,61.175,53.309,31.837
+country,DJI,Djibouti,africa,2018,59.374,51.802,31.137
+country,DJI,Djibouti,africa,2019,57.493,50.231,30.538
+country,DJI,Djibouti,africa,2020,55.675,48.708,29.779
+country,DJI,Djibouti,africa,2021,54.007,47.344,29.058
+country,DJI,Djibouti,africa,2022,52.148,45.785,28.393
+country,DJI,Djibouti,africa,2023,50.506,44.397,27.742
+country,DJI,Djibouti,africa,2024,48.858,42.999,27.071
+country,DZA,Algeria,africa,1990,51.568,39.753,24.181
+country,DZA,Algeria,africa,1991,50.762,39.534,23.939
+country,DZA,Algeria,africa,1992,50.192,39.472,23.836
+country,DZA,Algeria,africa,1993,49.647,39.397,23.746
+country,DZA,Algeria,africa,1994,48.971,39.198,23.654
+country,DZA,Algeria,africa,1995,48.1,38.814,23.569
+country,DZA,Algeria,africa,1996,47.033,38.24,23.482
+country,DZA,Algeria,africa,1997,45.864,37.55,23.368
+country,DZA,Algeria,africa,1998,44.564,36.721,23.195
+country,DZA,Algeria,africa,1999,43.168,35.792,22.967
+country,DZA,Algeria,africa,2000,41.694,34.771,22.648
+country,DZA,Algeria,africa,2001,40.165,33.675,22.267
+country,DZA,Algeria,africa,2002,38.591,32.514,21.844
+country,DZA,Algeria,africa,2003,37.002,31.317,21.395
+country,DZA,Algeria,africa,2004,35.43,30.118,20.816
+country,DZA,Algeria,africa,2005,33.927,28.957,20.235
+country,DZA,Algeria,africa,2006,32.52,27.863,19.699
+country,DZA,Algeria,africa,2007,31.231,26.853,19.149
+country,DZA,Algeria,africa,2008,30.06,25.936,18.615
+country,DZA,Algeria,africa,2009,29.015,25.12,18.178
+country,DZA,Algeria,africa,2010,28.09,24.392,17.896
+country,DZA,Algeria,africa,2011,27.283,23.756,17.61
+country,DZA,Algeria,africa,2012,26.566,23.2,17.122
+country,DZA,Algeria,africa,2013,25.948,22.723,16.369
+country,DZA,Algeria,africa,2014,25.402,22.304,15.639
+country,DZA,Algeria,africa,2015,24.91,21.932,15.18
+country,DZA,Algeria,africa,2016,24.456,21.587,15.055
+country,DZA,Algeria,africa,2017,24.035,21.27,15.215
+country,DZA,Algeria,africa,2018,23.653,20.984,15.547
+country,DZA,Algeria,africa,2019,23.282,20.703,15.855
+country,DZA,Algeria,africa,2020,22.921,20.431,15.949
+country,DZA,Algeria,africa,2021,22.599,20.191,15.854
+country,DZA,Algeria,africa,2022,22.284,19.953,15.633
+country,DZA,Algeria,africa,2023,21.979,19.723,15.319
+country,DZA,Algeria,africa,2024,21.64,19.463,14.963
+country,EGY,Egypt,africa,1990,85.996,67.704,33.422
+country,EGY,Egypt,africa,1991,81.657,64.846,31.989
+country,EGY,Egypt,africa,1992,77.451,62.031,30.672
+country,EGY,Egypt,africa,1993,73.273,59.184,29.41
+country,EGY,Egypt,africa,1994,69.015,56.194,28.181
+country,EGY,Egypt,africa,1995,64.795,53.164,27.003
+country,EGY,Egypt,africa,1996,60.705,50.169,25.932
+country,EGY,Egypt,africa,1997,56.902,47.363,25.006
+country,EGY,Egypt,africa,1998,53.388,44.731,24.177
+country,EGY,Egypt,africa,1999,50.188,42.324,23.449
+country,EGY,Egypt,africa,2000,47.319,40.146,22.805
+country,EGY,Egypt,africa,2001,44.766,38.203,22.189
+country,EGY,Egypt,africa,2002,42.477,36.453,21.63
+country,EGY,Egypt,africa,2003,40.441,34.896,21.122
+country,EGY,Egypt,africa,2004,38.649,33.524,20.613
+country,EGY,Egypt,africa,2005,37.043,32.301,20.091
+country,EGY,Egypt,africa,2006,35.554,31.146,19.386
+country,EGY,Egypt,africa,2007,34.161,30.067,18.653
+country,EGY,Egypt,africa,2008,32.829,29.025,17.942
+country,EGY,Egypt,africa,2009,31.612,28.078,17.288
+country,EGY,Egypt,africa,2010,30.468,27.174,16.716
+country,EGY,Egypt,africa,2011,29.464,26.381,16.26
+country,EGY,Egypt,africa,2012,28.561,25.67,15.897
+country,EGY,Egypt,africa,2013,27.793,25.076,15.641
+country,EGY,Egypt,africa,2014,27.105,24.541,15.45
+country,EGY,Egypt,africa,2015,26.501,24.084,15.327
+country,EGY,Egypt,africa,2016,25.996,23.713,15.252
+country,EGY,Egypt,africa,2017,25.557,23.397,15.231
+country,EGY,Egypt,africa,2018,25.169,23.119,15.22
+country,EGY,Egypt,africa,2019,24.816,22.872,15.174
+country,EGY,Egypt,africa,2020,24.431,22.581,15.05
+country,EGY,Egypt,africa,2021,23.991,22.225,14.853
+country,EGY,Egypt,africa,2022,23.452,21.768,14.575
+country,EGY,Egypt,africa,2023,22.93,21.319,14.249
+country,EGY,Egypt,africa,2024,22.374,20.834,13.859
+country,ERI,Eritrea,africa,1990,153.435,80.803,34.721
+country,ERI,Eritrea,africa,1991,146.298,77.877,33.69
+country,ERI,Eritrea,africa,1992,138.598,74.609,32.836
+country,ERI,Eritrea,africa,1993,130.497,71.05,32.056
+country,ERI,Eritrea,africa,1994,122.392,67.466,31.261
+country,ERI,Eritrea,africa,1995,114.527,63.916,30.338
+country,ERI,Eritrea,africa,1996,107.296,60.627,29.376
+country,ERI,Eritrea,africa,1997,100.78,57.674,28.395
+country,ERI,Eritrea,africa,1998,95.008,55.112,27.468
+country,ERI,Eritrea,africa,1999,110.216,60.88,27.037
+country,ERI,Eritrea,africa,2000,85.278,50.848,26.095
+country,ERI,Eritrea,africa,2001,81.1,49.06,25.611
+country,ERI,Eritrea,africa,2002,77.319,47.416,25.218
+country,ERI,Eritrea,africa,2003,73.782,45.917,24.827
+country,ERI,Eritrea,africa,2004,70.534,44.531,24.418
+country,ERI,Eritrea,africa,2005,67.496,43.232,23.958
+country,ERI,Eritrea,africa,2006,64.681,42.0,23.492
+country,ERI,Eritrea,africa,2007,62.036,40.815,23.037
+country,ERI,Eritrea,africa,2008,59.611,39.683,22.537
+country,ERI,Eritrea,africa,2009,57.317,38.537,22.052
+country,ERI,Eritrea,africa,2010,55.226,37.46,21.568
+country,ERI,Eritrea,africa,2011,53.274,36.418,21.126
+country,ERI,Eritrea,africa,2012,51.447,35.383,20.691
+country,ERI,Eritrea,africa,2013,49.683,34.361,20.257
+country,ERI,Eritrea,africa,2014,48.061,33.392,19.829
+country,ERI,Eritrea,africa,2015,46.372,32.36,19.429
+country,ERI,Eritrea,africa,2016,44.733,31.339,19.028
+country,ERI,Eritrea,africa,2017,43.323,30.463,18.645
+country,ERI,Eritrea,africa,2018,41.896,29.578,18.202
+country,ERI,Eritrea,africa,2019,40.503,28.692,17.842
+country,ERI,Eritrea,africa,2020,39.115,27.814,17.485
+country,ERI,Eritrea,africa,2021,37.823,26.992,17.067
+country,ERI,Eritrea,africa,2022,36.586,26.199,16.701
+country,ERI,Eritrea,africa,2023,35.412,25.432,16.204
+country,ERI,Eritrea,africa,2024,34.297,24.702,15.616
+country,ETH,Ethiopia,africa,1990,201.97,127.219,59.547
+country,ETH,Ethiopia,africa,1991,196.977,124.413,58.564
+country,ETH,Ethiopia,africa,1992,191.507,121.334,57.443
+country,ETH,Ethiopia,africa,1993,185.453,117.86,56.249
+country,ETH,Ethiopia,africa,1994,178.896,114.085,54.989
+country,ETH,Ethiopia,africa,1995,172.255,110.276,53.704
+country,ETH,Ethiopia,africa,1996,165.566,106.47,52.466
+country,ETH,Ethiopia,africa,1997,159.034,102.781,51.244
+country,ETH,Ethiopia,africa,1998,152.524,99.148,50.133
+country,ETH,Ethiopia,africa,1999,146.334,95.718,49.086
+country,ETH,Ethiopia,africa,2000,140.127,92.316,48.067
+country,ETH,Ethiopia,africa,2001,133.827,88.851,47.049
+country,ETH,Ethiopia,africa,2002,127.433,85.319,46.07
+country,ETH,Ethiopia,africa,2003,121.045,81.703,45.112
+country,ETH,Ethiopia,africa,2004,114.581,77.991,44.175
+country,ETH,Ethiopia,africa,2005,108.347,74.366,43.214
+country,ETH,Ethiopia,africa,2006,102.425,70.924,42.159
+country,ETH,Ethiopia,africa,2007,96.938,67.699,41.032
+country,ETH,Ethiopia,africa,2008,91.83,64.681,39.898
+country,ETH,Ethiopia,africa,2009,87.064,61.837,38.741
+country,ETH,Ethiopia,africa,2010,82.677,59.198,37.589
+country,ETH,Ethiopia,africa,2011,78.611,56.753,36.421
+country,ETH,Ethiopia,africa,2012,74.792,54.416,35.309
+country,ETH,Ethiopia,africa,2013,71.196,52.192,34.272
+country,ETH,Ethiopia,africa,2014,67.712,50.003,33.258
+country,ETH,Ethiopia,africa,2015,64.42,47.921,32.291
+country,ETH,Ethiopia,africa,2016,61.269,45.911,31.337
+country,ETH,Ethiopia,africa,2017,58.407,44.028,30.403
+country,ETH,Ethiopia,africa,2018,55.848,42.333,29.546
+country,ETH,Ethiopia,africa,2019,53.595,40.821,28.718
+country,ETH,Ethiopia,africa,2020,51.521,39.411,27.943
+country,ETH,Ethiopia,africa,2021,70.351,49.856,27.552
+country,ETH,Ethiopia,africa,2022,68.06,48.32,26.865
+country,ETH,Ethiopia,africa,2023,51.488,38.667,25.939
+country,ETH,Ethiopia,africa,2024,44.504,34.491,25.232
+country,GAB,Gabon,africa,1990,84.267,58.847,27.876
+country,GAB,Gabon,africa,1991,82.906,58.106,27.517
+country,GAB,Gabon,africa,1992,81.789,57.438,26.986
+country,GAB,Gabon,africa,1993,80.798,56.774,26.304
+country,GAB,Gabon,africa,1994,79.937,56.162,25.592
+country,GAB,Gabon,africa,1995,79.186,55.566,25.115
+country,GAB,Gabon,africa,1996,78.347,54.825,24.897
+country,GAB,Gabon,africa,1997,77.401,54.012,25.018
+country,GAB,Gabon,africa,1998,76.258,53.008,25.424
+country,GAB,Gabon,africa,1999,74.86,51.851,26.015
+country,GAB,Gabon,africa,2000,73.262,50.671,26.547
+country,GAB,Gabon,africa,2001,71.466,49.409,26.972
+country,GAB,Gabon,africa,2002,69.627,48.138,27.195
+country,GAB,Gabon,africa,2003,67.661,46.829,27.366
+country,GAB,Gabon,africa,2004,65.606,45.511,27.338
+country,GAB,Gabon,africa,2005,63.589,44.312,27.103
+country,GAB,Gabon,africa,2006,61.773,43.238,26.604
+country,GAB,Gabon,africa,2007,59.67,41.868,25.917
+country,GAB,Gabon,africa,2008,57.579,40.777,25.139
+country,GAB,Gabon,africa,2009,55.566,39.996,24.329
+country,GAB,Gabon,africa,2010,53.373,38.77,23.614
+country,GAB,Gabon,africa,2011,51.344,37.542,23.006
+country,GAB,Gabon,africa,2012,49.369,36.444,22.524
+country,GAB,Gabon,africa,2013,47.325,35.329,22.068
+country,GAB,Gabon,africa,2014,45.784,34.683,21.648
+country,GAB,Gabon,africa,2015,44.372,33.694,21.262
+country,GAB,Gabon,africa,2016,42.747,32.593,20.836
+country,GAB,Gabon,africa,2017,41.398,32.027,20.334
+country,GAB,Gabon,africa,2018,39.939,31.05,19.744
+country,GAB,Gabon,africa,2019,38.462,30.053,19.143
+country,GAB,Gabon,africa,2020,36.779,28.85,18.568
+country,GAB,Gabon,africa,2021,35.808,28.481,18.016
+country,GAB,Gabon,africa,2022,34.672,27.512,17.5
+country,GAB,Gabon,africa,2023,33.782,26.871,16.929
+country,GAB,Gabon,africa,2024,32.627,25.934,16.339
+country,GHA,Ghana,africa,1990,127.629,72.748,42.046
+country,GHA,Ghana,africa,1991,123.46,70.947,41.228
+country,GHA,Ghana,africa,1992,120.209,69.639,40.542
+country,GHA,Ghana,africa,1993,117.846,68.827,39.982
+country,GHA,Ghana,africa,1994,116.018,68.287,39.429
+country,GHA,Ghana,africa,1995,114.358,67.832,38.854
+country,GHA,Ghana,africa,1996,112.548,67.309,38.215
+country,GHA,Ghana,africa,1997,110.312,66.484,37.522
+country,GHA,Ghana,africa,1998,107.389,65.24,36.754
+country,GHA,Ghana,africa,1999,103.918,63.65,35.98
+country,GHA,Ghana,africa,2000,99.944,61.747,35.185
+country,GHA,Ghana,africa,2001,95.818,59.748,34.418
+country,GHA,Ghana,africa,2002,91.857,57.841,33.71
+country,GHA,Ghana,africa,2003,88.242,56.165,33.079
+country,GHA,Ghana,africa,2004,84.969,54.687,32.539
+country,GHA,Ghana,africa,2005,82.013,53.404,32.066
+country,GHA,Ghana,africa,2006,79.141,52.117,31.617
+country,GHA,Ghana,africa,2007,76.175,50.749,31.123
+country,GHA,Ghana,africa,2008,73.066,49.236,30.559
+country,GHA,Ghana,africa,2009,69.806,47.549,29.884
+country,GHA,Ghana,africa,2010,66.522,45.792,29.029
+country,GHA,Ghana,africa,2011,63.316,44.027,28.061
+country,GHA,Ghana,africa,2012,60.262,42.314,27.093
+country,GHA,Ghana,africa,2013,57.491,40.746,26.127
+country,GHA,Ghana,africa,2014,54.928,39.279,25.19
+country,GHA,Ghana,africa,2015,52.537,37.91,24.311
+country,GHA,Ghana,africa,2016,50.314,36.606,23.442
+country,GHA,Ghana,africa,2017,48.196,35.359,22.599
+country,GHA,Ghana,africa,2018,46.119,34.119,21.786
+country,GHA,Ghana,africa,2019,44.082,32.861,21.026
+country,GHA,Ghana,africa,2020,42.161,31.667,20.353
+country,GHA,Ghana,africa,2021,40.291,30.457,19.743
+country,GHA,Ghana,africa,2022,38.644,29.377,19.209
+country,GHA,Ghana,africa,2023,37.186,28.4,18.686
+country,GHA,Ghana,africa,2024,35.878,27.517,18.069
+country,GIN,Guinea,africa,1990,233.394,134.457,61.647
+country,GIN,Guinea,africa,1991,227.47,131.202,60.376
+country,GIN,Guinea,africa,1992,221.085,127.68,59.403
+country,GIN,Guinea,africa,1993,214.418,124.006,58.739
+country,GIN,Guinea,africa,1994,207.543,120.303,58.001
+country,GIN,Guinea,africa,1995,200.532,116.449,56.985
+country,GIN,Guinea,africa,1996,193.542,112.647,55.563
+country,GIN,Guinea,africa,1997,186.606,108.882,53.564
+country,GIN,Guinea,africa,1998,179.655,105.065,51.063
+country,GIN,Guinea,africa,1999,172.626,101.169,48.516
+country,GIN,Guinea,africa,2000,165.681,97.289,46.11
+country,GIN,Guinea,africa,2001,159.001,93.586,44.091
+country,GIN,Guinea,africa,2002,152.659,90.076,42.552
+country,GIN,Guinea,africa,2003,146.895,86.963,41.346
+country,GIN,Guinea,africa,2004,141.602,84.086,40.303
+country,GIN,Guinea,africa,2005,137.021,81.65,39.317
+country,GIN,Guinea,africa,2006,133.056,79.591,38.341
+country,GIN,Guinea,africa,2007,129.733,77.917,37.546
+country,GIN,Guinea,africa,2008,126.879,76.552,36.949
+country,GIN,Guinea,africa,2009,124.37,75.383,36.457
+country,GIN,Guinea,africa,2010,122.195,74.412,35.995
+country,GIN,Guinea,africa,2011,120.269,73.613,35.564
+country,GIN,Guinea,africa,2012,118.397,72.852,35.14
+country,GIN,Guinea,africa,2013,116.554,72.059,34.621
+country,GIN,Guinea,africa,2014,115.449,71.956,34.131
+country,GIN,Guinea,africa,2015,113.739,71.237,33.654
+country,GIN,Guinea,africa,2016,111.38,69.88,33.24
+country,GIN,Guinea,africa,2017,109.543,69.048,32.88
+country,GIN,Guinea,africa,2018,107.519,68.08,32.552
+country,GIN,Guinea,africa,2019,105.364,67.002,32.221
+country,GIN,Guinea,africa,2020,102.888,65.69,31.802
+country,GIN,Guinea,africa,2021,100.319,64.354,31.343
+country,GIN,Guinea,africa,2022,97.629,62.89,30.818
+country,GIN,Guinea,africa,2023,94.95,61.427,30.313
+country,GIN,Guinea,africa,2024,92.145,59.819,29.799
+country,GMB,Gambia,africa,1990,166.179,99.509,49.527
+country,GMB,Gambia,africa,1991,160.495,96.886,48.66
+country,GMB,Gambia,africa,1992,154.875,94.268,47.825
+country,GMB,Gambia,africa,1993,149.256,91.603,46.913
+country,GMB,Gambia,africa,1994,143.704,88.926,45.976
+country,GMB,Gambia,africa,1995,138.185,86.193,45.032
+country,GMB,Gambia,africa,1996,132.855,83.528,44.047
+country,GMB,Gambia,africa,1997,127.643,80.897,43.04
+country,GMB,Gambia,africa,1998,122.566,78.326,42.031
+country,GMB,Gambia,africa,1999,117.652,75.815,41.021
+country,GMB,Gambia,africa,2000,112.815,73.308,40.178
+country,GMB,Gambia,africa,2001,108.108,70.855,39.458
+country,GMB,Gambia,africa,2002,103.582,68.474,38.768
+country,GMB,Gambia,africa,2003,99.171,66.116,38.127
+country,GMB,Gambia,africa,2004,94.873,63.787,37.467
+country,GMB,Gambia,africa,2005,90.74,61.55,36.738
+country,GMB,Gambia,africa,2006,86.831,59.41,35.937
+country,GMB,Gambia,africa,2007,83.04,57.321,35.155
+country,GMB,Gambia,africa,2008,79.406,55.281,34.402
+country,GMB,Gambia,africa,2009,76.0,53.364,33.621
+country,GMB,Gambia,africa,2010,72.747,51.516,32.84
+country,GMB,Gambia,africa,2011,69.687,49.771,32.039
+country,GMB,Gambia,africa,2012,66.798,48.107,31.308
+country,GMB,Gambia,africa,2013,64.032,46.514,30.551
+country,GMB,Gambia,africa,2014,61.444,45.001,29.754
+country,GMB,Gambia,africa,2015,58.948,43.532,28.98
+country,GMB,Gambia,africa,2016,56.569,42.087,28.203
+country,GMB,Gambia,africa,2017,54.342,40.703,27.403
+country,GMB,Gambia,africa,2018,52.32,39.422,26.664
+country,GMB,Gambia,africa,2019,50.389,38.16,25.996
+country,GMB,Gambia,africa,2020,48.63,36.98,25.336
+country,GMB,Gambia,africa,2021,46.976,35.861,24.703
+country,GMB,Gambia,africa,2022,45.337,34.733,24.123
+country,GMB,Gambia,africa,2023,43.842,33.706,23.517
+country,GMB,Gambia,africa,2024,42.407,32.697,22.951
+country,GNB,Guinea-Bissau,africa,1990,223.697,123.886,63.888
+country,GNB,Guinea-Bissau,africa,1991,218.983,121.903,63.301
+country,GNB,Guinea-Bissau,africa,1992,214.479,119.984,62.798
+country,GNB,Guinea-Bissau,africa,1993,209.868,117.848,62.056
+country,GNB,Guinea-Bissau,africa,1994,205.029,115.621,61.363
+country,GNB,Guinea-Bissau,africa,1995,200.114,113.333,60.496
+country,GNB,Guinea-Bissau,africa,1996,195.03,110.85,59.622
+country,GNB,Guinea-Bissau,africa,1997,189.98,108.38,58.647
+country,GNB,Guinea-Bissau,africa,1998,184.97,105.854,57.543
+country,GNB,Guinea-Bissau,africa,1999,179.882,103.278,56.327
+country,GNB,Guinea-Bissau,africa,2000,174.833,100.729,55.193
+country,GNB,Guinea-Bissau,africa,2001,169.319,97.857,54.174
+country,GNB,Guinea-Bissau,africa,2002,163.567,94.841,53.329
+country,GNB,Guinea-Bissau,africa,2003,157.69,91.784,52.586
+country,GNB,Guinea-Bissau,africa,2004,151.585,88.53,51.829
+country,GNB,Guinea-Bissau,africa,2005,145.33,85.071,51.035
+country,GNB,Guinea-Bissau,africa,2006,139.055,81.666,50.069
+country,GNB,Guinea-Bissau,africa,2007,132.8,78.212,49.038
+country,GNB,Guinea-Bissau,africa,2008,126.462,74.681,47.789
+country,GNB,Guinea-Bissau,africa,2009,120.173,71.17,46.462
+country,GNB,Guinea-Bissau,africa,2010,114.303,67.902,45.108
+country,GNB,Guinea-Bissau,africa,2011,108.591,64.62,43.731
+country,GNB,Guinea-Bissau,africa,2012,103.557,61.824,42.376
+country,GNB,Guinea-Bissau,africa,2013,99.112,59.316,41.265
+country,GNB,Guinea-Bissau,africa,2014,95.164,57.12,40.155
+country,GNB,Guinea-Bissau,africa,2015,91.601,55.189,39.103
+country,GNB,Guinea-Bissau,africa,2016,88.221,53.393,38.183
+country,GNB,Guinea-Bissau,africa,2017,85.131,51.699,37.272
+country,GNB,Guinea-Bissau,africa,2018,82.218,50.13,36.494
+country,GNB,Guinea-Bissau,africa,2019,79.453,48.645,35.698
+country,GNB,Guinea-Bissau,africa,2020,76.745,47.216,34.933
+country,GNB,Guinea-Bissau,africa,2021,74.35,45.911,34.152
+country,GNB,Guinea-Bissau,africa,2022,72.031,44.663,33.456
+country,GNB,Guinea-Bissau,africa,2023,69.696,43.381,32.688
+country,GNB,Guinea-Bissau,africa,2024,67.336,42.073,31.981
+country,GNQ,Equatorial Guinea,africa,1990,176.717,118.21,49.865
+country,GNQ,Equatorial Guinea,africa,1991,175.374,117.761,49.616
+country,GNQ,Equatorial Guinea,africa,1992,173.904,117.28,49.338
+country,GNQ,Equatorial Guinea,africa,1993,172.668,116.872,49.007
+country,GNQ,Equatorial Guinea,africa,1994,171.342,116.345,48.706
+country,GNQ,Equatorial Guinea,africa,1995,169.75,115.689,48.421
+country,GNQ,Equatorial Guinea,africa,1996,167.79,114.736,48.039
+country,GNQ,Equatorial Guinea,africa,1997,165.323,113.334,47.538
+country,GNQ,Equatorial Guinea,africa,1998,162.249,111.378,47.155
+country,GNQ,Equatorial Guinea,africa,1999,158.571,108.973,46.602
+country,GNQ,Equatorial Guinea,africa,2000,154.491,106.238,46.086
+country,GNQ,Equatorial Guinea,africa,2001,150.204,103.293,45.585
+country,GNQ,Equatorial Guinea,africa,2002,145.857,100.284,44.929
+country,GNQ,Equatorial Guinea,africa,2003,141.456,97.16,44.083
+country,GNQ,Equatorial Guinea,africa,2004,136.973,93.966,43.049
+country,GNQ,Equatorial Guinea,africa,2005,132.348,90.674,41.794
+country,GNQ,Equatorial Guinea,africa,2006,127.424,87.154,40.384
+country,GNQ,Equatorial Guinea,africa,2007,122.619,83.645,38.795
+country,GNQ,Equatorial Guinea,africa,2008,118.007,80.293,37.402
+country,GNQ,Equatorial Guinea,africa,2009,113.478,77.083,36.115
+country,GNQ,Equatorial Guinea,africa,2010,109.41,74.258,35.035
+country,GNQ,Equatorial Guinea,africa,2011,105.622,71.707,34.125
+country,GNQ,Equatorial Guinea,africa,2012,101.974,69.319,33.499
+country,GNQ,Equatorial Guinea,africa,2013,98.572,67.095,32.811
+country,GNQ,Equatorial Guinea,africa,2014,95.293,64.997,32.059
+country,GNQ,Equatorial Guinea,africa,2015,92.127,62.947,31.534
+country,GNQ,Equatorial Guinea,africa,2016,89.013,60.914,30.94
+country,GNQ,Equatorial Guinea,africa,2017,86.115,59.108,30.478
+country,GNQ,Equatorial Guinea,africa,2018,83.157,57.236,29.844
+country,GNQ,Equatorial Guinea,africa,2019,80.666,55.66,29.183
+country,GNQ,Equatorial Guinea,africa,2020,77.85,53.91,28.568
+country,GNQ,Equatorial Guinea,africa,2021,75.124,52.16,28.041
+country,GNQ,Equatorial Guinea,africa,2022,72.807,50.671,27.373
+country,GNQ,Equatorial Guinea,africa,2023,70.443,49.179,26.744
+country,GNQ,Equatorial Guinea,africa,2024,67.969,47.603,26.286
+country,KEN,Kenya,africa,1990,101.405,67.472,26.655
+country,KEN,Kenya,africa,1991,104.415,69.074,26.404
+country,KEN,Kenya,africa,1992,107.096,70.39,26.303
+country,KEN,Kenya,africa,1993,108.984,71.156,26.3
+country,KEN,Kenya,africa,1994,109.734,71.258,26.32
+country,KEN,Kenya,africa,1995,109.332,70.867,26.379
+country,KEN,Kenya,africa,1996,108.008,70.173,26.472
+country,KEN,Kenya,africa,1997,105.886,69.149,26.559
+country,KEN,Kenya,africa,1998,102.994,67.738,26.581
+country,KEN,Kenya,africa,1999,99.465,66.006,26.506
+country,KEN,Kenya,africa,2000,95.192,63.731,26.348
+country,KEN,Kenya,africa,2001,90.521,61.16,26.117
+country,KEN,Kenya,africa,2002,85.643,58.348,25.825
+country,KEN,Kenya,africa,2003,80.835,55.511,25.462
+country,KEN,Kenya,africa,2004,76.099,52.632,25.063
+country,KEN,Kenya,africa,2005,71.195,49.53,24.683
+country,KEN,Kenya,africa,2006,66.849,47.018,24.325
+country,KEN,Kenya,africa,2007,62.907,45.013,23.997
+country,KEN,Kenya,africa,2008,57.971,42.594,23.711
+country,KEN,Kenya,africa,2009,55.195,42.096,23.517
+country,KEN,Kenya,africa,2010,53.143,41.497,23.368
+country,KEN,Kenya,africa,2011,51.671,40.988,23.305
+country,KEN,Kenya,africa,2012,50.664,41.13,23.298
+country,KEN,Kenya,africa,2013,49.442,40.694,23.328
+country,KEN,Kenya,africa,2014,48.283,40.012,23.321
+country,KEN,Kenya,africa,2015,46.786,38.945,23.238
+country,KEN,Kenya,africa,2016,45.462,38.436,23.08
+country,KEN,Kenya,africa,2017,44.723,38.244,22.837
+country,KEN,Kenya,africa,2018,43.677,37.482,22.584
+country,KEN,Kenya,africa,2019,42.708,36.954,22.303
+country,KEN,Kenya,africa,2020,42.095,36.535,22.014
+country,KEN,Kenya,africa,2021,41.297,36.041,21.731
+country,KEN,Kenya,africa,2022,40.544,35.475,21.421
+country,KEN,Kenya,africa,2023,39.625,34.699,21.104
+country,KEN,Kenya,africa,2024,38.848,34.15,20.699
+country,LBR,Liberia,africa,1990,270.043,170.855,61.116
+country,LBR,Liberia,africa,1991,272.333,172.34,60.242
+country,LBR,Liberia,africa,1992,271.657,171.926,59.327
+country,LBR,Liberia,africa,1993,268.066,169.821,58.473
+country,LBR,Liberia,africa,1994,261.916,166.079,57.714
+country,LBR,Liberia,africa,1995,253.653,161.012,57.064
+country,LBR,Liberia,africa,1996,243.846,155.056,56.118
+country,LBR,Liberia,africa,1997,232.67,148.301,54.861
+country,LBR,Liberia,africa,1998,220.688,141.049,53.221
+country,LBR,Liberia,africa,1999,208.013,133.434,51.414
+country,LBR,Liberia,africa,2000,194.858,125.479,49.556
+country,LBR,Liberia,africa,2001,181.662,117.456,47.575
+country,LBR,Liberia,africa,2002,168.554,109.473,45.498
+country,LBR,Liberia,africa,2003,156.167,101.979,43.365
+country,LBR,Liberia,africa,2004,144.808,95.009,41.566
+country,LBR,Liberia,africa,2005,134.9,88.961,39.943
+country,LBR,Liberia,africa,2006,126.491,83.842,38.54
+country,LBR,Liberia,africa,2007,119.643,79.774,37.314
+country,LBR,Liberia,africa,2008,114.03,76.485,36.254
+country,LBR,Liberia,africa,2009,109.48,73.849,35.417
+country,LBR,Liberia,africa,2010,105.711,71.717,34.808
+country,LBR,Liberia,africa,2011,102.403,69.883,34.41
+country,LBR,Liberia,africa,2012,99.535,68.327,34.206
+country,LBR,Liberia,africa,2013,96.997,66.978,34.121
+country,LBR,Liberia,africa,2014,96.952,67.971,34.115
+country,LBR,Liberia,africa,2015,93.213,65.145,34.006
+country,LBR,Liberia,africa,2016,91.51,64.235,33.933
+country,LBR,Liberia,africa,2017,90.299,63.739,33.833
+country,LBR,Liberia,africa,2018,89.38,63.43,33.683
+country,LBR,Liberia,africa,2019,88.737,63.332,33.521
+country,LBR,Liberia,africa,2020,88.329,63.38,33.446
+country,LBR,Liberia,africa,2021,88.008,63.466,33.376
+country,LBR,Liberia,africa,2022,87.779,63.638,33.24
+country,LBR,Liberia,africa,2023,87.294,63.625,33.097
+country,LBR,Liberia,africa,2024,86.388,63.246,32.937
+country,LBY,Libya,africa,1990,42.143,31.762,21.296
+country,LBY,Libya,africa,1991,39.964,30.148,20.68
+country,LBY,Libya,africa,1992,38.0,28.69,20.084
+country,LBY,Libya,africa,1993,36.227,27.375,19.37
+country,LBY,Libya,africa,1994,34.639,26.201,18.553
+country,LBY,Libya,africa,1995,33.216,25.157,17.807
+country,LBY,Libya,africa,1996,31.948,24.227,17.117
+country,LBY,Libya,africa,1997,30.864,23.438,16.525
+country,LBY,Libya,africa,1998,29.885,22.73,15.994
+country,LBY,Libya,africa,1999,28.977,22.077,15.509
+country,LBY,Libya,africa,2000,28.102,21.454,15.05
+country,LBY,Libya,africa,2001,27.275,20.869,14.599
+country,LBY,Libya,africa,2002,26.452,20.289,14.164
+country,LBY,Libya,africa,2003,25.522,19.627,13.65
+country,LBY,Libya,africa,2004,24.406,18.821,13.07
+country,LBY,Libya,africa,2005,23.114,17.877,12.386
+country,LBY,Libya,africa,2006,21.681,16.818,11.629
+country,LBY,Libya,africa,2007,20.18,15.698,10.828
+country,LBY,Libya,africa,2008,18.768,14.64,10.073
+country,LBY,Libya,africa,2009,17.576,13.746,9.44
+country,LBY,Libya,africa,2010,16.594,13.01,8.893
+country,LBY,Libya,africa,2011,19.613,13.903,8.493
+country,LBY,Libya,africa,2012,15.05,11.852,8.037
+country,LBY,Libya,africa,2013,14.39,11.36,7.693
+country,LBY,Libya,africa,2014,13.816,10.935,7.375
+country,LBY,Libya,africa,2015,13.304,10.552,7.096
+country,LBY,Libya,africa,2016,12.804,10.176,6.83
+country,LBY,Libya,africa,2017,12.353,9.838,6.6
+country,LBY,Libya,africa,2018,11.94,9.531,6.389
+country,LBY,Libya,africa,2019,11.559,9.245,6.175
+country,LBY,Libya,africa,2020,11.193,8.973,5.967
+country,LBY,Libya,africa,2021,10.797,8.672,5.76
+country,LBY,Libya,africa,2022,10.428,8.392,5.579
+country,LBY,Libya,africa,2023,31.698,16.265,5.751
+country,LBY,Libya,africa,2024,9.765,7.89,5.205
+country,LSO,Lesotho,africa,1990,84.529,75.91,38.634
+country,LSO,Lesotho,africa,1991,84.372,75.145,38.653
+country,LSO,Lesotho,africa,1992,85.38,74.808,38.613
+country,LSO,Lesotho,africa,1993,87.643,74.789,38.45
+country,LSO,Lesotho,africa,1994,91.056,75.09,38.254
+country,LSO,Lesotho,africa,1995,95.085,75.305,37.956
+country,LSO,Lesotho,africa,1996,98.9,75.132,37.632
+country,LSO,Lesotho,africa,1997,102.062,74.771,37.233
+country,LSO,Lesotho,africa,1998,104.242,74.26,36.913
+country,LSO,Lesotho,africa,1999,106.286,74.353,36.869
+country,LSO,Lesotho,africa,2000,108.299,74.804,37.112
+country,LSO,Lesotho,africa,2001,110.316,75.531,37.532
+country,LSO,Lesotho,africa,2002,112.087,76.356,37.95
+country,LSO,Lesotho,africa,2003,113.231,77.08,38.317
+country,LSO,Lesotho,africa,2004,113.872,77.793,38.585
+country,LSO,Lesotho,africa,2005,114.635,78.913,38.705
+country,LSO,Lesotho,africa,2006,114.672,79.584,38.642
+country,LSO,Lesotho,africa,2007,111.86,79.013,38.322
+country,LSO,Lesotho,africa,2008,111.616,83.92,37.808
+country,LSO,Lesotho,africa,2009,99.068,77.566,37.195
+country,LSO,Lesotho,africa,2010,90.874,73.57,36.567
+country,LSO,Lesotho,africa,2011,85.197,70.913,36.007
+country,LSO,Lesotho,africa,2012,81.359,70.987,35.555
+country,LSO,Lesotho,africa,2013,79.264,71.429,35.164
+country,LSO,Lesotho,africa,2014,77.599,70.275,34.653
+country,LSO,Lesotho,africa,2015,75.113,68.963,34.133
+country,LSO,Lesotho,africa,2016,71.39,68.224,33.508
+country,LSO,Lesotho,africa,2017,70.101,67.972,32.837
+country,LSO,Lesotho,africa,2018,68.818,65.218,32.088
+country,LSO,Lesotho,africa,2019,68.114,63.52,31.434
+country,LSO,Lesotho,africa,2020,66.269,62.141,30.81
+country,LSO,Lesotho,africa,2021,64.012,61.055,30.217
+country,LSO,Lesotho,africa,2022,62.04,59.865,29.656
+country,LSO,Lesotho,africa,2023,61.312,58.425,29.075
+country,LSO,Lesotho,africa,2024,59.957,56.338,28.491
+country,MAR,Morocco,africa,1990,81.063,65.517,36.934
+country,MAR,Morocco,africa,1991,77.614,63.233,36.085
+country,MAR,Morocco,africa,1992,74.331,61.058,35.228
+country,MAR,Morocco,africa,1993,71.142,58.91,34.371
+country,MAR,Morocco,africa,1994,68.085,56.785,33.497
+country,MAR,Morocco,africa,1995,65.15,54.72,32.643
+country,MAR,Morocco,africa,1996,62.306,52.686,31.732
+country,MAR,Morocco,africa,1997,59.632,50.744,30.869
+country,MAR,Morocco,africa,1998,57.076,48.88,30.003
+country,MAR,Morocco,africa,1999,54.685,47.121,29.188
+country,MAR,Morocco,africa,2000,52.418,45.429,28.418
+country,MAR,Morocco,africa,2001,50.198,43.76,27.671
+country,MAR,Morocco,africa,2002,48.013,42.087,26.917
+country,MAR,Morocco,africa,2003,45.837,40.379,26.113
+country,MAR,Morocco,africa,2004,43.63,38.625,25.31
+country,MAR,Morocco,africa,2005,41.394,36.82,24.458
+country,MAR,Morocco,africa,2006,39.151,34.99,23.533
+country,MAR,Morocco,africa,2007,36.939,33.156,22.583
+country,MAR,Morocco,africa,2008,34.797,31.362,21.372
+country,MAR,Morocco,africa,2009,32.796,29.677,20.157
+country,MAR,Morocco,africa,2010,30.912,28.073,19.003
+country,MAR,Morocco,africa,2011,29.164,26.579,17.904
+country,MAR,Morocco,africa,2012,27.522,25.169,16.875
+country,MAR,Morocco,africa,2013,25.951,23.815,15.913
+country,MAR,Morocco,africa,2014,24.473,22.533,15.004
+country,MAR,Morocco,africa,2015,23.128,21.36,14.168
+country,MAR,Morocco,africa,2016,21.894,20.28,13.421
+country,MAR,Morocco,africa,2017,20.82,19.329,12.77
+country,MAR,Morocco,africa,2018,19.921,18.528,12.199
+country,MAR,Morocco,africa,2019,19.073,17.768,11.672
+country,MAR,Morocco,africa,2020,18.328,17.098,11.219
+country,MAR,Morocco,africa,2021,17.625,16.457,10.79
+country,MAR,Morocco,africa,2022,16.98,15.868,10.38
+country,MAR,Morocco,africa,2023,16.318,15.265,10.0
+country,MAR,Morocco,africa,2024,15.732,14.731,9.642
+country,MDG,Madagascar,africa,1990,154.836,91.196,38.354
+country,MDG,Madagascar,africa,1991,149.415,88.58,37.717
+country,MDG,Madagascar,africa,1992,144.313,86.102,37.078
+country,MDG,Madagascar,africa,1993,139.462,83.767,36.416
+country,MDG,Madagascar,africa,1994,134.681,81.424,35.766
+country,MDG,Madagascar,africa,1995,129.779,78.95,35.052
+country,MDG,Madagascar,africa,1996,124.798,76.39,34.282
+country,MDG,Madagascar,africa,1997,119.638,73.678,33.501
+country,MDG,Madagascar,africa,1998,114.446,70.903,32.631
+country,MDG,Madagascar,africa,1999,109.273,68.083,31.814
+country,MDG,Madagascar,africa,2000,104.428,65.433,31.003
+country,MDG,Madagascar,africa,2001,99.806,62.878,30.237
+country,MDG,Madagascar,africa,2002,95.555,60.523,29.519
+country,MDG,Madagascar,africa,2003,91.582,58.312,28.826
+country,MDG,Madagascar,africa,2004,87.795,56.186,28.181
+country,MDG,Madagascar,africa,2005,84.135,54.105,27.546
+country,MDG,Madagascar,africa,2006,80.756,52.157,26.919
+country,MDG,Madagascar,africa,2007,77.617,50.329,26.325
+country,MDG,Madagascar,africa,2008,74.798,48.708,25.774
+country,MDG,Madagascar,africa,2009,72.382,47.317,25.256
+country,MDG,Madagascar,africa,2010,70.348,46.161,24.829
+country,MDG,Madagascar,africa,2011,68.628,45.206,24.511
+country,MDG,Madagascar,africa,2012,67.305,44.51,24.211
+country,MDG,Madagascar,africa,2013,66.361,44.065,23.98
+country,MDG,Madagascar,africa,2014,65.691,43.792,23.803
+country,MDG,Madagascar,africa,2015,65.257,43.645,23.682
+country,MDG,Madagascar,africa,2016,64.925,43.558,23.634
+country,MDG,Madagascar,africa,2017,64.872,43.659,23.64
+country,MDG,Madagascar,africa,2018,64.942,43.86,23.621
+country,MDG,Madagascar,africa,2019,65.012,44.053,23.648
+country,MDG,Madagascar,africa,2020,65.11,44.257,23.688
+country,MDG,Madagascar,africa,2021,65.025,44.365,23.64
+country,MDG,Madagascar,africa,2022,64.493,44.141,23.533
+country,MDG,Madagascar,africa,2023,63.63,43.69,23.321
+country,MDG,Madagascar,africa,2024,62.402,42.967,23.059
+country,MLI,Mali,africa,1990,233.307,124.726,67.352
+country,MLI,Mali,africa,1991,228.666,122.627,65.785
+country,MLI,Mali,africa,1992,224.607,120.817,64.422
+country,MLI,Mali,africa,1993,220.855,119.086,63.104
+country,MLI,Mali,africa,1994,217.315,117.381,61.692
+country,MLI,Mali,africa,1995,213.678,115.572,60.074
+country,MLI,Mali,africa,1996,209.86,113.64,58.367
+country,MLI,Mali,africa,1997,205.609,111.385,56.653
+country,MLI,Mali,africa,1998,200.857,108.862,54.982
+country,MLI,Mali,africa,1999,195.582,106.058,53.303
+country,MLI,Mali,africa,2000,189.931,103.079,51.588
+country,MLI,Mali,africa,2001,183.896,99.93,49.945
+country,MLI,Mali,africa,2002,177.746,96.797,48.37
+country,MLI,Mali,africa,2003,171.699,93.782,46.931
+country,MLI,Mali,africa,2004,165.806,90.981,45.584
+country,MLI,Mali,africa,2005,160.088,88.316,44.41
+country,MLI,Mali,africa,2006,154.613,85.819,43.306
+country,MLI,Mali,africa,2007,149.24,83.41,42.271
+country,MLI,Mali,africa,2008,143.982,81.098,41.271
+country,MLI,Mali,africa,2009,138.864,78.897,40.278
+country,MLI,Mali,africa,2010,133.778,76.699,39.286
+country,MLI,Mali,africa,2011,128.779,74.544,38.365
+country,MLI,Mali,africa,2012,123.874,72.408,37.566
+country,MLI,Mali,africa,2013,119.084,70.321,36.853
+country,MLI,Mali,africa,2014,114.385,68.227,36.119
+country,MLI,Mali,africa,2015,109.725,66.129,35.364
+country,MLI,Mali,africa,2016,105.132,63.986,34.552
+country,MLI,Mali,africa,2017,100.647,61.874,33.722
+country,MLI,Mali,africa,2018,96.207,59.726,32.845
+country,MLI,Mali,africa,2019,91.89,57.552,31.99
+country,MLI,Mali,africa,2020,87.628,55.392,31.172
+country,MLI,Mali,africa,2021,83.607,53.277,30.3
+country,MLI,Mali,africa,2022,79.722,51.205,29.493
+country,MLI,Mali,africa,2023,76.209,49.302,28.703
+country,MLI,Mali,africa,2024,72.981,47.518,27.993
+country,MOZ,Mozambique,africa,1990,235.055,147.977,60.272
+country,MOZ,Mozambique,africa,1991,231.756,146.861,59.346
+country,MOZ,Mozambique,africa,1992,227.922,145.29,58.435
+country,MOZ,Mozambique,africa,1993,223.125,143.075,57.492
+country,MOZ,Mozambique,africa,1994,217.147,140.042,56.367
+country,MOZ,Mozambique,africa,1995,210.585,136.311,55.041
+country,MOZ,Mozambique,africa,1996,202.463,131.526,53.518
+country,MOZ,Mozambique,africa,1997,193.647,126.042,51.681
+country,MOZ,Mozambique,africa,1998,183.919,119.728,49.446
+country,MOZ,Mozambique,africa,1999,174.081,113.299,46.938
+country,MOZ,Mozambique,africa,2000,164.621,106.881,44.347
+country,MOZ,Mozambique,africa,2001,155.74,100.845,41.821
+country,MOZ,Mozambique,africa,2002,147.459,95.208,39.494
+country,MOZ,Mozambique,africa,2003,139.768,89.99,37.399
+country,MOZ,Mozambique,africa,2004,132.539,85.123,35.584
+country,MOZ,Mozambique,africa,2005,125.747,80.541,33.997
+country,MOZ,Mozambique,africa,2006,118.771,75.993,32.631
+country,MOZ,Mozambique,africa,2007,110.673,70.053,31.48
+country,MOZ,Mozambique,africa,2008,104.394,67.363,30.403
+country,MOZ,Mozambique,africa,2009,98.269,63.918,29.432
+country,MOZ,Mozambique,africa,2010,95.62,63.576,28.565
+country,MOZ,Mozambique,africa,2011,91.134,59.83,27.831
+country,MOZ,Mozambique,africa,2012,86.475,57.119,27.231
+country,MOZ,Mozambique,africa,2013,82.9,56.133,26.859
+country,MOZ,Mozambique,africa,2014,79.714,55.05,26.642
+country,MOZ,Mozambique,africa,2015,75.807,53.819,26.564
+country,MOZ,Mozambique,africa,2016,73.264,52.807,26.606
+country,MOZ,Mozambique,africa,2017,71.967,51.356,26.658
+country,MOZ,Mozambique,africa,2018,70.152,50.26,26.675
+country,MOZ,Mozambique,africa,2019,68.608,49.165,26.638
+country,MOZ,Mozambique,africa,2020,67.565,48.603,26.499
+country,MOZ,Mozambique,africa,2021,65.523,47.085,26.268
+country,MOZ,Mozambique,africa,2022,63.928,45.889,25.954
+country,MOZ,Mozambique,africa,2023,61.651,44.923,25.551
+country,MOZ,Mozambique,africa,2024,59.418,43.72,25.08
+country,MRT,Mauritania,africa,1990,116.486,73.478,44.022
+country,MRT,Mauritania,africa,1991,114.755,72.921,43.428
+country,MRT,Mauritania,africa,1992,113.602,72.765,43.006
+country,MRT,Mauritania,africa,1993,112.639,72.741,42.734
+country,MRT,Mauritania,africa,1994,111.75,72.762,42.553
+country,MRT,Mauritania,africa,1995,110.684,72.701,42.403
+country,MRT,Mauritania,africa,1996,109.426,72.504,42.117
+country,MRT,Mauritania,africa,1997,107.596,71.918,41.638
+country,MRT,Mauritania,africa,1998,105.191,70.931,40.934
+country,MRT,Mauritania,africa,1999,102.005,69.41,40.027
+country,MRT,Mauritania,africa,2000,98.007,67.319,38.919
+country,MRT,Mauritania,africa,2001,93.381,64.745,37.634
+country,MRT,Mauritania,africa,2002,88.175,61.739,36.306
+country,MRT,Mauritania,africa,2003,82.818,58.529,34.979
+country,MRT,Mauritania,africa,2004,77.503,55.295,33.688
+country,MRT,Mauritania,africa,2005,72.495,52.168,32.486
+country,MRT,Mauritania,africa,2006,68.088,49.437,31.374
+country,MRT,Mauritania,africa,2007,64.348,47.156,30.43
+country,MRT,Mauritania,africa,2008,61.262,45.295,29.604
+country,MRT,Mauritania,africa,2009,58.815,43.89,28.906
+country,MRT,Mauritania,africa,2010,56.78,42.727,28.323
+country,MRT,Mauritania,africa,2011,55.109,41.824,27.768
+country,MRT,Mauritania,africa,2012,53.544,40.971,27.249
+country,MRT,Mauritania,africa,2013,52.09,40.187,26.725
+country,MRT,Mauritania,africa,2014,50.598,39.341,26.171
+country,MRT,Mauritania,africa,2015,49.142,38.499,25.587
+country,MRT,Mauritania,africa,2016,47.675,37.624,25.037
+country,MRT,Mauritania,africa,2017,46.175,36.694,24.465
+country,MRT,Mauritania,africa,2018,44.748,35.772,23.915
+country,MRT,Mauritania,africa,2019,43.378,34.876,23.374
+country,MRT,Mauritania,africa,2020,41.992,33.915,22.866
+country,MRT,Mauritania,africa,2021,40.663,32.968,22.383
+country,MRT,Mauritania,africa,2022,39.432,32.067,21.833
+country,MRT,Mauritania,africa,2023,38.133,31.115,21.309
+country,MRT,Mauritania,africa,2024,36.913,30.22,20.82
+country,MUS,Mauritius,africa,1990,23.081,19.853,14.666
+country,MUS,Mauritius,africa,1991,21.727,18.764,14.03
+country,MUS,Mauritius,africa,1992,21.136,18.317,13.859
+country,MUS,Mauritius,africa,1993,21.189,18.419,14.059
+country,MUS,Mauritius,africa,1994,21.683,18.9,14.523
+country,MUS,Mauritius,africa,1995,22.291,19.472,15.074
+country,MUS,Mauritius,africa,1996,22.675,19.839,15.493
+country,MUS,Mauritius,africa,1997,22.564,19.766,15.508
+country,MUS,Mauritius,africa,1998,21.755,19.076,14.905
+country,MUS,Mauritius,africa,1999,20.343,17.846,13.722
+country,MUS,Mauritius,africa,2000,18.799,16.495,12.395
+country,MUS,Mauritius,africa,2001,17.518,15.374,11.29
+country,MUS,Mauritius,africa,2002,16.595,14.565,10.533
+country,MUS,Mauritius,africa,2003,16.02,14.061,10.148
+country,MUS,Mauritius,africa,2004,15.742,13.819,10.113
+country,MUS,Mauritius,africa,2005,15.587,13.684,10.18
+country,MUS,Mauritius,africa,2006,15.404,13.526,10.134
+country,MUS,Mauritius,africa,2007,15.183,13.332,9.967
+country,MUS,Mauritius,africa,2008,14.991,13.169,9.74
+country,MUS,Mauritius,africa,2009,14.863,13.061,9.514
+country,MUS,Mauritius,africa,2010,14.827,13.04,9.37
+country,MUS,Mauritius,africa,2011,14.898,13.114,9.36
+country,MUS,Mauritius,africa,2012,14.99,13.209,9.403
+country,MUS,Mauritius,africa,2013,14.941,13.183,9.365
+country,MUS,Mauritius,africa,2014,14.714,13.001,9.193
+country,MUS,Mauritius,africa,2015,14.534,12.86,9.059
+country,MUS,Mauritius,africa,2016,14.648,12.98,9.137
+country,MUS,Mauritius,africa,2017,15.006,13.323,9.389
+country,MUS,Mauritius,africa,2018,15.404,13.699,9.663
+country,MUS,Mauritius,africa,2019,15.701,13.989,9.86
+country,MUS,Mauritius,africa,2020,15.82,14.123,9.905
+country,MUS,Mauritius,africa,2021,15.741,14.079,9.796
+country,MUS,Mauritius,africa,2022,15.533,13.917,9.607
+country,MUS,Mauritius,africa,2023,15.392,13.817,9.521
+country,MUS,Mauritius,africa,2024,15.367,13.818,9.591
+country,MWI,Malawi,africa,1990,243.484,134.01,49.85
+country,MWI,Malawi,africa,1991,236.498,130.483,48.613
+country,MWI,Malawi,africa,1992,228.751,126.406,47.391
+country,MWI,Malawi,africa,1993,221.482,122.572,46.278
+country,MWI,Malawi,africa,1994,214.706,119.089,45.295
+country,MWI,Malawi,africa,1995,207.73,115.826,44.439
+country,MWI,Malawi,africa,1996,202.558,113.624,43.668
+country,MWI,Malawi,africa,1997,197.535,111.653,42.8
+country,MWI,Malawi,africa,1998,191.168,108.951,41.574
+country,MWI,Malawi,africa,1999,182.291,104.523,39.865
+country,MWI,Malawi,africa,2000,170.984,98.921,37.87
+country,MWI,Malawi,africa,2001,238.993,138.5,37.164
+country,MWI,Malawi,africa,2002,143.243,83.829,33.772
+country,MWI,Malawi,africa,2003,130.008,76.427,31.97
+country,MWI,Malawi,africa,2004,118.749,70.099,30.518
+country,MWI,Malawi,africa,2005,109.687,65.145,29.419
+country,MWI,Malawi,africa,2006,102.726,61.568,28.71
+country,MWI,Malawi,africa,2007,96.898,59.073,28.267
+country,MWI,Malawi,africa,2008,91.046,56.015,27.84
+country,MWI,Malawi,africa,2009,85.347,53.687,27.324
+country,MWI,Malawi,africa,2010,80.131,51.535,26.701
+country,MWI,Malawi,africa,2011,74.02,48.014,26.061
+country,MWI,Malawi,africa,2012,67.883,45.149,25.376
+country,MWI,Malawi,africa,2013,62.859,42.628,24.782
+country,MWI,Malawi,africa,2014,60.034,41.097,24.347
+country,MWI,Malawi,africa,2015,57.394,39.74,24.049
+country,MWI,Malawi,africa,2016,55.827,39.109,23.86
+country,MWI,Malawi,africa,2017,53.802,38.51,23.781
+country,MWI,Malawi,africa,2018,52.027,38.0,23.757
+country,MWI,Malawi,africa,2019,51.294,38.308,23.768
+country,MWI,Malawi,africa,2020,50.424,38.201,23.867
+country,MWI,Malawi,africa,2021,49.979,38.338,23.909
+country,MWI,Malawi,africa,2022,50.087,38.616,23.848
+country,MWI,Malawi,africa,2023,49.635,38.371,23.779
+country,MWI,Malawi,africa,2024,48.783,37.964,23.604
+country,NAM,Namibia,africa,1990,73.582,56.155,28.385
+country,NAM,Namibia,africa,1991,72.266,54.843,28.164
+country,NAM,Namibia,africa,1992,71.485,53.726,27.949
+country,NAM,Namibia,africa,1993,71.202,52.782,27.727
+country,NAM,Namibia,africa,1994,71.617,52.113,27.556
+country,NAM,Namibia,africa,1995,72.636,51.573,27.374
+country,NAM,Namibia,africa,1996,74.012,51.135,27.166
+country,NAM,Namibia,africa,1997,75.632,50.907,26.616
+country,NAM,Namibia,africa,1998,77.036,50.25,25.71
+country,NAM,Namibia,africa,1999,78.064,49.281,24.874
+country,NAM,Namibia,africa,2000,78.239,48.04,24.041
+country,NAM,Namibia,africa,2001,77.587,46.92,23.196
+country,NAM,Namibia,africa,2002,76.556,46.012,22.429
+country,NAM,Namibia,africa,2003,75.557,45.19,21.747
+country,NAM,Namibia,africa,2004,74.384,44.118,21.2
+country,NAM,Namibia,africa,2005,70.982,41.348,20.809
+country,NAM,Namibia,africa,2006,65.972,40.079,20.61
+country,NAM,Namibia,africa,2007,61.965,41.369,20.615
+country,NAM,Namibia,africa,2008,57.496,43.154,20.858
+country,NAM,Namibia,africa,2009,53.244,44.827,21.27
+country,NAM,Namibia,africa,2010,50.282,43.731,21.896
+country,NAM,Namibia,africa,2011,49.974,44.155,22.652
+country,NAM,Namibia,africa,2012,52.569,46.945,23.377
+country,NAM,Namibia,africa,2013,50.795,45.833,23.851
+country,NAM,Namibia,africa,2014,49.956,44.921,24.312
+country,NAM,Namibia,africa,2015,51.826,45.329,24.615
+country,NAM,Namibia,africa,2016,51.396,45.277,24.772
+country,NAM,Namibia,africa,2017,49.756,44.32,24.748
+country,NAM,Namibia,africa,2018,48.477,43.801,24.55
+country,NAM,Namibia,africa,2019,46.565,42.821,24.225
+country,NAM,Namibia,africa,2020,44.78,41.598,23.798
+country,NAM,Namibia,africa,2021,43.22,40.394,23.286
+country,NAM,Namibia,africa,2022,41.585,38.791,22.726
+country,NAM,Namibia,africa,2023,41.069,38.291,22.091
+country,NAM,Namibia,africa,2024,39.461,36.41,21.378
+country,NER,Niger,africa,1990,332.414,147.702,55.355
+country,NER,Niger,africa,1991,325.434,145.471,54.362
+country,NER,Niger,africa,1992,316.671,142.492,53.39
+country,NER,Niger,africa,1993,306.35,138.852,52.264
+country,NER,Niger,africa,1994,294.281,134.297,51.143
+country,NER,Niger,africa,1995,281.813,129.488,50.018
+country,NER,Niger,africa,1996,269.445,124.624,48.934
+country,NER,Niger,africa,1997,257.864,120.06,47.846
+country,NER,Niger,africa,1998,247.178,115.818,46.687
+country,NER,Niger,africa,1999,237.516,112.073,45.443
+country,NER,Niger,africa,2000,227.855,108.308,44.055
+country,NER,Niger,africa,2001,217.415,104.08,42.556
+country,NER,Niger,africa,2002,205.914,99.352,41.09
+country,NER,Niger,africa,2003,194.083,94.429,39.781
+country,NER,Niger,africa,2004,182.358,89.532,38.553
+country,NER,Niger,africa,2005,171.383,84.926,37.518
+country,NER,Niger,africa,2006,161.556,80.802,36.646
+country,NER,Niger,africa,2007,153.091,77.32,35.873
+country,NER,Niger,africa,2008,146.018,74.538,35.243
+country,NER,Niger,africa,2009,140.333,72.396,34.771
+country,NER,Niger,africa,2010,136.007,70.947,34.425
+country,NER,Niger,africa,2011,132.686,69.969,34.249
+country,NER,Niger,africa,2012,130.255,69.478,34.222
+country,NER,Niger,africa,2013,128.339,69.212,34.262
+country,NER,Niger,africa,2014,126.828,69.119,34.353
+country,NER,Niger,africa,2015,125.388,69.108,34.457
+country,NER,Niger,africa,2016,124.283,69.211,34.441
+country,NER,Niger,africa,2017,123.098,69.268,34.441
+country,NER,Niger,africa,2018,121.934,69.278,34.345
+country,NER,Niger,africa,2019,120.763,69.295,34.298
+country,NER,Niger,africa,2020,119.519,69.12,34.177
+country,NER,Niger,africa,2021,118.01,68.728,33.933
+country,NER,Niger,africa,2022,115.988,68.013,33.62
+country,NER,Niger,africa,2023,113.468,66.899,33.244
+country,NER,Niger,africa,2024,110.72,65.622,32.751
+country,NGA,Nigeria,africa,1990,207.568,104.661,49.498
+country,NGA,Nigeria,africa,1991,206.696,104.725,49.639
+country,NGA,Nigeria,africa,1992,205.686,104.701,49.75
+country,NGA,Nigeria,africa,1993,204.563,104.705,49.785
+country,NGA,Nigeria,africa,1994,203.064,104.565,49.757
+country,NGA,Nigeria,africa,1995,200.994,104.17,49.656
+country,NGA,Nigeria,africa,1996,198.125,103.38,49.398
+country,NGA,Nigeria,africa,1997,194.266,102.063,48.972
+country,NGA,Nigeria,africa,1998,189.405,100.171,48.261
+country,NGA,Nigeria,africa,1999,183.606,97.693,47.298
+country,NGA,Nigeria,africa,2000,177.278,94.902,46.104
+country,NGA,Nigeria,africa,2001,170.544,91.794,44.771
+country,NGA,Nigeria,africa,2002,163.865,88.647,43.414
+country,NGA,Nigeria,africa,2003,157.426,85.59,42.059
+country,NGA,Nigeria,africa,2004,151.381,82.69,40.942
+country,NGA,Nigeria,africa,2005,145.84,80.027,40.021
+country,NGA,Nigeria,africa,2006,140.879,77.682,39.311
+country,NGA,Nigeria,africa,2007,136.461,75.596,38.779
+country,NGA,Nigeria,africa,2008,132.549,73.795,38.396
+country,NGA,Nigeria,africa,2009,129.224,72.327,38.067
+country,NGA,Nigeria,africa,2010,126.34,71.07,37.85
+country,NGA,Nigeria,africa,2011,123.802,69.978,37.696
+country,NGA,Nigeria,africa,2012,121.644,69.113,37.627
+country,NGA,Nigeria,africa,2013,119.933,68.491,37.663
+country,NGA,Nigeria,africa,2014,118.683,68.142,37.778
+country,NGA,Nigeria,africa,2015,117.821,68.001,37.986
+country,NGA,Nigeria,africa,2016,117.355,68.073,38.21
+country,NGA,Nigeria,africa,2017,117.175,68.32,38.478
+country,NGA,Nigeria,africa,2018,117.187,68.673,38.737
+country,NGA,Nigeria,africa,2019,117.367,69.116,38.959
+country,NGA,Nigeria,africa,2020,117.423,69.491,39.164
+country,NGA,Nigeria,africa,2021,117.556,69.898,39.284
+country,NGA,Nigeria,africa,2022,117.455,70.163,39.334
+country,NGA,Nigeria,africa,2023,116.816,70.13,39.239
+country,NGA,Nigeria,africa,2024,115.649,69.771,39.046
+country,RWA,Rwanda,africa,1990,150.71,86.898,40.992
+country,RWA,Rwanda,africa,1991,160.398,92.595,42.177
+country,RWA,Rwanda,africa,1992,175.637,101.475,44.228
+country,RWA,Rwanda,africa,1993,192.817,111.452,46.466
+country,RWA,Rwanda,africa,1994,388.954,212.923,51.287
+country,RWA,Rwanda,africa,1995,218.428,126.54,49.543
+country,RWA,Rwanda,africa,1996,222.343,129.031,49.941
+country,RWA,Rwanda,africa,1997,221.444,128.512,49.414
+country,RWA,Rwanda,africa,1998,213.873,124.407,47.966
+country,RWA,Rwanda,africa,1999,200.586,117.082,45.741
+country,RWA,Rwanda,africa,2000,184.158,108.093,43.072
+country,RWA,Rwanda,africa,2001,166.514,98.426,40.257
+country,RWA,Rwanda,africa,2002,149.091,88.669,37.434
+country,RWA,Rwanda,africa,2003,132.691,79.544,34.795
+country,RWA,Rwanda,africa,2004,117.548,71.078,32.374
+country,RWA,Rwanda,africa,2005,104.469,64.034,30.225
+country,RWA,Rwanda,africa,2006,93.368,58.088,28.401
+country,RWA,Rwanda,africa,2007,84.109,53.215,26.849
+country,RWA,Rwanda,africa,2008,76.03,49.054,25.488
+country,RWA,Rwanda,africa,2009,69.118,45.653,24.293
+country,RWA,Rwanda,africa,2010,63.261,42.552,23.257
+country,RWA,Rwanda,africa,2011,58.079,39.327,22.34
+country,RWA,Rwanda,africa,2012,54.244,37.425,21.552
+country,RWA,Rwanda,africa,2013,51.419,35.922,20.86
+country,RWA,Rwanda,africa,2014,49.173,34.74,20.33
+country,RWA,Rwanda,africa,2015,47.298,33.86,19.89
+country,RWA,Rwanda,africa,2016,45.795,33.18,19.553
+country,RWA,Rwanda,africa,2017,44.693,32.737,19.246
+country,RWA,Rwanda,africa,2018,43.682,32.246,18.975
+country,RWA,Rwanda,africa,2019,42.661,31.728,18.701
+country,RWA,Rwanda,africa,2020,41.578,31.298,18.445
+country,RWA,Rwanda,africa,2021,40.581,30.918,18.174
+country,RWA,Rwanda,africa,2022,39.654,30.483,17.939
+country,RWA,Rwanda,africa,2023,38.809,30.058,17.647
+country,RWA,Rwanda,africa,2024,37.737,29.367,17.351
+country,SDN,Sudan,africa,1990,130.868,84.716,42.427
+country,SDN,Sudan,africa,1991,128.419,83.693,41.936
+country,SDN,Sudan,africa,1992,125.915,82.588,41.419
+country,SDN,Sudan,africa,1993,123.334,81.421,40.911
+country,SDN,Sudan,africa,1994,120.644,80.168,40.384
+country,SDN,Sudan,africa,1995,117.81,78.814,39.774
+country,SDN,Sudan,africa,1996,114.877,77.362,39.138
+country,SDN,Sudan,africa,1997,111.809,75.83,38.453
+country,SDN,Sudan,africa,1998,148.349,96.747,38.412
+country,SDN,Sudan,africa,1999,105.327,72.333,37.04
+country,SDN,Sudan,africa,2000,101.981,70.47,36.344
+country,SDN,Sudan,africa,2001,98.641,68.594,35.657
+country,SDN,Sudan,africa,2002,95.242,66.659,34.975
+country,SDN,Sudan,africa,2003,91.932,64.772,34.339
+country,SDN,Sudan,africa,2004,101.147,67.844,33.905
+country,SDN,Sudan,africa,2005,98.794,66.391,33.335
+country,SDN,Sudan,africa,2006,83.012,59.695,32.566
+country,SDN,Sudan,africa,2007,80.396,58.242,32.067
+country,SDN,Sudan,africa,2008,77.916,56.829,31.571
+country,SDN,Sudan,africa,2009,75.54,55.475,31.131
+country,SDN,Sudan,africa,2010,73.376,54.254,30.689
+country,SDN,Sudan,africa,2011,71.281,53.067,30.225
+country,SDN,Sudan,africa,2012,69.286,51.947,29.748
+country,SDN,Sudan,africa,2013,67.35,50.832,29.263
+country,SDN,Sudan,africa,2014,65.427,49.667,28.744
+country,SDN,Sudan,africa,2015,63.473,48.423,28.18
+country,SDN,Sudan,africa,2016,61.573,47.156,27.649
+country,SDN,Sudan,africa,2017,59.677,45.877,27.129
+country,SDN,Sudan,africa,2018,57.81,44.599,26.582
+country,SDN,Sudan,africa,2019,56.066,43.391,26.07
+country,SDN,Sudan,africa,2020,54.309,42.162,25.59
+country,SDN,Sudan,africa,2021,52.666,41.006,25.061
+country,SDN,Sudan,africa,2022,50.952,39.782,24.515
+country,SDN,Sudan,africa,2023,63.088,44.028,24.231
+country,SDN,Sudan,africa,2024,61.602,42.913,23.711
+country,SEN,Senegal,africa,1990,137.248,73.045,39.94
+country,SEN,Senegal,africa,1991,135.202,72.621,39.843
+country,SEN,Senegal,africa,1992,134.639,72.931,39.888
+country,SEN,Senegal,africa,1993,135.025,73.683,39.902
+country,SEN,Senegal,africa,1994,135.958,74.686,39.938
+country,SEN,Senegal,africa,1995,136.965,75.704,39.994
+country,SEN,Senegal,africa,1996,137.753,76.604,39.916
+country,SEN,Senegal,africa,1997,137.874,77.197,39.626
+country,SEN,Senegal,africa,1998,136.701,77.072,39.17
+country,SEN,Senegal,africa,1999,133.837,76.077,38.571
+country,SEN,Senegal,africa,2000,128.87,73.95,37.786
+country,SEN,Senegal,africa,2001,121.724,70.59,36.716
+country,SEN,Senegal,africa,2002,113.153,66.396,35.452
+country,SEN,Senegal,africa,2003,104.158,61.898,34.053
+country,SEN,Senegal,africa,2004,95.506,57.532,32.576
+country,SEN,Senegal,africa,2005,87.604,53.535,31.085
+country,SEN,Senegal,africa,2006,80.766,50.103,29.757
+country,SEN,Senegal,africa,2007,74.967,47.254,28.687
+country,SEN,Senegal,africa,2008,70.102,44.904,27.819
+country,SEN,Senegal,africa,2009,66.114,43.057,27.112
+country,SEN,Senegal,africa,2010,62.761,41.523,26.498
+country,SEN,Senegal,africa,2011,59.96,40.303,26.03
+country,SEN,Senegal,africa,2012,57.552,39.291,25.716
+country,SEN,Senegal,africa,2013,55.493,38.473,25.519
+country,SEN,Senegal,africa,2014,53.743,37.83,25.434
+country,SEN,Senegal,africa,2015,52.212,37.304,25.392
+country,SEN,Senegal,africa,2016,50.819,36.825,25.351
+country,SEN,Senegal,africa,2017,49.443,36.31,25.232
+country,SEN,Senegal,africa,2018,47.92,35.65,24.952
+country,SEN,Senegal,africa,2019,46.16,34.78,24.508
+country,SEN,Senegal,africa,2020,44.242,33.736,23.894
+country,SEN,Senegal,africa,2021,42.168,32.527,23.18
+country,SEN,Senegal,africa,2022,40.095,31.248,22.405
+country,SEN,Senegal,africa,2023,38.242,30.045,21.656
+country,SEN,Senegal,africa,2024,36.53,28.886,20.942
+country,SLE,Sierra Leone,africa,1990,258.018,135.354,51.995
+country,SLE,Sierra Leone,africa,1991,255.956,135.09,51.798
+country,SLE,Sierra Leone,africa,1992,253.841,134.791,51.57
+country,SLE,Sierra Leone,africa,1993,251.741,134.481,51.369
+country,SLE,Sierra Leone,africa,1994,249.05,133.839,51.138
+country,SLE,Sierra Leone,africa,1995,245.903,132.911,50.799
+country,SLE,Sierra Leone,africa,1996,242.155,131.587,50.328
+country,SLE,Sierra Leone,africa,1997,237.878,129.955,49.787
+country,SLE,Sierra Leone,africa,1998,233.124,127.971,49.248
+country,SLE,Sierra Leone,africa,1999,228.198,125.859,48.62
+country,SLE,Sierra Leone,africa,2000,222.837,123.386,47.977
+country,SLE,Sierra Leone,africa,2001,217.264,120.813,47.277
+country,SLE,Sierra Leone,africa,2002,211.648,118.21,46.556
+country,SLE,Sierra Leone,africa,2003,205.725,115.372,45.891
+country,SLE,Sierra Leone,africa,2004,199.56,112.364,45.228
+country,SLE,Sierra Leone,africa,2005,193.221,109.255,44.463
+country,SLE,Sierra Leone,africa,2006,186.536,105.881,43.563
+country,SLE,Sierra Leone,africa,2007,179.555,102.306,42.497
+country,SLE,Sierra Leone,africa,2008,172.435,98.591,41.237
+country,SLE,Sierra Leone,africa,2009,165.153,94.723,40.021
+country,SLE,Sierra Leone,africa,2010,157.88,90.839,38.793
+country,SLE,Sierra Leone,africa,2011,150.772,87.008,37.643
+country,SLE,Sierra Leone,africa,2012,144.093,83.436,36.538
+country,SLE,Sierra Leone,africa,2013,137.925,80.083,35.551
+country,SLE,Sierra Leone,africa,2014,135.928,77.758,34.694
+country,SLE,Sierra Leone,africa,2015,136.752,76.949,33.997
+country,SLE,Sierra Leone,africa,2016,121.754,71.308,33.094
+country,SLE,Sierra Leone,africa,2017,116.975,68.71,32.401
+country,SLE,Sierra Leone,africa,2018,112.444,66.258,31.764
+country,SLE,Sierra Leone,africa,2019,108.269,64.042,31.073
+country,SLE,Sierra Leone,africa,2020,104.354,61.924,30.457
+country,SLE,Sierra Leone,africa,2021,100.632,59.937,29.86
+country,SLE,Sierra Leone,africa,2022,97.095,58.063,29.356
+country,SLE,Sierra Leone,africa,2023,93.772,56.302,28.81
+country,SLE,Sierra Leone,africa,2024,90.5,54.596,28.261
+country,SOM,Somalia,africa,1990,180.439,106.292,45.487
+country,SOM,Somalia,africa,1991,366.547,216.411,48.175
+country,SOM,Somalia,africa,1992,376.572,223.23,48.041
+country,SOM,Somalia,africa,1993,368.271,218.46,47.725
+country,SOM,Somalia,africa,1994,173.231,103.871,44.426
+country,SOM,Somalia,africa,1995,173.23,103.886,44.324
+country,SOM,Somalia,africa,1996,173.23,103.886,44.226
+country,SOM,Somalia,africa,1997,173.23,103.886,44.162
+country,SOM,Somalia,africa,1998,173.23,103.886,44.286
+country,SOM,Somalia,africa,1999,173.23,103.886,44.409
+country,SOM,Somalia,africa,2000,173.23,103.886,44.712
+country,SOM,Somalia,africa,2001,173.23,103.886,45.12
+country,SOM,Somalia,africa,2002,173.23,103.886,45.427
+country,SOM,Somalia,africa,2003,173.23,103.886,45.699
+country,SOM,Somalia,africa,2004,173.23,103.886,45.781
+country,SOM,Somalia,africa,2005,173.184,103.859,45.742
+country,SOM,Somalia,africa,2006,172.576,103.533,45.749
+country,SOM,Somalia,africa,2007,170.532,102.479,45.43
+country,SOM,Somalia,africa,2008,166.715,100.511,45.022
+country,SOM,Somalia,africa,2009,162.389,98.357,44.349
+country,SOM,Somalia,africa,2010,186.715,112.54,44.173
+country,SOM,Somalia,africa,2011,363.091,217.566,46.428
+country,SOM,Somalia,africa,2012,185.369,112.231,42.877
+country,SOM,Somalia,africa,2013,143.219,88.434,41.668
+country,SOM,Somalia,africa,2014,138.621,85.992,40.996
+country,SOM,Somalia,africa,2015,134.312,83.689,40.263
+country,SOM,Somalia,africa,2016,130.196,81.498,39.539
+country,SOM,Somalia,africa,2017,156.439,96.458,39.341
+country,SOM,Somalia,africa,2018,136.366,85.116,38.309
+country,SOM,Somalia,africa,2019,118.368,74.993,37.364
+country,SOM,Somalia,africa,2020,114.701,72.931,36.733
+country,SOM,Somalia,africa,2021,111.0,70.929,36.154
+country,SOM,Somalia,africa,2022,143.063,89.243,36.112
+country,SOM,Somalia,africa,2023,104.29,67.256,34.846
+country,SOM,Somalia,africa,2024,101.066,65.399,34.243
+country,SSD,South Sudan,africa,1990,301.296,157.352,64.207
+country,SSD,South Sudan,africa,1991,295.618,155.799,63.675
+country,SSD,South Sudan,africa,1992,337.126,165.486,64.032
+country,SSD,South Sudan,africa,1993,330.591,163.43,63.514
+country,SSD,South Sudan,africa,1994,227.621,138.487,61.186
+country,SSD,South Sudan,africa,1995,267.972,146.773,61.232
+country,SSD,South Sudan,africa,1996,259.714,143.676,60.429
+country,SSD,South Sudan,africa,1997,250.901,140.32,59.585
+country,SSD,South Sudan,africa,1998,430.799,238.772,61.687
+country,SSD,South Sudan,africa,1999,189.029,122.416,56.865
+country,SSD,South Sudan,africa,2000,180.053,118.202,55.614
+country,SSD,South Sudan,africa,2001,171.069,113.638,54.22
+country,SSD,South Sudan,africa,2002,162.24,108.98,52.859
+country,SSD,South Sudan,africa,2003,153.731,104.454,51.558
+country,SSD,South Sudan,africa,2004,145.814,100.233,50.289
+country,SSD,South Sudan,africa,2005,138.401,96.16,48.923
+country,SSD,South Sudan,africa,2006,131.451,92.327,47.726
+country,SSD,South Sudan,africa,2007,124.857,88.592,46.348
+country,SSD,South Sudan,africa,2008,118.681,85.023,44.918
+country,SSD,South Sudan,africa,2009,112.672,81.526,43.476
+country,SSD,South Sudan,africa,2010,107.158,78.249,42.087
+country,SSD,South Sudan,africa,2011,102.332,75.343,40.84
+country,SSD,South Sudan,africa,2012,98.916,73.241,40.032
+country,SSD,South Sudan,africa,2013,97.179,72.155,39.592
+country,SSD,South Sudan,africa,2014,182.629,118.205,40.807
+country,SSD,South Sudan,africa,2015,240.791,151.35,41.805
+country,SSD,South Sudan,africa,2016,272.881,169.807,42.323
+country,SSD,South Sudan,africa,2017,292.048,181.507,42.641
+country,SSD,South Sudan,africa,2018,133.715,92.924,40.007
+country,SSD,South Sudan,africa,2019,96.711,71.87,39.455
+country,SSD,South Sudan,africa,2020,96.711,71.87,39.501
+country,SSD,South Sudan,africa,2021,96.711,71.87,39.482
+country,SSD,South Sudan,africa,2022,96.711,71.87,39.558
+country,SSD,South Sudan,africa,2023,96.711,71.87,39.526
+country,SSD,South Sudan,africa,2024,96.711,71.87,39.466
+country,STP,Sao Tome and Principe,africa,1990,108.71,65.485,27.012
+country,STP,Sao Tome and Principe,africa,1991,109.435,66.081,26.722
+country,STP,Sao Tome and Principe,africa,1992,109.41,66.194,26.313
+country,STP,Sao Tome and Principe,africa,1993,108.729,65.894,25.757
+country,STP,Sao Tome and Principe,africa,1994,107.15,65.125,25.043
+country,STP,Sao Tome and Principe,africa,1995,104.66,63.741,24.387
+country,STP,Sao Tome and Principe,africa,1996,101.395,61.87,23.797
+country,STP,Sao Tome and Principe,africa,1997,97.383,59.566,23.309
+country,STP,Sao Tome and Principe,africa,1998,92.719,56.832,22.926
+country,STP,Sao Tome and Principe,africa,1999,87.631,53.892,22.605
+country,STP,Sao Tome and Principe,africa,2000,82.167,50.663,22.166
+country,STP,Sao Tome and Principe,africa,2001,76.666,47.396,21.69
+country,STP,Sao Tome and Principe,africa,2002,71.063,44.084,21.121
+country,STP,Sao Tome and Principe,africa,2003,65.664,40.868,20.497
+country,STP,Sao Tome and Principe,africa,2004,60.504,37.758,19.879
+country,STP,Sao Tome and Principe,africa,2005,55.662,34.875,19.266
+country,STP,Sao Tome and Principe,africa,2006,51.098,32.146,18.672
+country,STP,Sao Tome and Principe,africa,2007,46.876,29.604,18.068
+country,STP,Sao Tome and Principe,africa,2008,43.056,27.308,17.441
+country,STP,Sao Tome and Principe,africa,2009,39.526,25.175,16.798
+country,STP,Sao Tome and Principe,africa,2010,36.237,23.173,16.07
+country,STP,Sao Tome and Principe,africa,2011,33.225,21.344,14.963
+country,STP,Sao Tome and Principe,africa,2012,30.423,19.627,13.872
+country,STP,Sao Tome and Principe,africa,2013,27.894,18.063,12.861
+country,STP,Sao Tome and Principe,africa,2014,25.516,16.594,11.912
+country,STP,Sao Tome and Principe,africa,2015,23.34,15.241,10.962
+country,STP,Sao Tome and Principe,africa,2016,21.331,13.988,10.091
+country,STP,Sao Tome and Principe,africa,2017,19.607,12.92,9.281
+country,STP,Sao Tome and Principe,africa,2018,18.206,12.049,8.627
+country,STP,Sao Tome and Principe,africa,2019,17.054,11.328,8.085
+country,STP,Sao Tome and Principe,africa,2020,16.127,10.759,7.647
+country,STP,Sao Tome and Principe,africa,2021,15.333,10.264,7.292
+country,STP,Sao Tome and Principe,africa,2022,14.72,9.892,6.976
+country,STP,Sao Tome and Principe,africa,2023,14.096,9.505,6.666
+country,STP,Sao Tome and Principe,africa,2024,13.554,9.166,6.404
+country,SWZ,Eswatini,africa,1990,66.272,56.679,20.971
+country,SWZ,Eswatini,africa,1991,65.533,56.015,20.924
+country,SWZ,Eswatini,africa,1992,66.669,56.36,20.905
+country,SWZ,Eswatini,africa,1993,69.978,57.806,20.981
+country,SWZ,Eswatini,africa,1994,75.255,59.961,21.095
+country,SWZ,Eswatini,africa,1995,81.266,62.123,21.305
+country,SWZ,Eswatini,africa,1996,88.438,65.235,21.623
+country,SWZ,Eswatini,africa,1997,95.436,67.499,22.162
+country,SWZ,Eswatini,africa,1998,101.884,69.084,22.928
+country,SWZ,Eswatini,africa,1999,107.614,70.655,23.879
+country,SWZ,Eswatini,africa,2000,112.497,71.741,24.905
+country,SWZ,Eswatini,africa,2001,115.677,72.587,25.874
+country,SWZ,Eswatini,africa,2002,116.972,73.091,26.562
+country,SWZ,Eswatini,africa,2003,117.921,73.687,26.931
+country,SWZ,Eswatini,africa,2004,118.029,73.238,27.112
+country,SWZ,Eswatini,africa,2005,116.994,72.211,27.24
+country,SWZ,Eswatini,africa,2006,106.387,63.012,27.378
+country,SWZ,Eswatini,africa,2007,100.324,63.687,27.522
+country,SWZ,Eswatini,africa,2008,97.881,66.095,27.622
+country,SWZ,Eswatini,africa,2009,92.437,63.797,27.618
+country,SWZ,Eswatini,africa,2010,82.133,60.444,27.345
+country,SWZ,Eswatini,africa,2011,67.563,55.261,26.888
+country,SWZ,Eswatini,africa,2012,62.67,55.955,26.568
+country,SWZ,Eswatini,africa,2013,59.664,55.411,26.421
+country,SWZ,Eswatini,africa,2014,59.968,56.471,26.451
+country,SWZ,Eswatini,africa,2015,57.512,54.093,26.606
+country,SWZ,Eswatini,africa,2016,54.36,51.289,26.797
+country,SWZ,Eswatini,africa,2017,53.584,51.071,26.926
+country,SWZ,Eswatini,africa,2018,50.357,47.657,27.057
+country,SWZ,Eswatini,africa,2019,51.491,47.585,27.013
+country,SWZ,Eswatini,africa,2020,50.498,47.311,26.766
+country,SWZ,Eswatini,africa,2021,47.875,46.213,26.372
+country,SWZ,Eswatini,africa,2022,47.283,45.945,26.009
+country,SWZ,Eswatini,africa,2023,46.214,44.664,25.483
+country,SWZ,Eswatini,africa,2024,45.118,42.217,25.005
+country,SYC,Seychelles,africa,1990,16.305,13.158,10.935
+country,SYC,Seychelles,africa,1991,15.77,12.821,10.496
+country,SYC,Seychelles,africa,1992,15.304,12.533,10.106
+country,SYC,Seychelles,africa,1993,14.919,12.305,9.745
+country,SYC,Seychelles,africa,1994,14.601,12.121,9.429
+country,SYC,Seychelles,africa,1995,14.34,11.977,9.177
+country,SYC,Seychelles,africa,1996,14.132,11.876,8.999
+country,SYC,Seychelles,africa,1997,13.991,11.825,8.866
+country,SYC,Seychelles,africa,1998,13.881,11.797,8.779
+country,SYC,Seychelles,africa,1999,13.811,11.798,8.74
+country,SYC,Seychelles,africa,2000,13.776,11.825,8.717
+country,SYC,Seychelles,africa,2001,13.756,11.86,8.718
+country,SYC,Seychelles,africa,2002,13.746,11.905,8.725
+country,SYC,Seychelles,africa,2003,13.757,11.966,8.729
+country,SYC,Seychelles,africa,2004,13.776,12.034,8.728
+country,SYC,Seychelles,africa,2005,13.805,12.105,8.727
+country,SYC,Seychelles,africa,2006,13.841,12.179,8.726
+country,SYC,Seychelles,africa,2007,13.894,12.273,8.731
+country,SYC,Seychelles,africa,2008,13.949,12.364,8.724
+country,SYC,Seychelles,africa,2009,14.011,12.462,8.741
+country,SYC,Seychelles,africa,2010,14.089,12.573,8.745
+country,SYC,Seychelles,africa,2011,14.185,12.7,8.759
+country,SYC,Seychelles,africa,2012,14.281,12.824,8.786
+country,SYC,Seychelles,africa,2013,14.379,12.948,8.809
+country,SYC,Seychelles,africa,2014,14.475,13.069,8.825
+country,SYC,Seychelles,africa,2015,14.564,13.185,8.846
+country,SYC,Seychelles,africa,2016,14.65,13.297,8.87
+country,SYC,Seychelles,africa,2017,14.714,13.389,8.89
+country,SYC,Seychelles,africa,2018,14.787,13.491,8.903
+country,SYC,Seychelles,africa,2019,14.833,13.567,8.903
+country,SYC,Seychelles,africa,2020,14.829,13.594,8.891
+country,SYC,Seychelles,africa,2021,14.722,13.52,8.808
+country,SYC,Seychelles,africa,2022,14.534,13.366,8.694
+country,SYC,Seychelles,africa,2023,14.263,13.137,8.533
+country,SYC,Seychelles,africa,2024,13.959,12.872,8.342
+country,TCD,Chad,africa,1990,211.406,116.798,51.627
+country,TCD,Chad,africa,1991,208.448,115.174,50.627
+country,TCD,Chad,africa,1992,205.535,113.607,49.703
+country,TCD,Chad,africa,1993,202.815,112.203,49.033
+country,TCD,Chad,africa,1994,200.183,110.882,48.43
+country,TCD,Chad,africa,1995,197.506,109.533,47.913
+country,TCD,Chad,africa,1996,194.726,108.128,47.31
+country,TCD,Chad,africa,1997,191.926,106.693,46.607
+country,TCD,Chad,africa,1998,188.963,105.136,45.676
+country,TCD,Chad,africa,1999,185.773,103.484,44.68
+country,TCD,Chad,africa,2000,182.433,101.708,43.65
+country,TCD,Chad,africa,2001,179.021,99.852,42.669
+country,TCD,Chad,africa,2002,175.614,98.008,41.718
+country,TCD,Chad,africa,2003,172.28,96.191,40.905
+country,TCD,Chad,africa,2004,168.844,94.3,40.185
+country,TCD,Chad,africa,2005,165.395,92.42,39.48
+country,TCD,Chad,africa,2006,161.785,90.364,38.938
+country,TCD,Chad,africa,2007,158.101,88.308,38.515
+country,TCD,Chad,africa,2008,154.344,86.216,38.173
+country,TCD,Chad,africa,2009,150.519,84.112,37.915
+country,TCD,Chad,africa,2010,146.705,81.957,37.637
+country,TCD,Chad,africa,2011,142.933,79.866,37.295
+country,TCD,Chad,africa,2012,139.265,77.836,36.888
+country,TCD,Chad,africa,2013,135.788,75.897,36.402
+country,TCD,Chad,africa,2014,132.277,73.962,35.9
+country,TCD,Chad,africa,2015,128.695,72.053,35.429
+country,TCD,Chad,africa,2016,124.975,70.16,34.954
+country,TCD,Chad,africa,2017,121.357,68.327,34.378
+country,TCD,Chad,africa,2018,117.603,66.45,33.839
+country,TCD,Chad,africa,2019,113.979,64.631,33.248
+country,TCD,Chad,africa,2020,110.586,62.935,32.659
+country,TCD,Chad,africa,2021,107.252,61.292,32.056
+country,TCD,Chad,africa,2022,103.876,59.62,31.501
+country,TCD,Chad,africa,2023,100.581,57.965,30.939
+country,TCD,Chad,africa,2024,97.258,56.263,30.388
+country,TGO,Togo,africa,1990,147.334,85.438,43.744
+country,TGO,Togo,africa,1991,145.227,84.481,43.135
+country,TGO,Togo,africa,1992,143.087,83.49,42.522
+country,TGO,Togo,africa,1993,140.845,82.47,41.898
+country,TGO,Togo,africa,1994,138.463,81.297,41.231
+country,TGO,Togo,africa,1995,135.747,79.93,40.584
+country,TGO,Togo,africa,1996,132.773,78.348,39.858
+country,TGO,Togo,africa,1997,129.58,76.621,39.059
+country,TGO,Togo,africa,1998,126.215,74.744,38.248
+country,TGO,Togo,africa,1999,122.762,72.794,37.407
+country,TGO,Togo,africa,2000,119.237,70.761,36.543
+country,TGO,Togo,africa,2001,115.721,68.76,35.689
+country,TGO,Togo,africa,2002,112.165,66.706,34.873
+country,TGO,Togo,africa,2003,108.787,64.757,34.075
+country,TGO,Togo,africa,2004,105.468,62.876,33.372
+country,TGO,Togo,africa,2005,102.363,61.081,32.659
+country,TGO,Togo,africa,2006,99.328,59.363,31.954
+country,TGO,Togo,africa,2007,96.471,57.718,31.25
+country,TGO,Togo,africa,2008,93.666,56.106,30.574
+country,TGO,Togo,africa,2009,90.934,54.527,29.904
+country,TGO,Togo,africa,2010,88.259,52.972,29.27
+country,TGO,Togo,africa,2011,85.561,51.402,28.714
+country,TGO,Togo,africa,2012,82.871,49.845,28.203
+country,TGO,Togo,africa,2013,80.209,48.281,27.724
+country,TGO,Togo,africa,2014,77.671,46.81,27.231
+country,TGO,Togo,africa,2015,75.189,45.36,26.727
+country,TGO,Togo,africa,2016,72.794,43.988,26.271
+country,TGO,Togo,africa,2017,70.428,42.645,25.784
+country,TGO,Togo,africa,2018,68.131,41.37,25.307
+country,TGO,Togo,africa,2019,65.961,40.203,24.806
+country,TGO,Togo,africa,2020,63.942,39.11,24.324
+country,TGO,Togo,africa,2021,61.971,38.008,23.876
+country,TGO,Togo,africa,2022,60.034,36.969,23.457
+country,TGO,Togo,africa,2023,58.069,35.904,23.007
+country,TGO,Togo,africa,2024,56.128,34.826,22.59
+country,TUN,Tunisia,africa,1990,54.882,37.214,27.226
+country,TUN,Tunisia,africa,1991,52.428,36.056,26.624
+country,TUN,Tunisia,africa,1992,49.901,34.879,26.021
+country,TUN,Tunisia,africa,1993,47.395,33.731,25.293
+country,TUN,Tunisia,africa,1994,44.778,32.497,24.418
+country,TUN,Tunisia,africa,1995,42.025,31.137,23.413
+country,TUN,Tunisia,africa,1996,39.23,29.688,22.331
+country,TUN,Tunisia,africa,1997,36.464,28.192,21.127
+country,TUN,Tunisia,africa,1998,33.828,26.703,19.652
+country,TUN,Tunisia,africa,1999,31.367,25.255,18.309
+country,TUN,Tunisia,africa,2000,29.152,23.907,17.105
+country,TUN,Tunisia,africa,2001,27.185,22.673,16.064
+country,TUN,Tunisia,africa,2002,25.466,21.556,15.157
+country,TUN,Tunisia,africa,2003,23.965,20.548,14.403
+country,TUN,Tunisia,africa,2004,22.68,19.659,13.771
+country,TUN,Tunisia,africa,2005,21.594,18.884,13.245
+country,TUN,Tunisia,africa,2006,20.691,18.221,12.819
+country,TUN,Tunisia,africa,2007,19.97,17.678,12.484
+country,TUN,Tunisia,africa,2008,19.409,17.243,12.247
+country,TUN,Tunisia,africa,2009,18.996,16.912,12.085
+country,TUN,Tunisia,africa,2010,18.71,16.67,11.996
+country,TUN,Tunisia,africa,2011,18.527,16.5,11.965
+country,TUN,Tunisia,africa,2012,18.403,16.362,11.969
+country,TUN,Tunisia,africa,2013,18.328,16.251,12.012
+country,TUN,Tunisia,africa,2014,18.278,16.147,12.068
+country,TUN,Tunisia,africa,2015,18.218,16.016,12.112
+country,TUN,Tunisia,africa,2016,18.116,15.834,12.081
+country,TUN,Tunisia,africa,2017,17.914,15.549,11.911
+country,TUN,Tunisia,africa,2018,17.523,15.088,11.569
+country,TUN,Tunisia,africa,2019,16.871,14.394,11.047
+country,TUN,Tunisia,africa,2020,15.989,13.499,10.391
+country,TUN,Tunisia,africa,2021,14.965,12.491,9.676
+country,TUN,Tunisia,africa,2022,13.897,11.46,8.955
+country,TUN,Tunisia,africa,2023,12.908,10.523,8.297
+country,TUN,Tunisia,africa,2024,12.071,9.75,7.747
+country,TZA,United Republic of Tanzania,africa,1990,167.873,106.167,39.976
+country,TZA,United Republic of Tanzania,africa,1991,165.653,105.216,39.246
+country,TZA,United Republic of Tanzania,africa,1992,163.554,104.354,38.514
+country,TZA,United Republic of Tanzania,africa,1993,161.418,103.524,37.834
+country,TZA,United Republic of Tanzania,africa,1994,158.912,102.449,37.204
+country,TZA,United Republic of Tanzania,africa,1995,155.988,101.126,36.521
+country,TZA,United Republic of Tanzania,africa,1996,152.295,99.265,35.871
+country,TZA,United Republic of Tanzania,africa,1997,147.655,96.791,35.176
+country,TZA,United Republic of Tanzania,africa,1998,142.13,93.721,34.432
+country,TZA,United Republic of Tanzania,africa,1999,135.501,89.793,33.607
+country,TZA,United Republic of Tanzania,africa,2000,128.048,85.187,32.644
+country,TZA,United Republic of Tanzania,africa,2001,120.254,80.258,31.589
+country,TZA,United Republic of Tanzania,africa,2002,112.394,75.275,30.483
+country,TZA,United Republic of Tanzania,africa,2003,104.997,70.566,29.396
+country,TZA,United Republic of Tanzania,africa,2004,98.345,66.304,28.436
+country,TZA,United Republic of Tanzania,africa,2005,92.186,62.265,27.557
+country,TZA,United Republic of Tanzania,africa,2006,86.697,58.948,26.821
+country,TZA,United Republic of Tanzania,africa,2007,81.262,55.455,26.196
+country,TZA,United Republic of Tanzania,africa,2008,76.62,53.013,25.622
+country,TZA,United Republic of Tanzania,africa,2009,71.985,50.35,25.072
+country,TZA,United Republic of Tanzania,africa,2010,68.159,48.336,24.578
+country,TZA,United Republic of Tanzania,africa,2011,64.589,46.444,24.192
+country,TZA,United Republic of Tanzania,africa,2012,61.667,44.785,23.879
+country,TZA,United Republic of Tanzania,africa,2013,59.031,43.452,23.665
+country,TZA,United Republic of Tanzania,africa,2014,56.327,42.053,23.545
+country,TZA,United Republic of Tanzania,africa,2015,54.29,40.758,23.446
+country,TZA,United Republic of Tanzania,africa,2016,52.016,39.256,23.378
+country,TZA,United Republic of Tanzania,africa,2017,49.8,37.454,23.283
+country,TZA,United Republic of Tanzania,africa,2018,47.593,35.873,23.097
+country,TZA,United Republic of Tanzania,africa,2019,45.559,34.5,22.744
+country,TZA,United Republic of Tanzania,africa,2020,43.757,33.242,22.283
+country,TZA,United Republic of Tanzania,africa,2021,41.724,32.084,21.736
+country,TZA,United Republic of Tanzania,africa,2022,40.114,30.931,21.15
+country,TZA,United Republic of Tanzania,africa,2023,38.487,29.69,20.578
+country,TZA,United Republic of Tanzania,africa,2024,36.999,28.71,19.901
+country,UGA,Uganda,africa,1990,182.185,107.079,39.193
+country,UGA,Uganda,africa,1991,177.728,104.834,37.999
+country,UGA,Uganda,africa,1992,173.122,102.634,36.928
+country,UGA,Uganda,africa,1993,168.951,100.663,36.067
+country,UGA,Uganda,africa,1994,165.484,99.17,35.428
+country,UGA,Uganda,africa,1995,162.657,98.085,34.951
+country,UGA,Uganda,africa,1996,160.303,97.325,34.566
+country,UGA,Uganda,africa,1997,157.748,96.4,34.149
+country,UGA,Uganda,africa,1998,154.205,94.803,33.644
+country,UGA,Uganda,africa,1999,149.578,92.422,33.06
+country,UGA,Uganda,africa,2000,143.852,89.252,32.343
+country,UGA,Uganda,africa,2001,137.205,85.466,31.545
+country,UGA,Uganda,africa,2002,129.878,81.216,30.563
+country,UGA,Uganda,africa,2003,122.117,76.588,29.67
+country,UGA,Uganda,africa,2004,114.201,71.866,28.911
+country,UGA,Uganda,africa,2005,106.492,67.285,28.275
+country,UGA,Uganda,africa,2006,99.242,63.005,27.716
+country,UGA,Uganda,africa,2007,92.492,58.932,27.157
+country,UGA,Uganda,africa,2008,86.448,55.343,26.626
+country,UGA,Uganda,africa,2009,81.184,52.741,26.182
+country,UGA,Uganda,africa,2010,76.02,49.899,25.745
+country,UGA,Uganda,africa,2011,70.856,46.977,25.297
+country,UGA,Uganda,africa,2012,66.508,44.448,24.813
+country,UGA,Uganda,africa,2013,62.846,42.944,24.278
+country,UGA,Uganda,africa,2014,60.201,41.586,23.784
+country,UGA,Uganda,africa,2015,57.882,40.335,23.302
+country,UGA,Uganda,africa,2016,55.629,39.108,22.891
+country,UGA,Uganda,africa,2017,54.031,38.126,22.557
+country,UGA,Uganda,africa,2018,52.736,37.331,22.26
+country,UGA,Uganda,africa,2019,51.644,36.9,22.005
+country,UGA,Uganda,africa,2020,50.863,36.627,21.819
+country,UGA,Uganda,africa,2021,50.162,36.378,21.648
+country,UGA,Uganda,africa,2022,49.982,36.477,21.556
+country,UGA,Uganda,africa,2023,49.376,36.186,21.469
+country,UGA,Uganda,africa,2024,48.71,35.946,21.34
+country,ZAF,South Africa,africa,1990,58.1,52.066,20.522
+country,ZAF,South Africa,africa,1991,56.773,50.106,20.095
+country,ZAF,South Africa,africa,1992,56.244,48.575,19.68
+country,ZAF,South Africa,africa,1993,56.619,47.474,19.248
+country,ZAF,South Africa,africa,1994,57.78,46.743,18.727
+country,ZAF,South Africa,africa,1995,59.186,46.027,18.052
+country,ZAF,South Africa,africa,1996,60.895,45.457,17.23
+country,ZAF,South Africa,africa,1997,62.893,45.262,16.227
+country,ZAF,South Africa,africa,1998,65.802,45.412,15.113
+country,ZAF,South Africa,africa,1999,68.725,45.971,14.191
+country,ZAF,South Africa,africa,2000,71.369,46.514,13.472
+country,ZAF,South Africa,africa,2001,74.548,47.226,12.962
+country,ZAF,South Africa,africa,2002,76.969,47.639,12.693
+country,ZAF,South Africa,africa,2003,79.202,48.312,12.599
+country,ZAF,South Africa,africa,2004,80.69,48.68,12.645
+country,ZAF,South Africa,africa,2005,79.752,47.709,12.836
+country,ZAF,South Africa,africa,2006,76.873,45.98,13.058
+country,ZAF,South Africa,africa,2007,71.227,44.003,13.273
+country,ZAF,South Africa,africa,2008,63.742,40.972,13.385
+country,ZAF,South Africa,africa,2009,56.853,38.224,13.31
+country,ZAF,South Africa,africa,2010,50.254,36.044,12.974
+country,ZAF,South Africa,africa,2011,45.576,34.514,12.549
+country,ZAF,South Africa,africa,2012,43.052,33.316,12.147
+country,ZAF,South Africa,africa,2013,41.391,32.086,11.877
+country,ZAF,South Africa,africa,2014,39.749,30.697,11.745
+country,ZAF,South Africa,africa,2015,38.2,29.318,11.667
+country,ZAF,South Africa,africa,2016,36.838,28.044,11.554
+country,ZAF,South Africa,africa,2017,35.705,26.834,11.48
+country,ZAF,South Africa,africa,2018,34.889,25.844,11.44
+country,ZAF,South Africa,africa,2019,34.33,25.065,11.467
+country,ZAF,South Africa,africa,2020,33.891,24.541,11.565
+country,ZAF,South Africa,africa,2021,33.97,24.33,11.729
+country,ZAF,South Africa,africa,2022,34.306,24.289,11.958
+country,ZAF,South Africa,africa,2023,34.758,24.306,12.206
+country,ZAF,South Africa,africa,2024,35.065,24.212,12.44
+country,ZMB,Zambia,africa,1990,180.65,102.289,35.462
+country,ZMB,Zambia,africa,1991,180.869,102.585,34.946
+country,ZMB,Zambia,africa,1992,180.237,102.361,34.415
+country,ZMB,Zambia,africa,1993,178.501,101.549,34.096
+country,ZMB,Zambia,africa,1994,175.785,100.28,33.937
+country,ZMB,Zambia,africa,1995,172.205,98.533,33.837
+country,ZMB,Zambia,africa,1996,168.683,96.856,33.854
+country,ZMB,Zambia,africa,1997,165.572,95.626,33.89
+country,ZMB,Zambia,africa,1998,162.451,94.479,33.849
+country,ZMB,Zambia,africa,1999,158.052,92.498,33.559
+country,ZMB,Zambia,africa,2000,151.756,89.305,32.973
+country,ZMB,Zambia,africa,2001,143.188,84.586,32.144
+country,ZMB,Zambia,africa,2002,132.855,78.681,30.966
+country,ZMB,Zambia,africa,2003,122.091,72.32,29.604
+country,ZMB,Zambia,africa,2004,111.714,65.839,28.339
+country,ZMB,Zambia,africa,2005,102.659,60.232,27.237
+country,ZMB,Zambia,africa,2006,94.768,56.362,26.405
+country,ZMB,Zambia,africa,2007,89.073,54.346,25.812
+country,ZMB,Zambia,africa,2008,84.232,52.083,25.422
+country,ZMB,Zambia,africa,2009,78.423,50.187,25.095
+country,ZMB,Zambia,africa,2010,74.334,48.632,24.801
+country,ZMB,Zambia,africa,2011,71.84,47.381,24.531
+country,ZMB,Zambia,africa,2012,69.215,46.119,24.247
+country,ZMB,Zambia,africa,2013,65.984,44.504,23.944
+country,ZMB,Zambia,africa,2014,62.576,43.017,23.675
+country,ZMB,Zambia,africa,2015,60.16,42.395,23.391
+country,ZMB,Zambia,africa,2016,57.138,40.599,23.094
+country,ZMB,Zambia,africa,2017,55.153,38.779,22.741
+country,ZMB,Zambia,africa,2018,54.675,37.691,22.396
+country,ZMB,Zambia,africa,2019,53.476,36.087,22.096
+country,ZMB,Zambia,africa,2020,52.471,35.731,21.852
+country,ZMB,Zambia,africa,2021,50.354,35.642,21.693
+country,ZMB,Zambia,africa,2022,49.485,35.406,21.626
+country,ZMB,Zambia,africa,2023,49.134,35.022,21.55
+country,ZMB,Zambia,africa,2024,48.365,34.613,21.441
+country,ZWE,Zimbabwe,africa,1990,84.014,53.991,20.384
+country,ZWE,Zimbabwe,africa,1991,87.943,53.531,18.694
+country,ZWE,Zimbabwe,africa,1992,92.346,53.657,17.735
+country,ZWE,Zimbabwe,africa,1993,97.471,55.234,17.738
+country,ZWE,Zimbabwe,africa,1994,102.735,58.034,18.705
+country,ZWE,Zimbabwe,africa,1995,104.225,58.661,20.257
+country,ZWE,Zimbabwe,africa,1996,108.05,63.126,21.911
+country,ZWE,Zimbabwe,africa,1997,100.73,62.157,23.195
+country,ZWE,Zimbabwe,africa,1998,97.108,59.627,23.65
+country,ZWE,Zimbabwe,africa,1999,99.691,58.966,23.392
+country,ZWE,Zimbabwe,africa,2000,99.392,58.333,23.004
+country,ZWE,Zimbabwe,africa,2001,96.313,58.301,22.921
+country,ZWE,Zimbabwe,africa,2002,93.838,58.737,23.198
+country,ZWE,Zimbabwe,africa,2003,91.876,59.514,23.681
+country,ZWE,Zimbabwe,africa,2004,91.202,61.74,24.368
+country,ZWE,Zimbabwe,africa,2005,91.634,64.472,25.336
+country,ZWE,Zimbabwe,africa,2006,87.64,65.876,26.511
+country,ZWE,Zimbabwe,africa,2007,90.582,68.811,27.678
+country,ZWE,Zimbabwe,africa,2008,91.12,69.797,28.392
+country,ZWE,Zimbabwe,africa,2009,89.819,69.77,28.487
+country,ZWE,Zimbabwe,africa,2010,85.249,67.449,28.123
+country,ZWE,Zimbabwe,africa,2011,77.165,64.239,27.528
+country,ZWE,Zimbabwe,africa,2012,67.991,58.839,26.969
+country,ZWE,Zimbabwe,africa,2013,62.634,56.573,26.703
+country,ZWE,Zimbabwe,africa,2014,59.824,54.694,26.851
+country,ZWE,Zimbabwe,africa,2015,59.237,54.689,27.301
+country,ZWE,Zimbabwe,africa,2016,57.517,54.292,27.864
+country,ZWE,Zimbabwe,africa,2017,56.741,54.222,28.583
+country,ZWE,Zimbabwe,africa,2018,56.338,54.403,29.418
+country,ZWE,Zimbabwe,africa,2019,58.64,55.751,30.33
+country,ZWE,Zimbabwe,africa,2020,61.654,57.85,31.277
+country,ZWE,Zimbabwe,africa,2021,62.375,59.834,32.245
+country,ZWE,Zimbabwe,africa,2022,64.036,61.6,33.072
+country,ZWE,Zimbabwe,africa,2023,64.198,62.196,33.575
+country,ZWE,Zimbabwe,africa,2024,64.661,62.436,33.68

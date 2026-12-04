@@ -1,0 +1,561 @@
+geo_type,geo_code,geo_name,continent,year,u5_per_1000,infant_per_1000,neonatal_per_1000
+country,AUS,Australia,oceania,1990,9.195,7.566,4.637
+country,AUS,Australia,oceania,1991,8.662,7.12,4.437
+country,AUS,Australia,oceania,1992,8.152,6.695,4.238
+country,AUS,Australia,oceania,1993,7.698,6.318,4.046
+country,AUS,Australia,oceania,1994,7.314,6.0,3.878
+country,AUS,Australia,oceania,1995,7.009,5.75,3.747
+country,AUS,Australia,oceania,1996,6.776,5.56,3.656
+country,AUS,Australia,oceania,1997,6.593,5.414,3.599
+country,AUS,Australia,oceania,1998,6.446,5.298,3.569
+country,AUS,Australia,oceania,1999,6.317,5.199,3.548
+country,AUS,Australia,oceania,2000,6.192,5.103,3.52
+country,AUS,Australia,oceania,2001,6.077,5.017,3.482
+country,AUS,Australia,oceania,2002,5.983,4.948,3.437
+country,AUS,Australia,oceania,2003,5.909,4.896,3.387
+country,AUS,Australia,oceania,2004,5.831,4.841,3.332
+country,AUS,Australia,oceania,2005,5.724,4.761,3.27
+country,AUS,Australia,oceania,2006,5.582,4.651,3.197
+country,AUS,Australia,oceania,2007,5.412,4.517,3.109
+country,AUS,Australia,oceania,2008,5.216,4.361,3.003
+country,AUS,Australia,oceania,2009,5.0,4.187,2.885
+country,AUS,Australia,oceania,2010,4.766,3.998,2.756
+country,AUS,Australia,oceania,2011,4.532,3.807,2.631
+country,AUS,Australia,oceania,2012,4.315,3.63,2.524
+country,AUS,Australia,oceania,2013,4.127,3.477,2.442
+country,AUS,Australia,oceania,2014,3.981,3.359,2.385
+country,AUS,Australia,oceania,2015,3.883,3.281,2.351
+country,AUS,Australia,oceania,2016,3.828,3.239,2.339
+country,AUS,Australia,oceania,2017,3.802,3.222,2.34
+country,AUS,Australia,oceania,2018,3.792,3.219,2.349
+country,AUS,Australia,oceania,2019,3.786,3.219,2.359
+country,AUS,Australia,oceania,2020,3.773,3.214,2.361
+country,AUS,Australia,oceania,2021,3.748,3.197,2.353
+country,AUS,Australia,oceania,2022,3.712,3.17,2.336
+country,AUS,Australia,oceania,2023,3.664,3.134,2.311
+country,AUS,Australia,oceania,2024,3.607,3.09,2.276
+country,COK,Cook Islands,oceania,1990,23.769,19.794,12.819
+country,COK,Cook Islands,oceania,1991,23.724,19.777,12.8
+country,COK,Cook Islands,oceania,1992,23.639,19.721,12.742
+country,COK,Cook Islands,oceania,1993,23.487,19.61,12.643
+country,COK,Cook Islands,oceania,1994,23.183,19.375,12.454
+country,COK,Cook Islands,oceania,1995,22.7,18.988,12.209
+country,COK,Cook Islands,oceania,1996,22.047,18.451,11.843
+country,COK,Cook Islands,oceania,1997,21.224,17.773,11.404
+country,COK,Cook Islands,oceania,1998,20.332,17.025,10.905
+country,COK,Cook Islands,oceania,1999,19.473,16.307,10.44
+country,COK,Cook Islands,oceania,2000,18.663,15.628,10.009
+country,COK,Cook Islands,oceania,2001,17.901,14.995,9.61
+country,COK,Cook Islands,oceania,2002,17.18,14.394,9.227
+country,COK,Cook Islands,oceania,2003,16.495,13.819,8.852
+country,COK,Cook Islands,oceania,2004,15.811,13.25,8.49
+country,COK,Cook Islands,oceania,2005,15.138,12.679,8.123
+country,COK,Cook Islands,oceania,2006,14.495,12.14,7.775
+country,COK,Cook Islands,oceania,2007,13.908,11.646,7.456
+country,COK,Cook Islands,oceania,2008,13.419,11.235,7.188
+country,COK,Cook Islands,oceania,2009,13.047,10.924,7.002
+country,COK,Cook Islands,oceania,2010,12.816,10.735,6.882
+country,COK,Cook Islands,oceania,2011,12.723,10.659,6.834
+country,COK,Cook Islands,oceania,2012,12.769,10.698,6.852
+country,COK,Cook Islands,oceania,2013,12.914,10.823,6.921
+country,COK,Cook Islands,oceania,2014,13.135,11.012,7.041
+country,COK,Cook Islands,oceania,2015,13.404,11.242,7.166
+country,COK,Cook Islands,oceania,2016,13.681,11.482,7.306
+country,COK,Cook Islands,oceania,2017,13.962,11.726,7.436
+country,COK,Cook Islands,oceania,2018,14.198,11.931,7.535
+country,COK,Cook Islands,oceania,2019,14.325,12.052,7.584
+country,COK,Cook Islands,oceania,2020,14.303,12.04,7.567
+country,COK,Cook Islands,oceania,2021,14.155,11.939,7.476
+country,COK,Cook Islands,oceania,2022,13.918,11.757,7.355
+country,COK,Cook Islands,oceania,2023,13.649,11.547,7.204
+country,COK,Cook Islands,oceania,2024,13.341,11.307,7.033
+country,FJI,Fiji,oceania,1990,28.822,21.469,13.179
+country,FJI,Fiji,oceania,1991,27.759,20.629,12.637
+country,FJI,Fiji,oceania,1992,26.737,19.827,12.146
+country,FJI,Fiji,oceania,1993,25.859,19.134,11.679
+country,FJI,Fiji,oceania,1994,25.083,18.523,11.267
+country,FJI,Fiji,oceania,1995,24.405,17.995,10.892
+country,FJI,Fiji,oceania,1996,23.826,17.543,10.579
+country,FJI,Fiji,oceania,1997,23.367,17.185,10.311
+country,FJI,Fiji,oceania,1998,23.014,16.916,10.104
+country,FJI,Fiji,oceania,1999,22.77,16.731,9.962
+country,FJI,Fiji,oceania,2000,22.631,16.633,9.951
+country,FJI,Fiji,oceania,2001,22.597,16.62,10.121
+country,FJI,Fiji,oceania,2002,22.66,16.682,10.487
+country,FJI,Fiji,oceania,2003,22.828,16.826,10.982
+country,FJI,Fiji,oceania,2004,23.085,17.041,11.467
+country,FJI,Fiji,oceania,2005,23.342,17.261,11.745
+country,FJI,Fiji,oceania,2006,23.495,17.407,11.525
+country,FJI,Fiji,oceania,2007,23.485,17.439,10.891
+country,FJI,Fiji,oceania,2008,23.236,17.301,10.115
+country,FJI,Fiji,oceania,2009,22.768,17.007,9.393
+country,FJI,Fiji,oceania,2010,22.177,16.628,8.807
+country,FJI,Fiji,oceania,2011,21.555,16.23,8.404
+country,FJI,Fiji,oceania,2012,21.021,15.904,8.185
+country,FJI,Fiji,oceania,2013,20.678,15.727,8.118
+country,FJI,Fiji,oceania,2014,20.63,15.781,8.204
+country,FJI,Fiji,oceania,2015,20.92,16.101,8.532
+country,FJI,Fiji,oceania,2016,21.629,16.754,9.206
+country,FJI,Fiji,oceania,2017,22.739,17.731,10.192
+country,FJI,Fiji,oceania,2018,24.15,18.956,11.38
+country,FJI,Fiji,oceania,2019,25.732,20.325,12.646
+country,FJI,Fiji,oceania,2020,27.21,21.616,13.773
+country,FJI,Fiji,oceania,2021,28.294,22.594,14.531
+country,FJI,Fiji,oceania,2022,28.942,23.211,14.912
+country,FJI,Fiji,oceania,2023,29.157,23.466,15.045
+country,FJI,Fiji,oceania,2024,29.123,23.517,14.99
+country,FSM,Micronesia (Federated States of),oceania,1990,49.245,41.926,24.079
+country,FSM,Micronesia (Federated States of),oceania,1991,48.071,41.028,23.728
+country,FSM,Micronesia (Federated States of),oceania,1992,47.044,40.234,23.414
+country,FSM,Micronesia (Federated States of),oceania,1993,46.136,39.524,23.082
+country,FSM,Micronesia (Federated States of),oceania,1994,45.249,38.841,22.739
+country,FSM,Micronesia (Federated States of),oceania,1995,44.327,38.132,22.454
+country,FSM,Micronesia (Federated States of),oceania,1996,43.274,37.319,22.104
+country,FSM,Micronesia (Federated States of),oceania,1997,42.106,36.388,21.694
+country,FSM,Micronesia (Federated States of),oceania,1998,40.899,35.417,21.225
+country,FSM,Micronesia (Federated States of),oceania,1999,39.765,34.511,20.744
+country,FSM,Micronesia (Federated States of),oceania,2000,38.602,33.559,20.364
+country,FSM,Micronesia (Federated States of),oceania,2001,37.676,32.826,20.001
+country,FSM,Micronesia (Federated States of),oceania,2002,41.545,33.965,19.778
+country,FSM,Micronesia (Federated States of),oceania,2003,36.419,31.873,19.438
+country,FSM,Micronesia (Federated States of),oceania,2004,36.065,31.639,19.22
+country,FSM,Micronesia (Federated States of),oceania,2005,35.918,31.59,19.083
+country,FSM,Micronesia (Federated States of),oceania,2006,35.861,31.616,19.007
+country,FSM,Micronesia (Federated States of),oceania,2007,35.63,31.485,18.872
+country,FSM,Micronesia (Federated States of),oceania,2008,35.343,31.298,18.679
+country,FSM,Micronesia (Federated States of),oceania,2009,34.812,30.879,18.351
+country,FSM,Micronesia (Federated States of),oceania,2010,34.132,30.335,17.989
+country,FSM,Micronesia (Federated States of),oceania,2011,33.415,29.754,17.582
+country,FSM,Micronesia (Federated States of),oceania,2012,32.561,29.034,17.144
+country,FSM,Micronesia (Federated States of),oceania,2013,31.582,28.196,16.652
+country,FSM,Micronesia (Federated States of),oceania,2014,30.66,27.418,16.188
+country,FSM,Micronesia (Federated States of),oceania,2015,29.817,26.709,15.66
+country,FSM,Micronesia (Federated States of),oceania,2016,28.926,25.941,15.181
+country,FSM,Micronesia (Federated States of),oceania,2017,28.103,25.221,14.724
+country,FSM,Micronesia (Federated States of),oceania,2018,27.253,24.494,14.262
+country,FSM,Micronesia (Federated States of),oceania,2019,26.383,23.744,13.801
+country,FSM,Micronesia (Federated States of),oceania,2020,25.558,23.022,13.311
+country,FSM,Micronesia (Federated States of),oceania,2021,24.72,22.305,12.862
+country,FSM,Micronesia (Federated States of),oceania,2022,23.936,21.626,12.452
+country,FSM,Micronesia (Federated States of),oceania,2023,23.1,20.892,12.027
+country,FSM,Micronesia (Federated States of),oceania,2024,22.422,20.303,11.624
+country,KIR,Kiribati,oceania,1990,91.154,69.224,34.371
+country,KIR,Kiribati,oceania,1991,87.524,66.42,33.459
+country,KIR,Kiribati,oceania,1992,84.209,63.838,32.772
+country,KIR,Kiribati,oceania,1993,81.205,61.491,31.962
+country,KIR,Kiribati,oceania,1994,78.548,59.414,31.243
+country,KIR,Kiribati,oceania,1995,76.084,57.478,30.517
+country,KIR,Kiribati,oceania,1996,73.911,55.751,29.895
+country,KIR,Kiribati,oceania,1997,71.878,54.103,29.213
+country,KIR,Kiribati,oceania,1998,69.812,52.455,28.481
+country,KIR,Kiribati,oceania,1999,67.788,50.815,27.78
+country,KIR,Kiribati,oceania,2000,65.824,49.232,27.088
+country,KIR,Kiribati,oceania,2001,64.053,47.807,26.347
+country,KIR,Kiribati,oceania,2002,62.53,46.572,25.696
+country,KIR,Kiribati,oceania,2003,61.416,45.633,25.088
+country,KIR,Kiribati,oceania,2004,60.658,44.992,24.589
+country,KIR,Kiribati,oceania,2005,60.123,44.493,24.215
+country,KIR,Kiribati,oceania,2006,59.677,44.069,23.92
+country,KIR,Kiribati,oceania,2007,59.201,43.625,23.687
+country,KIR,Kiribati,oceania,2008,58.694,43.177,23.458
+country,KIR,Kiribati,oceania,2009,58.152,42.689,23.315
+country,KIR,Kiribati,oceania,2010,57.722,42.317,23.224
+country,KIR,Kiribati,oceania,2011,57.481,42.042,23.157
+country,KIR,Kiribati,oceania,2012,57.416,41.917,23.158
+country,KIR,Kiribati,oceania,2013,57.68,42.013,23.141
+country,KIR,Kiribati,oceania,2014,57.985,42.179,23.238
+country,KIR,Kiribati,oceania,2015,58.616,42.565,23.324
+country,KIR,Kiribati,oceania,2016,59.138,42.883,23.399
+country,KIR,Kiribati,oceania,2017,59.555,43.173,23.456
+country,KIR,Kiribati,oceania,2018,59.563,43.175,23.445
+country,KIR,Kiribati,oceania,2019,59.115,42.865,23.273
+country,KIR,Kiribati,oceania,2020,58.332,42.324,23.023
+country,KIR,Kiribati,oceania,2021,57.226,41.567,22.76
+country,KIR,Kiribati,oceania,2022,55.943,40.731,22.459
+country,KIR,Kiribati,oceania,2023,54.525,39.781,22.162
+country,KIR,Kiribati,oceania,2024,53.094,38.81,21.713
+country,MHL,Marshall Islands,oceania,1990,47.807,37.705,18.469
+country,MHL,Marshall Islands,oceania,1991,46.115,36.432,17.994
+country,MHL,Marshall Islands,oceania,1992,44.642,35.328,17.567
+country,MHL,Marshall Islands,oceania,1993,43.33,34.364,17.318
+country,MHL,Marshall Islands,oceania,1994,42.416,33.707,17.263
+country,MHL,Marshall Islands,oceania,1995,41.943,33.411,17.385
+country,MHL,Marshall Islands,oceania,1996,41.819,33.392,17.74
+country,MHL,Marshall Islands,oceania,1997,41.99,33.614,18.239
+country,MHL,Marshall Islands,oceania,1998,42.288,33.945,18.756
+country,MHL,Marshall Islands,oceania,1999,42.588,34.27,19.14
+country,MHL,Marshall Islands,oceania,2000,42.746,34.494,19.318
+country,MHL,Marshall Islands,oceania,2001,42.685,34.529,19.334
+country,MHL,Marshall Islands,oceania,2002,42.535,34.482,19.197
+country,MHL,Marshall Islands,oceania,2003,42.187,34.275,19.018
+country,MHL,Marshall Islands,oceania,2004,41.783,34.024,18.914
+country,MHL,Marshall Islands,oceania,2005,41.332,33.736,18.807
+country,MHL,Marshall Islands,oceania,2006,40.911,33.467,18.673
+country,MHL,Marshall Islands,oceania,2007,40.444,33.171,18.534
+country,MHL,Marshall Islands,oceania,2008,39.967,32.851,18.39
+country,MHL,Marshall Islands,oceania,2009,39.493,32.54,18.245
+country,MHL,Marshall Islands,oceania,2010,38.957,32.178,18.083
+country,MHL,Marshall Islands,oceania,2011,38.394,31.783,17.911
+country,MHL,Marshall Islands,oceania,2012,37.759,31.327,17.688
+country,MHL,Marshall Islands,oceania,2013,36.963,30.739,17.434
+country,MHL,Marshall Islands,oceania,2014,36.115,30.106,17.062
+country,MHL,Marshall Islands,oceania,2015,35.182,29.379,16.609
+country,MHL,Marshall Islands,oceania,2016,34.196,28.594,16.127
+country,MHL,Marshall Islands,oceania,2017,33.225,27.815,15.622
+country,MHL,Marshall Islands,oceania,2018,32.229,27.037,15.159
+country,MHL,Marshall Islands,oceania,2019,31.225,26.239,14.676
+country,MHL,Marshall Islands,oceania,2020,30.294,25.51,14.244
+country,MHL,Marshall Islands,oceania,2021,29.357,24.776,13.81
+country,MHL,Marshall Islands,oceania,2022,28.501,24.085,13.308
+country,MHL,Marshall Islands,oceania,2023,27.607,23.374,12.887
+country,MHL,Marshall Islands,oceania,2024,26.744,22.681,12.454
+country,NIU,Niue,oceania,1990,25.493,22.43,13.719
+country,NIU,Niue,oceania,1991,25.814,22.78,13.909
+country,NIU,Niue,oceania,1992,26.25,23.225,14.127
+country,NIU,Niue,oceania,1993,26.757,23.754,14.405
+country,NIU,Niue,oceania,1994,27.447,24.439,14.764
+country,NIU,Niue,oceania,1995,28.239,25.224,15.162
+country,NIU,Niue,oceania,1996,29.121,26.078,15.629
+country,NIU,Niue,oceania,1997,30.086,27.011,16.157
+country,NIU,Niue,oceania,1998,31.117,28.018,16.658
+country,NIU,Niue,oceania,1999,32.133,29.0,17.16
+country,NIU,Niue,oceania,2000,33.076,29.925,17.675
+country,NIU,Niue,oceania,2001,33.981,30.816,18.134
+country,NIU,Niue,oceania,2002,34.875,31.7,18.589
+country,NIU,Niue,oceania,2003,35.808,32.626,19.044
+country,NIU,Niue,oceania,2004,36.633,33.445,19.463
+country,NIU,Niue,oceania,2005,37.303,34.133,19.763
+country,NIU,Niue,oceania,2006,37.624,34.498,19.851
+country,NIU,Niue,oceania,2007,37.485,34.43,19.789
+country,NIU,Niue,oceania,2008,37.131,34.165,19.596
+country,NIU,Niue,oceania,2009,36.57,33.693,19.372
+country,NIU,Niue,oceania,2010,35.894,33.115,18.995
+country,NIU,Niue,oceania,2011,35.047,32.368,18.552
+country,NIU,Niue,oceania,2012,34.157,31.573,18.122
+country,NIU,Niue,oceania,2013,33.298,30.808,17.627
+country,NIU,Niue,oceania,2014,32.451,30.04,17.121
+country,NIU,Niue,oceania,2015,31.514,29.199,16.626
+country,NIU,Niue,oceania,2016,30.491,28.282,16.125
+country,NIU,Niue,oceania,2017,29.596,27.475,15.621
+country,NIU,Niue,oceania,2018,28.78,26.745,15.081
+country,NIU,Niue,oceania,2019,27.906,25.952,14.623
+country,NIU,Niue,oceania,2020,27.001,25.135,14.168
+country,NIU,Niue,oceania,2021,26.228,24.434,13.725
+country,NIU,Niue,oceania,2022,25.392,23.669,13.287
+country,NIU,Niue,oceania,2023,24.568,22.913,12.852
+country,NIU,Niue,oceania,2024,23.793,22.211,12.434
+country,NRU,Naoero,oceania,1990,66.893,58.809,32.027
+country,NRU,Naoero,oceania,1991,63.564,56.129,31.092
+country,NRU,Naoero,oceania,1992,60.29,53.483,30.198
+country,NRU,Naoero,oceania,1993,57.24,51.001,29.265
+country,NRU,Naoero,oceania,1994,54.424,48.712,28.413
+country,NRU,Naoero,oceania,1995,51.789,46.531,27.592
+country,NRU,Naoero,oceania,1996,49.385,44.519,26.802
+country,NRU,Naoero,oceania,1997,47.08,42.612,26.058
+country,NRU,Naoero,oceania,1998,44.967,40.821,25.374
+country,NRU,Naoero,oceania,1999,42.973,39.122,24.717
+country,NRU,Naoero,oceania,2000,41.135,37.532,24.099
+country,NRU,Naoero,oceania,2001,39.429,36.053,23.618
+country,NRU,Naoero,oceania,2002,37.885,34.72,23.214
+country,NRU,Naoero,oceania,2003,36.498,33.503,22.792
+country,NRU,Naoero,oceania,2004,35.197,32.355,22.199
+country,NRU,Naoero,oceania,2005,33.966,31.272,21.504
+country,NRU,Naoero,oceania,2006,32.715,30.134,20.678
+country,NRU,Naoero,oceania,2007,31.369,28.921,19.744
+country,NRU,Naoero,oceania,2008,29.846,27.522,18.637
+country,NRU,Naoero,oceania,2009,28.2,26.031,17.449
+country,NRU,Naoero,oceania,2010,26.414,24.384,16.091
+country,NRU,Naoero,oceania,2011,24.579,22.682,14.681
+country,NRU,Naoero,oceania,2012,22.748,21.001,13.178
+country,NRU,Naoero,oceania,2013,20.924,19.319,11.78
+country,NRU,Naoero,oceania,2014,19.17,17.722,10.479
+country,NRU,Naoero,oceania,2015,17.488,16.186,9.359
+country,NRU,Naoero,oceania,2016,15.892,14.722,8.425
+country,NRU,Naoero,oceania,2017,14.449,13.403,7.675
+country,NRU,Naoero,oceania,2018,13.141,12.203,7.027
+country,NRU,Naoero,oceania,2019,11.963,11.125,6.44
+country,NRU,Naoero,oceania,2020,10.927,10.172,5.925
+country,NRU,Naoero,oceania,2021,10.037,9.352,5.477
+country,NRU,Naoero,oceania,2022,9.313,8.687,5.075
+country,NRU,Naoero,oceania,2023,8.745,8.162,4.742
+country,NRU,Naoero,oceania,2024,8.261,7.719,4.471
+country,NZL,New Zealand,oceania,1990,11.157,9.144,4.354
+country,NZL,New Zealand,oceania,1991,10.565,8.654,4.21
+country,NZL,New Zealand,oceania,1992,10.016,8.201,4.018
+country,NZL,New Zealand,oceania,1993,9.533,7.802,3.819
+country,NZL,New Zealand,oceania,1994,9.112,7.457,3.644
+country,NZL,New Zealand,oceania,1995,8.74,7.152,3.519
+country,NZL,New Zealand,oceania,1996,8.403,6.876,3.476
+country,NZL,New Zealand,oceania,1997,8.105,6.632,3.488
+country,NZL,New Zealand,oceania,1998,7.836,6.414,3.508
+country,NZL,New Zealand,oceania,1999,7.599,6.222,3.506
+country,NZL,New Zealand,oceania,2000,7.388,6.054,3.495
+country,NZL,New Zealand,oceania,2001,7.203,5.907,3.485
+country,NZL,New Zealand,oceania,2002,7.035,5.774,3.454
+country,NZL,New Zealand,oceania,2003,6.882,5.654,3.383
+country,NZL,New Zealand,oceania,2004,6.744,5.547,3.259
+country,NZL,New Zealand,oceania,2005,6.627,5.457,3.118
+country,NZL,New Zealand,oceania,2006,6.532,5.386,2.997
+country,NZL,New Zealand,oceania,2007,6.448,5.324,2.927
+country,NZL,New Zealand,oceania,2008,6.374,5.272,2.94
+country,NZL,New Zealand,oceania,2009,6.298,5.217,3.041
+country,NZL,New Zealand,oceania,2010,6.211,5.154,3.174
+country,NZL,New Zealand,oceania,2011,6.113,5.082,3.284
+country,NZL,New Zealand,oceania,2012,5.999,4.995,3.342
+country,NZL,New Zealand,oceania,2013,5.878,4.903,3.343
+country,NZL,New Zealand,oceania,2014,5.753,4.808,3.296
+country,NZL,New Zealand,oceania,2015,5.63,4.713,3.221
+country,NZL,New Zealand,oceania,2016,5.512,4.622,3.146
+country,NZL,New Zealand,oceania,2017,5.403,4.538,3.077
+country,NZL,New Zealand,oceania,2018,5.304,4.463,3.015
+country,NZL,New Zealand,oceania,2019,5.215,4.394,2.955
+country,NZL,New Zealand,oceania,2020,5.13,4.329,2.903
+country,NZL,New Zealand,oceania,2021,5.047,4.265,2.851
+country,NZL,New Zealand,oceania,2022,4.954,4.192,2.799
+country,NZL,New Zealand,oceania,2023,4.853,4.113,2.738
+country,NZL,New Zealand,oceania,2024,4.738,4.022,2.672
+country,PLW,Palau,oceania,1990,35.453,29.964,19.08
+country,PLW,Palau,oceania,1991,34.846,29.471,18.724
+country,PLW,Palau,oceania,1992,34.105,28.869,18.345
+country,PLW,Palau,oceania,1993,33.304,28.194,17.924
+country,PLW,Palau,oceania,1994,32.394,27.431,17.485
+country,PLW,Palau,oceania,1995,31.465,26.651,16.98
+country,PLW,Palau,oceania,1996,30.454,25.806,16.418
+country,PLW,Palau,oceania,1997,29.472,24.976,15.86
+country,PLW,Palau,oceania,1998,28.456,24.13,15.321
+country,PLW,Palau,oceania,1999,27.466,23.308,14.78
+country,PLW,Palau,oceania,2000,26.475,22.468,14.275
+country,PLW,Palau,oceania,2001,25.523,21.667,13.777
+country,PLW,Palau,oceania,2002,24.6,20.888,13.248
+country,PLW,Palau,oceania,2003,23.71,20.133,12.784
+country,PLW,Palau,oceania,2004,22.865,19.435,12.316
+country,PLW,Palau,oceania,2005,22.067,18.758,11.86
+country,PLW,Palau,oceania,2006,21.316,18.121,11.438
+country,PLW,Palau,oceania,2007,20.643,17.558,11.057
+country,PLW,Palau,oceania,2008,20.096,17.101,10.738
+country,PLW,Palau,oceania,2009,19.721,16.778,10.529
+country,PLW,Palau,oceania,2010,19.523,16.618,10.406
+country,PLW,Palau,oceania,2011,19.503,16.621,10.404
+country,PLW,Palau,oceania,2012,19.694,16.804,10.488
+country,PLW,Palau,oceania,2013,20.101,17.181,10.655
+country,PLW,Palau,oceania,2014,20.629,17.654,10.913
+country,PLW,Palau,oceania,2015,21.266,18.217,11.236
+country,PLW,Palau,oceania,2016,21.935,18.819,11.579
+country,PLW,Palau,oceania,2017,22.548,19.361,11.88
+country,PLW,Palau,oceania,2018,22.878,19.672,12.103
+country,PLW,Palau,oceania,2019,23.01,19.813,12.184
+country,PLW,Palau,oceania,2020,22.948,19.779,12.172
+country,PLW,Palau,oceania,2021,22.726,19.618,12.041
+country,PLW,Palau,oceania,2022,22.419,19.386,11.822
+country,PLW,Palau,oceania,2023,21.93,18.984,11.51
+country,PLW,Palau,oceania,2024,21.426,18.568,11.223
+country,PNG,Papua New Guinea,oceania,1990,84.986,65.625,31.593
+country,PNG,Papua New Guinea,oceania,1991,83.395,64.468,31.976
+country,PNG,Papua New Guinea,oceania,1992,81.841,63.368,32.24
+country,PNG,Papua New Guinea,oceania,1993,80.391,62.335,32.356
+country,PNG,Papua New Guinea,oceania,1994,78.996,61.32,32.315
+country,PNG,Papua New Guinea,oceania,1995,77.723,60.417,32.224
+country,PNG,Papua New Guinea,oceania,1996,76.488,59.542,32.094
+country,PNG,Papua New Guinea,oceania,1997,85.275,64.338,32.018
+country,PNG,Papua New Guinea,oceania,1998,74.152,57.824,31.528
+country,PNG,Papua New Guinea,oceania,1999,73.054,57.025,31.05
+country,PNG,Papua New Guinea,oceania,2000,71.952,56.221,30.498
+country,PNG,Papua New Guinea,oceania,2001,70.816,55.38,29.898
+country,PNG,Papua New Guinea,oceania,2002,69.607,54.46,29.333
+country,PNG,Papua New Guinea,oceania,2003,68.437,53.577,28.852
+country,PNG,Papua New Guinea,oceania,2004,67.223,52.625,28.454
+country,PNG,Papua New Guinea,oceania,2005,65.903,51.599,28.18
+country,PNG,Papua New Guinea,oceania,2006,64.56,50.551,27.939
+country,PNG,Papua New Guinea,oceania,2007,63.208,49.479,27.704
+country,PNG,Papua New Guinea,oceania,2008,61.78,48.354,27.394
+country,PNG,Papua New Guinea,oceania,2009,60.339,47.202,27.03
+country,PNG,Papua New Guinea,oceania,2010,58.896,46.089,26.54
+country,PNG,Papua New Guinea,oceania,2011,57.494,44.948,26.09
+country,PNG,Papua New Guinea,oceania,2012,56.081,43.799,25.554
+country,PNG,Papua New Guinea,oceania,2013,54.699,42.701,25.064
+country,PNG,Papua New Guinea,oceania,2014,53.285,41.599,24.57
+country,PNG,Papua New Guinea,oceania,2015,57.31,43.589,24.239
+country,PNG,Papua New Guinea,oceania,2016,50.416,39.426,23.672
+country,PNG,Papua New Guinea,oceania,2017,48.908,38.288,23.246
+country,PNG,Papua New Guinea,oceania,2018,47.547,37.268,22.757
+country,PNG,Papua New Guinea,oceania,2019,46.115,36.208,22.294
+country,PNG,Papua New Guinea,oceania,2020,44.665,35.151,21.826
+country,PNG,Papua New Guinea,oceania,2021,43.246,34.107,21.35
+country,PNG,Papua New Guinea,oceania,2022,41.862,33.094,20.929
+country,PNG,Papua New Guinea,oceania,2023,40.613,32.17,20.49
+country,PNG,Papua New Guinea,oceania,2024,39.383,31.278,20.068
+country,SLB,Solomon Islands,oceania,1990,38.088,28.771,14.791
+country,SLB,Solomon Islands,oceania,1991,37.072,28.047,14.437
+country,SLB,Solomon Islands,oceania,1992,36.098,27.365,14.056
+country,SLB,Solomon Islands,oceania,1993,35.155,26.691,13.645
+country,SLB,Solomon Islands,oceania,1994,34.279,26.069,13.351
+country,SLB,Solomon Islands,oceania,1995,33.492,25.513,13.182
+country,SLB,Solomon Islands,oceania,1996,32.76,25.002,13.083
+country,SLB,Solomon Islands,oceania,1997,32.101,24.552,13.015
+country,SLB,Solomon Islands,oceania,1998,31.533,24.168,12.957
+country,SLB,Solomon Islands,oceania,1999,31.032,23.834,12.885
+country,SLB,Solomon Islands,oceania,2000,30.546,23.511,12.784
+country,SLB,Solomon Islands,oceania,2001,30.175,23.272,12.657
+country,SLB,Solomon Islands,oceania,2002,29.847,23.075,12.534
+country,SLB,Solomon Islands,oceania,2003,29.566,22.916,12.394
+country,SLB,Solomon Islands,oceania,2004,29.324,22.786,12.236
+country,SLB,Solomon Islands,oceania,2005,29.055,22.631,12.064
+country,SLB,Solomon Islands,oceania,2006,28.755,22.456,11.892
+country,SLB,Solomon Islands,oceania,2007,28.406,22.241,11.699
+country,SLB,Solomon Islands,oceania,2008,28.018,21.995,11.475
+country,SLB,Solomon Islands,oceania,2009,27.6,21.733,11.267
+country,SLB,Solomon Islands,oceania,2010,27.151,21.444,11.035
+country,SLB,Solomon Islands,oceania,2011,26.685,21.136,10.805
+country,SLB,Solomon Islands,oceania,2012,26.229,20.836,10.601
+country,SLB,Solomon Islands,oceania,2013,25.784,20.543,10.4
+country,SLB,Solomon Islands,oceania,2014,25.368,20.274,10.223
+country,SLB,Solomon Islands,oceania,2015,24.962,20.009,10.075
+country,SLB,Solomon Islands,oceania,2016,24.56,19.731,9.913
+country,SLB,Solomon Islands,oceania,2017,24.128,19.441,9.728
+country,SLB,Solomon Islands,oceania,2018,23.626,19.09,9.529
+country,SLB,Solomon Islands,oceania,2019,23.106,18.715,9.296
+country,SLB,Solomon Islands,oceania,2020,22.507,18.273,9.082
+country,SLB,Solomon Islands,oceania,2021,21.908,17.828,8.828
+country,SLB,Solomon Islands,oceania,2022,21.282,17.352,8.554
+country,SLB,Solomon Islands,oceania,2023,20.648,16.872,8.277
+country,SLB,Solomon Islands,oceania,2024,20.013,16.378,8.003
+country,TON,Tonga,oceania,1990,22.11,17.979,9.768
+country,TON,Tonga,oceania,1991,21.307,17.331,9.372
+country,TON,Tonga,oceania,1992,20.548,16.726,8.984
+country,TON,Tonga,oceania,1993,19.886,16.197,8.646
+country,TON,Tonga,oceania,1994,19.316,15.736,8.343
+country,TON,Tonga,oceania,1995,18.835,15.345,8.085
+country,TON,Tonga,oceania,1996,18.426,15.014,7.879
+country,TON,Tonga,oceania,1997,18.06,14.717,7.708
+country,TON,Tonga,oceania,1998,17.706,14.432,7.521
+country,TON,Tonga,oceania,1999,17.317,14.123,7.343
+country,TON,Tonga,oceania,2000,16.912,13.795,7.175
+country,TON,Tonga,oceania,2001,16.481,13.432,6.973
+country,TON,Tonga,oceania,2002,16.018,13.057,6.783
+country,TON,Tonga,oceania,2003,15.57,12.69,6.593
+country,TON,Tonga,oceania,2004,15.154,12.351,6.393
+country,TON,Tonga,oceania,2005,14.754,12.023,6.214
+country,TON,Tonga,oceania,2006,14.378,11.706,6.033
+country,TON,Tonga,oceania,2007,14.018,11.411,5.864
+country,TON,Tonga,oceania,2008,13.674,11.132,5.711
+country,TON,Tonga,oceania,2009,13.357,10.869,5.575
+country,TON,Tonga,oceania,2010,13.064,10.627,5.457
+country,TON,Tonga,oceania,2011,12.799,10.408,5.377
+country,TON,Tonga,oceania,2012,12.556,10.208,5.316
+country,TON,Tonga,oceania,2013,12.327,10.019,5.257
+country,TON,Tonga,oceania,2014,12.088,9.823,5.205
+country,TON,Tonga,oceania,2015,11.864,9.633,5.141
+country,TON,Tonga,oceania,2016,11.609,9.429,5.063
+country,TON,Tonga,oceania,2017,11.372,9.241,4.967
+country,TON,Tonga,oceania,2018,11.137,9.056,4.862
+country,TON,Tonga,oceania,2019,10.883,8.85,4.762
+country,TON,Tonga,oceania,2020,10.638,8.656,4.647
+country,TON,Tonga,oceania,2021,10.375,8.45,4.518
+country,TON,Tonga,oceania,2022,10.088,8.219,4.397
+country,TON,Tonga,oceania,2023,9.789,7.99,4.27
+country,TON,Tonga,oceania,2024,9.513,7.775,4.146
+country,TUV,Tuvalu,oceania,1990,53.976,44.987,28.849
+country,TUV,Tuvalu,oceania,1991,53.422,44.591,28.692
+country,TUV,Tuvalu,oceania,1992,52.715,44.066,28.494
+country,TUV,Tuvalu,oceania,1993,51.885,43.429,28.216
+country,TUV,Tuvalu,oceania,1994,50.871,42.662,27.834
+country,TUV,Tuvalu,oceania,1995,49.716,41.728,27.373
+country,TUV,Tuvalu,oceania,1996,48.403,40.672,26.822
+country,TUV,Tuvalu,oceania,1997,46.971,39.51,26.237
+country,TUV,Tuvalu,oceania,1998,45.516,38.326,25.697
+country,TUV,Tuvalu,oceania,1999,44.096,37.169,25.178
+country,TUV,Tuvalu,oceania,2000,42.82,36.129,24.809
+country,TUV,Tuvalu,oceania,2001,41.756,35.264,24.552
+country,TUV,Tuvalu,oceania,2002,40.839,34.526,24.276
+country,TUV,Tuvalu,oceania,2003,39.97,33.827,23.99
+country,TUV,Tuvalu,oceania,2004,39.084,33.098,23.514
+country,TUV,Tuvalu,oceania,2005,38.104,32.29,22.76
+country,TUV,Tuvalu,oceania,2006,36.942,31.329,21.74
+country,TUV,Tuvalu,oceania,2007,35.611,30.202,20.37
+country,TUV,Tuvalu,oceania,2008,34.202,29.026,18.942
+country,TUV,Tuvalu,oceania,2009,32.801,27.853,17.54
+country,TUV,Tuvalu,oceania,2010,31.448,26.733,16.268
+country,TUV,Tuvalu,oceania,2011,30.199,25.679,15.201
+country,TUV,Tuvalu,oceania,2012,29.019,24.693,14.229
+country,TUV,Tuvalu,oceania,2013,27.969,23.818,13.389
+country,TUV,Tuvalu,oceania,2014,26.946,22.964,12.628
+country,TUV,Tuvalu,oceania,2015,26.026,22.191,12.002
+country,TUV,Tuvalu,oceania,2016,25.158,21.459,11.482
+country,TUV,Tuvalu,oceania,2017,24.322,20.751,11.039
+country,TUV,Tuvalu,oceania,2018,23.53,20.087,10.608
+country,TUV,Tuvalu,oceania,2019,22.725,19.421,10.258
+country,TUV,Tuvalu,oceania,2020,21.884,18.731,9.909
+country,TUV,Tuvalu,oceania,2021,21.19,18.156,9.576
+country,TUV,Tuvalu,oceania,2022,20.501,17.592,9.25
+country,TUV,Tuvalu,oceania,2023,19.807,17.023,8.945
+country,TUV,Tuvalu,oceania,2024,19.174,16.505,8.692
+country,VUT,Vanuatu,oceania,1990,35.103,27.63,19.514
+country,VUT,Vanuatu,oceania,1991,33.593,26.493,18.72
+country,VUT,Vanuatu,oceania,1992,32.271,25.486,18.131
+country,VUT,Vanuatu,oceania,1993,31.143,24.638,17.648
+country,VUT,Vanuatu,oceania,1994,30.222,23.947,17.229
+country,VUT,Vanuatu,oceania,1995,29.408,23.335,16.868
+country,VUT,Vanuatu,oceania,1996,28.701,22.819,16.608
+country,VUT,Vanuatu,oceania,1997,28.092,22.383,16.311
+country,VUT,Vanuatu,oceania,1998,27.576,22.01,15.941
+country,VUT,Vanuatu,oceania,1999,27.082,21.656,15.249
+country,VUT,Vanuatu,oceania,2000,26.604,21.318,14.303
+country,VUT,Vanuatu,oceania,2001,26.148,21.0,13.054
+country,VUT,Vanuatu,oceania,2002,25.726,20.71,12.237
+country,VUT,Vanuatu,oceania,2003,25.324,20.432,11.704
+country,VUT,Vanuatu,oceania,2004,24.959,20.179,11.319
+country,VUT,Vanuatu,oceania,2005,24.548,19.891,11.052
+country,VUT,Vanuatu,oceania,2006,24.059,19.531,10.82
+country,VUT,Vanuatu,oceania,2007,23.452,19.075,10.478
+country,VUT,Vanuatu,oceania,2008,22.696,18.501,10.075
+country,VUT,Vanuatu,oceania,2009,21.901,17.887,9.729
+country,VUT,Vanuatu,oceania,2010,21.1,17.264,9.485
+country,VUT,Vanuatu,oceania,2011,20.349,16.686,9.508
+country,VUT,Vanuatu,oceania,2012,19.695,16.178,9.888
+country,VUT,Vanuatu,oceania,2013,19.206,15.809,10.337
+country,VUT,Vanuatu,oceania,2014,18.846,15.541,10.721
+country,VUT,Vanuatu,oceania,2015,18.594,15.366,10.975
+country,VUT,Vanuatu,oceania,2016,18.43,15.261,10.98
+country,VUT,Vanuatu,oceania,2017,18.301,15.186,10.785
+country,VUT,Vanuatu,oceania,2018,18.226,15.153,10.511
+country,VUT,Vanuatu,oceania,2019,18.148,15.122,10.159
+country,VUT,Vanuatu,oceania,2020,18.084,15.102,9.815
+country,VUT,Vanuatu,oceania,2021,17.995,15.057,9.569
+country,VUT,Vanuatu,oceania,2022,17.787,14.915,9.389
+country,VUT,Vanuatu,oceania,2023,17.503,14.706,9.183
+country,VUT,Vanuatu,oceania,2024,17.144,14.43,8.983
+country,WSM,Samoa,oceania,1990,29.609,22.898,12.939
+country,WSM,Samoa,oceania,1991,28.732,22.235,12.457
+country,WSM,Samoa,oceania,1992,27.802,21.54,11.988
+country,WSM,Samoa,oceania,1993,26.885,20.849,11.499
+country,WSM,Samoa,oceania,1994,25.955,20.144,10.993
+country,WSM,Samoa,oceania,1995,25.041,19.452,10.539
+country,WSM,Samoa,oceania,1996,24.199,18.816,10.128
+country,WSM,Samoa,oceania,1997,23.355,18.177,9.723
+country,WSM,Samoa,oceania,1998,22.515,17.543,9.351
+country,WSM,Samoa,oceania,1999,21.713,16.939,8.979
+country,WSM,Samoa,oceania,2000,20.958,16.374,8.644
+country,WSM,Samoa,oceania,2001,20.303,15.888,8.354
+country,WSM,Samoa,oceania,2002,19.783,15.516,8.094
+country,WSM,Samoa,oceania,2003,19.406,15.253,7.872
+country,WSM,Samoa,oceania,2004,19.149,15.081,7.719
+country,WSM,Samoa,oceania,2005,19.013,15.006,7.627
+country,WSM,Samoa,oceania,2006,18.965,15.006,7.596
+country,WSM,Samoa,oceania,2007,18.987,15.066,7.62
+country,WSM,Samoa,oceania,2008,19.029,15.134,7.653
+country,WSM,Samoa,oceania,2009,25.328,17.408,7.787
+country,WSM,Samoa,oceania,2010,19.053,15.233,7.693
+country,WSM,Samoa,oceania,2011,18.969,15.203,7.683
+country,WSM,Samoa,oceania,2012,18.847,15.139,7.588
+country,WSM,Samoa,oceania,2013,18.661,15.018,7.487
+country,WSM,Samoa,oceania,2014,18.467,14.894,7.385
+country,WSM,Samoa,oceania,2015,18.273,14.772,7.254
+country,WSM,Samoa,oceania,2016,18.067,14.642,7.155
+country,WSM,Samoa,oceania,2017,17.819,14.479,7.023
+country,WSM,Samoa,oceania,2018,17.489,14.241,6.875
+country,WSM,Samoa,oceania,2019,20.004,14.875,6.777
+country,WSM,Samoa,oceania,2020,16.686,13.649,6.551
+country,WSM,Samoa,oceania,2021,16.228,13.3,6.391
+country,WSM,Samoa,oceania,2022,15.784,12.963,6.217
+country,WSM,Samoa,oceania,2023,15.331,12.616,6.03
+country,WSM,Samoa,oceania,2024,14.862,12.259,5.839
